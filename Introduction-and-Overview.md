@@ -5,7 +5,7 @@ This work has been carried out in the context of NAPCORE, an EU-cofunded Program
 This Metadata Guideline presents the formal metadata specification for mobility data portals as an extension of DCAT-AP, called mobilityDCAT-AP. 
 Unlike in other domains, a structured and community-based metadata for the wider mobility domain has not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. The Metadata Guideline clarifies the overall goals, previous works on metadata specification and harmonisation, the working process, concrete deliverables and future prospects of mobilityDCAT-AP.
 
-******1. What is mobilityDCAT-AP? ******
+**1. What is mobilityDCAT-AP?**
 
 This is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) is a pure model with syntax and semantics definitions for data to be communicated. The elements of this conceptual model were then mapped to corresponding RDF elements (see point 5). 
 
