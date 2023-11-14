@@ -2,7 +2,8 @@ Authors: Peter Lubrich / Eva Thelisson
 
 This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232.
 
-This Metadata Guideline presents the formal metadata specification for mobility data portals as an extension of DCAT-AP, called mobilityDCAT-AP. 
+This Metadata Accompanying Guideline serves as a practical orientation for users of mobilityDCAT-AP. This includes additional explanations and examples for specific vocabulary elements, recommendations for metadata handling and exposure on individual IT systems, as well as advice on metadata quality and validation processes. This Guideline presents the formal metadata specification for mobility data portals as an extension of DCAT-AP, called mobilityDCAT-AP. 
+
 Unlike in other domains, a structured and community-based metadata for the wider mobility domain has not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. The Metadata Guideline clarifies the overall goals, previous works on metadata specification and harmonisation, the working process, concrete deliverables and future prospects of mobilityDCAT-AP.
 
 **1. What is mobilityDCAT-AP?**
@@ -23,23 +24,22 @@ The mobility data ecosystem consists of different elements that complement and r
 
 **5. What is the Resource Description Framework (RDF) Vocabulary?**
 
-RDF data representations are based on a data model architecture that includes classes and properties. As mobilityDCAT-AP is planned as an extension to DCAT-AP [7], the first step was to check if and how existing elements from the DCAT-AP vocab-ulary correspond to the elements of the conceptual model. In fact, many existing ele-ments could be reused, although some definitions and usage notes had to be rewritten, and some obligation levels had to be changed. Further, additional classes and properties from other vocabularies were incorporated. For example, the quality description of a data offer, being an essential aspect to be provided via metadata, was considered by reusing the established Data Quality Vocabulary [16], which is another RDF vocabu-lary.
-In cases where neither DCAT-AP nor any other known RDF vocabulary provided applicable elements, mobilityDCAT-AP added its own vocabulary elements. These ad-ditions aim at capturing some specific characteristics and features of mobility data. This is done by creating a separate namespace “mobilitydcatap:” and individual class/prop-erty declarations. Among other things, a property “mobilitydcatap:transportMode” has been introduced this way. mobilityDCAT-AP has also re-moved some optional prop-erties from DCAT-AP. The reason for this is the rather broad scope of DCAT-AP, and the aim to keep the vocabulary size of mobilityDCAT-AP as compact as possible.
-The final data model, comprising all RDF elements representing the conceptual model, was visualized as a Unified Modelling Language (UML) diagram. Fig. 2 shows central classes from this diagram, and selected properties, as embedded within such classes.
-Fig. 2. UML Diagram of mobilityDCAT-AP
-Accordingly, four central classes represent a hierarchical concept when describing metadata via mobilityDCAT-AP. Firstly, the Catalogue as such is described, i.e., being the metadata register in a data portal. Secondly, there is the Catalogue Record, which describes the metadata entry, including its publication date. Thirdly, the Dataset is de-scribed. In fact, most metadata elements are covered here, including the content theme; the spatial and temporal context; quality information and others. Finally, the
-5
-distribution describes a technical and organisational way to access the Dataset. In addi-tion to the data format (e.g., a machine-readable syntax standard), the licensing terms are described here. Some additional classes (not shown above) act to support these gen-eral classes.
+RDF data representations are based on a data model architecture that includes classes and properties. As mobilityDCAT-AP is planned as an extension to DCAT-AP, the first step was to check if and how existing elements from the DCAT-AP vocabulary correspond to the elements of the conceptual model. In fact, many existing ele-ments could be reused, although some definitions and usage notes had to be rewritten, and some obligation levels had to be changed. Further, additional classes and properties from other vocabularies were incorporated. For example, the quality description of a data offer, being an essential aspect to be provided via metadata, was considered by reusing the established Data Quality Vocabulary [16], which is another RDF vocabu-lary.
+In cases where neither DCAT-AP nor any other known RDF vocabulary provided applicable elements, mobilityDCAT-AP added its own vocabulary elements. These additions aim at capturing some specific characteristics and features of mobility data. This is done by creating a separate namespace “mobilitydcatap:” and individual class/property declarations. Among other things, a property “mobilitydcatap:transportMode” has been introduced this way. mobilityDCAT-AP has also re-moved some optional properties from DCAT-AP. The reason for this is the rather broad scope of DCAT-AP, and the aim to keep the vocabulary size of mobilityDCAT-AP as compact as possible.
+
+The final data model, comprising all RDF elements representing the conceptual model, was visualized as a Unified Modelling Language (UML) diagram.
+
+Four central classes represent a hierarchical concept, when describing metadata via mobilityDCAT-AP. Firstly, the Catalogue as such is described, i.e., being the metadata register in a data portal. Secondly, there is the Catalogue Record, which describes the metadata entry, including its publication date. Thirdly, the Dataset is described. In fact, most metadata elements are covered here, including the content theme, the spatial and temporal context, quality information and others. Finally, the distribution describes a technical and organisational way to access the Dataset. In addition to the data format (e.g., a machine-readable syntax standard), the licensing terms are described here. Some additional classes (not shown above) act to support these general classes.
+
 Some of the vocabulary elements are restricted in such a way that the possible expres-sions of the vocabulary are bound to predefined value lists. Such value lists are stored under Controlled Vocabularies. For example, the Controlled Vocabulary of the above-mentioned property “mobilitydcatap:transportMode” contains the values “car, truck, bike, pedestrian, etc.”. Such predefinitions aim at the unambiguous use of frequently used terms. In addition, Controlled Vocabularies are also expressed as RDF vocabular-ies and allow interoperable processing. For example, a Controlled Vocabulary could be provided in multi-lingual versions.
 
 
-What is the history of mobilityDCAT-AP? 
+**What is the history of mobilityDCAT-AP?** 
 
-As a starting point, the NAPCORE Metadata Working Group [5] defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders [15]. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs and other mobility portals, harmonisation exer-cises, and feedback from experts. Fig. 1 shows an aggregated view of the essential as-pects identified.
+As a starting point, the NAPCORE Metadata Working Group, defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs and other mobility portals, harmonisation exer-cises, and feedback from experts. Fig. 1 shows an aggregated view of the essential as-pects identified.
+
 Fig. 1. Essential aspects of mobility data – Basis for the conceptual model of mobilityDCAT-AP
-Such essential aspects were then disaggregated in much more detail, also considering mobility-related characteristics. For example, the aspect “Content info” was specified by the transport mode, the part of the transport network and other details covered by
-4
-the data offering. The final conceptual model was developed iteratively in a tabular format, listing essential metadata elements including definitions, obligation levels, and usage notes.
+Such essential aspects were then disaggregated in much more detail, also considering mobility-related characteristics. For example, the aspect “Content info” was specified by the transport mode, the part of the transport network and other details covered by the data offering. The final conceptual model was developed iteratively in a tabular format, listing essential metadata elements including definitions, obligation levels, and usage notes.
 
 (Refer to start of ReSpec page) 
 
@@ -61,7 +61,9 @@ How can I raise questions and issues abut mobilityDCAT-AP?
 
 Answer: 
 
-(Refer to GitHub) 
+User support is provided via a dedicated GitHub repository where users can interact with the editors, for example by raising questions and issues.
+There is also an online documentation of the mobilityDCAT-AP specification [17], including a human-readable vocabulary description, a set of usage notes, a set of machine-reada-ble serialisation formats to allow IT systems process the vocabulary, and schemas for automated conformance validation. 
+
 
 
 
