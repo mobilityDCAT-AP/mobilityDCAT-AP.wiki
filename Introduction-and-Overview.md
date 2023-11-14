@@ -2,9 +2,8 @@ Authors: Peter Lubrich / Eva Thelisson
 
 This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232.
 
-This Guideline presents the formal metadata specification for mobility data portals as an extension of DCAT-AP, called mobilityDCAT-AP. 
-
-Unlike in other domains, a structured and community-based metadata for the wider mobility domain has not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. The Guideline clarifies the overall goals, previous works on metadata specification and harmonisation, the working process, concrete deliverables and future prospects of mobilityDCAT-AP.
+This Metadata Guideline presents the formal metadata specification for mobility data portals as an extension of DCAT-AP, called mobilityDCAT-AP. 
+Unlike in other domains, a structured and community-based metadata for the wider mobility domain has not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. The Metadata Guideline clarifies the overall goals, previous works on metadata specification and harmonisation, the working process, concrete deliverables and future prospects of mobilityDCAT-AP.
 
 ****What is mobilityDCAT-AP? ****
 
@@ -12,7 +11,7 @@ This is a formal metadata specification for mobility data portals as an extensio
 
 **Why is mobilityDCAT-AP needed?**
 
-A formal metadata specification like mobilityDCAT-AP will facilitate interoperability and mobility data exchange among mobility data portals. It will also enable different data assets from different actors in the mobility system to be discoverable and accessible via Internet portals for mobility data. These portals have been developed all over the world in recent years. They often have specific spatial or thematic coverage e.g., providing public-transport timetable data for a specific region. In addition, legal obligations, such as those established at EU Level like the ITS- Directive and its Delegated Acts mandate the creation and population of such portals for enabling data exchanges. 
+A formal metadata specification like mobilityDCAT-AP may foster interoperability and mobility data exchange among mobility data portals. It will also enable different data assets from different actors in the mobility system to be discoverable and accessible via Internet portals for mobility data. These portals have been developed all over the world in recent years. They often have specific spatial or thematic coverage e.g., providing public-transport timetable data for a specific region. In addition, legal obligations, such as those established at EU Level like the ITS- Directive and its Delegated Acts mandate the creation and population of such portals for enabling data exchanges. 
 
 **What is the value of Metadata?**
 Metadata can be particularly helpful in understanding the features and options of corresponding data, especially in complex and ever-changing ITS environments [2]. Thus, mobilityDCAT-AP structures and harmonises data descriptions with a formal metadata specification. This specification provides precise and unambiguous metadata designations for any mobility related data offerings, facilitating harmonised, platform-independent metadata descriptions both in human-readable and machine-readable formats.
