@@ -1,0 +1,117 @@
+Authors: Peter Lubrich / Eva Thelisson
+
+This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232.
+
+This Guideline presents the formal metadata specification for mobility data portals as an extension of DCAT-AP, called mobilityDCAT-AP. 
+
+Unlike in other domains, a structured and community-based metadata for the wider mobility domain has not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. The Guideline clarifies the overall goals, previous works on metadata specification and harmonisation, the working process, concrete deliverables and future prospects of mobilityDCAT-AP.
+
+****What is mobilityDCAT-AP? ****
+
+This is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) is a pure model with syntax and semantics definitions for data to be communicated. One scenario could be that mobility data is offered on a data portal, and is intended to be found, assessed and reused by data users. 
+
+**Why is mobilityDCAT-AP needed?**
+
+A formal metadata specification like mobilityDCAT-AP will facilitate interoperability and mobility data exchange among mobility data portals. It will also enable different data assets from different actors in the mobility system to be discoverable and accessible via Internet portals for mobility data. These portals have been developed all over the world in recent years. They often have specific spatial or thematic coverage e.g., providing public-transport timetable data for a specific region. In addition, legal obligations, such as those established at EU Level like the ITS- Directive and its Delegated Acts mandate the creation and population of such portals for enabling data exchanges. 
+
+**What is the value of Metadata?**
+Metadata can be particularly helpful in understanding the features and options of corresponding data, especially in complex and ever-changing ITS environments [2]. Thus, mobilityDCAT-AP structures and harmonises data descriptions with a formal metadata specification. This specification provides precise and unambiguous metadata designations for any mobility related data offerings, facilitating harmonised, platform-independent metadata descriptions both in human-readable and machine-readable formats.
+
+An important driver for such metadata specification is found in the context of interoperability. The mobility data ecosystem consists of different elements that complement and relate to each other. For example, a single data set may be bound to a single use case or a single region. To get a complete picture, multiple data sources from multiple portals may need to be combined. However, handling multiple data sources requires that the corresponding metadata are interoperable in terms of semantics and syntax. Interoperability depends on domain-specific metadata specifications or standards [3]. They aim to provide an agreed and uniform way of describing metadata, regardless of the metadata origin or user. They precise formal structures, vocabularies and agreements on their use. Another driver is the need for efficient ways of storing and sharing metadata, giving a key role to Resource Description Framework (RDF), which is also a prerequisite for Linked Data and Semantic Web concepts [4]. As a result, many of the established metadata standards and specifications are based on RDF.
+
+
+**RDF Vocabulary**
+
+The elements of the conceptual model were then mapped to corresponding RDF ele-ments. RDF data representations are based on a data model architecture that includes classes and properties. As mobilityDCAT-AP is planned as an extension to DCAT-AP [7], the first step was to check if and how existing elements from the DCAT-AP vocab-ulary correspond to the elements of the conceptual model. In fact, many existing ele-ments could be reused, although some definitions and usage notes had to be rewritten, and some obligation levels had to be changed. Further, additional classes and properties from other vocabularies were incorporated. For example, the quality description of a data offer, being an essential aspect to be provided via metadata, was considered by reusing the established Data Quality Vocabulary [16], which is another RDF vocabu-lary.
+In cases where neither DCAT-AP nor any other known RDF vocabulary provided applicable elements, mobilityDCAT-AP added its own vocabulary elements. These ad-ditions aim at capturing some specific characteristics and features of mobility data. This is done by creating a separate namespace “mobilitydcatap:” and individual class/prop-erty declarations. Among other things, a property “mobilitydcatap:transportMode” has been introduced this way. mobilityDCAT-AP has also re-moved some optional prop-erties from DCAT-AP. The reason for this is the rather broad scope of DCAT-AP, and the aim to keep the vocabulary size of mobilityDCAT-AP as compact as possible.
+The final data model, comprising all RDF elements representing the conceptual model, was visualized as a Unified Modelling Language (UML) diagram. Fig. 2 shows central classes from this diagram, and selected properties, as embedded within such classes.
+Fig. 2. UML Diagram of mobilityDCAT-AP
+Accordingly, four central classes represent a hierarchical concept when describing metadata via mobilityDCAT-AP. Firstly, the Catalogue as such is described, i.e., being the metadata register in a data portal. Secondly, there is the Catalogue Record, which describes the metadata entry, including its publication date. Thirdly, the Dataset is de-scribed. In fact, most metadata elements are covered here, including the content theme; the spatial and temporal context; quality information and others. Finally, the
+5
+distribution describes a technical and organisational way to access the Dataset. In addi-tion to the data format (e.g., a machine-readable syntax standard), the licensing terms are described here. Some additional classes (not shown above) act to support these gen-eral classes.
+Some of the vocabulary elements are restricted in such a way that the possible expres-sions of the vocabulary are bound to predefined value lists. Such value lists are stored under Controlled Vocabularies. For example, the Controlled Vocabulary of the above-mentioned property “mobilitydcatap:transportMode” contains the values “car, truck, bike, pedestrian, etc.”. Such predefinitions aim at the unambiguous use of frequently used terms. In addition, Controlled Vocabularies are also expressed as RDF vocabular-ies and allow interoperable processing. For example, a Controlled Vocabulary could be provided in multi-lingual versions.
+
+
+What is the history of mobilityDCAT-AP? 
+
+As a starting point, the NAPCORE Metadata Working Group [5] defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders [15]. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs and other mobility portals, harmonisation exer-cises, and feedback from experts. Fig. 1 shows an aggregated view of the essential as-pects identified.
+Fig. 1. Essential aspects of mobility data – Basis for the conceptual model of mobilityDCAT-AP
+Such essential aspects were then disaggregated in much more detail, also considering mobility-related characteristics. For example, the aspect “Content info” was specified by the transport mode, the part of the transport network and other details covered by
+4
+the data offering. The final conceptual model was developed iteratively in a tabular format, listing essential metadata elements including definitions, obligation levels, and usage notes.
+
+(Refer to start of ReSpec page) 
+
+
+
+Question: 
+
+Who are the authors of mobilityDCAT-AP? 
+
+Answer: 
+
+(Explain NAPCORE, list SWG 4.4. partners) 
+
+
+
+Question: 
+
+How can I raise questions and issues abut mobilityDCAT-AP? 
+
+Answer: 
+
+(Refer to GitHub) 
+
+
+
+Question: 
+
+How is mobilityDCAT-AP governed and maintained? 
+
+Answer: 
+
+(Refer to Ed’s work) 
+
+
+
+
+
+Question: 
+
+How does mobilityDCAT-AP affect the functionalities of a NAP? 
+
+Answer: 
+
+First, mobilityDCAT-AP might be the baseline of the data model of the metadata registry on a NAP system.  
+
+Second, mobilityDCAT-AP will affect any user interactions on a NAP system, which have to do with the above-mentioned data model. This has to do with the entry, search and look of dataset descriptions (the so-called metadata). Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUIs on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUIs, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”).  
+
+(show example from GUI on German NAP) 
+
+Third, mobilityDCAT-AP might be used as a format template when exporting metadata from NAP in a machine-readable format e.g., via an API or a harvesting mechanism. This is the basic function when exchanging metadata between NAPs or other portals in an interoperable manner. 
+
+
+
+Question: 
+
+Does mobilityDCAT-AP constitute the entire data model of the NAP metadata registry on a NAP? 
+
+Answer: 
+
+No, NAP deployers can adopt metadata elements from mobilityDCAT-AP and/or add proprietary metadata elements. For example, a deployer could make an optional mobilityDCAT-AP element mandatory. Or he could introduce an element that has not been defined by mobilityDCAT-AP, see also question xxx. 
+
+
+
+Question: 
+
+How does a mobilityDCAT-AP-compliant data structure look like? 
+
+Answer: 
+
+The data structure is important when querying and exporting NAP metadata in a machine-readable format (see question above). 
+
+Corresponding data should use the serialization formats suggested by mobilityDCAT-AP (link to RDF/XML ect. on ReSpec page). 
+
+Following the definitions of mandatory classes in the mobilityDCAT-AP data model, a fully-compliant data structure should contain the information on one instance of the class Catalogue (link to class def on ReSpec), at least one instance of the class Catalogue Record (dito), and instances of the corresponding classes Dataset (dito) and Distribution (dito). These four classes correspond to the four central classes by the mobilityDCAT-AP data model (link to ReSpec). 
+
+In practice, the files should correspond to the content of a query from an NAP system. E.g., when on only one dataset is queried, the information under the corresponding instances of the Dataset and Distribution classes should be communicated. In contrast, when the entire metadata registry is queried, all information from all instances of all four classes should be communicated.
