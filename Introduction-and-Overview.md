@@ -41,25 +41,15 @@ As a starting point, the NAPCORE Metadata Working Group, defined a roadmap for t
 Fig. 1. Essential aspects of mobility data – Basis for the conceptual model of mobilityDCAT-AP
 Such essential aspects were then disaggregated in much more detail, also considering mobility-related characteristics. For example, the aspect “Content info” was specified by the transport mode, the part of the transport network and other details covered by the data offering. The final conceptual model was developed iteratively in a tabular format, listing essential metadata elements including definitions, obligation levels, and usage notes.
 
-(Refer to start of ReSpec page) 
+(Refer to start of ReSpec page)  
 
+**Who are the authors of mobilityDCAT-AP? **
 
+mobilityDCAT-AP is a project resulting from the European project NAPCORE. NAPCORE aims at create a coordination mechanisms among member states to foster data exchange on mobility in Europe. This project started in April 2021 and continue until 31.12.2024.
+ 
+The authors of mobilityDCAT-AP are all members of the NAPCORE Working group on metadata : Peter Lubrich, Petr Bures, Lina Molinas Comet, Mario Scrocca, Evangelos Mitsakis, Chrysostomos Mylonas, Maria Stavara, Mihai Niculescu, Anastasia Founta, Ligia Conceiçao, Eva Thelisson.
 
-Question: 
-
-Who are the authors of mobilityDCAT-AP? 
-
-Answer: 
-
-(Explain NAPCORE, list SWG 4.4. partners) 
-
-
-
-Question: 
-
-How can I raise questions and issues abut mobilityDCAT-AP? 
-
-Answer: 
+**How can I raise questions and issues abut mobilityDCAT-AP? **
 
 User support is provided via a dedicated GitHub repository where users can interact with the editors, for example by raising questions and issues.
 There is also an online documentation of the mobilityDCAT-AP specification [17], including a human-readable vocabulary description, a set of usage notes, a set of machine-reada-ble serialisation formats to allow IT systems process the vocabulary, and schemas for automated conformance validation. 
