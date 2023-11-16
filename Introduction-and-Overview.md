@@ -37,9 +37,6 @@ Some of the vocabulary elements are restricted in such a way that the possible e
 
 As a starting point, the NAPCORE Metadata Working Group, defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs and other mobility portals, harmonisation exer-cises, and feedback from experts. Fig. 1 shows an aggregated view of the essential aspects identified.
 
-Fig. 1. Essential aspects of mobility data – Basis for the conceptual model of mobilityDCAT-AP
-Such essential aspects were then disaggregated in much more detail, also considering mobility-related characteristics. For example, the aspect “Content info” was specified by the transport mode, the part of the transport network and other details covered by the data offering. The final conceptual model was developed iteratively in a tabular format, listing essential metadata elements including definitions, obligation levels, and usage notes.
-
 (Refer to start of ReSpec page)  
 
 **Who are the authors of mobilityDCAT-AP? **
