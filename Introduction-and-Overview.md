@@ -54,7 +54,9 @@ The authors of mobilityDCAT-AP are all members of the NAPCORE Working group on m
 **How can I raise questions and issues abut mobilityDCAT-AP? **
 
 User support is provided via a dedicated GitHub repository where users can interact with the editors, for example by raising questions and issues.
-There is also an online documentation of the mobilityDCAT-AP specification [17], including a human-readable vocabulary description, a set of usage notes, a set of machine-reada-ble serialisation formats to allow IT systems process the vocabulary, and schemas for automated conformance validation. 
+There is also an online documentation of the mobilityDCAT-AP specification, including a human-readable vocabulary description, a set of usage notes, a set of machine-reada-ble serialisation formats to allow IT systems process the vocabulary, and schemas for automated conformance validation. 
+
+Any problems encountered or suggestions for new functionalities can be submitted as [issues on the mobilityDCAT-AP repository on GitHub](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/issues). A short guideline for submitting issues can be found at [SEMICeu/DCAT-AP/wiki/Submission-guidelines](https://github.com/SEMICeu/DCAT-AP/wiki/Submission-guidelines).
 
 
 
