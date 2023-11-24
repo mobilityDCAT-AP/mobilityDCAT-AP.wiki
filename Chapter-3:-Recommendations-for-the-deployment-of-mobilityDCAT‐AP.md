@@ -1,4 +1,5 @@
-Authors: Peter Lubrich, Ben Witsch, Jasper Beernaerts, Sara de Oliveira
+Authors: Peter Lubrich, Ben Witsch, Jasper Beernaerts, Sara de Oliveira  
+  
 This chapter serves as an operational manual to guide NAP operators in the implementation phase of mobilityDCAT-AP.
 This chapter is formulated in a FAQ (Frequently Asked Questions) structure.
 
