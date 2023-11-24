@@ -4,6 +4,8 @@ This chapter serves as an operational manual to guide NAP operators in the imple
 This chapter is formulated in a FAQ (Frequently Asked Questions) structure.
 
 _Question:_
+***
+
 
 How should I implement mobilityDCAT-AP?
 _Answer:_
@@ -52,3 +54,5 @@ _Answer:_
 No, even if all elements from mobilityDCAT-AP are meant to be exchanged, it does not need that they are explicitly visible to external users. For example, the information about the contact point for a specific dataset may contain an email address. The NAP deployer may stipulate that such contact information remains restricted or even anonymous. Thus, the NAP deployer might impose visibility constraints regarding the exposure of such information to external users. However, mobilityDCAT-AP does not prescribe visibility constraints.
 
 
+
+***
