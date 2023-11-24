@@ -2,12 +2,11 @@ Authors: Peter Lubrich / Eva Thelisson
 
 This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232.
 
-This Metadata Accompanying Guideline serves as a practical orientation for users of mobilityDCAT-AP. This includes additional explanations and examples for specific vocabulary elements, recommendations for metadata handling and exposure on individual IT systems, as well as advice on metadata quality and validation processes. This Guideline presents the formal metadata specification for mobility data portals as an extension of DCAT-AP, called mobilityDCAT-AP. 
-
-Unlike in other domains, a structured and community-based metadata for the wider mobility domain has not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. The Metadata Guideline clarifies the overall goals, previous works on metadata specification and harmonisation, the working process, concrete deliverables and future prospects of mobilityDCAT-AP.
+This mobilityDCAT-AP Wikipage serves as a practical orientation for users of mobilityDCAT-AP. This includes additional explanations and examples for specific vocabulary elements, recommendations for metadata handling and exposure on individual IT systems, as well as advice on metadata quality and validation processes. This Wikipage is an addendum to the formal metadata specification for mobility data portals as an extension of DCAT-AP, called mobilityDCAT-AP. 
 
 **1. What is mobilityDCAT-AP?**
-
+Unlike in other domains, a structured and community-based metadata for the wider mobility domain has not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. The Metadata Guideline clarifies the overall goals, previous works on metadata specification and harmonisation, the working process, concrete deliverables and future prospects of mobilityDCAT-AP.
+  
 mobilityDCAT-AP is an initiative of the [NAPCORE (National Access Point Coordination Organisation for Europe)](https://napcore.eu/), a formed organisation to coordinate and harmonise more than 30 mobility data platforms across Europe.
 
 mobilityDCAT-AP is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) is a pure model with syntax and semantics definitions for data to be communicated. The elements of this conceptual model were then mapped to corresponding RDF elements (see point 5). 
@@ -45,13 +44,13 @@ As a starting point, the NAPCORE Metadata Working Group, defined a roadmap for t
 
 (Refer to start of ReSpec page)  
 
-**Who are the authors of mobilityDCAT-AP? **
+**7. Who are the authors of mobilityDCAT-AP? **
 
 mobilityDCAT-AP is a project resulting from the European project NAPCORE. NAPCORE aims at create a coordination mechanisms among member states to foster data exchange on mobility in Europe. This project started in April 2021 and continue until 31.12.2024.
  
-The authors of mobilityDCAT-AP are all members of the NAPCORE Working group on metadata : Peter Lubrich, Petr Bures, Lina Molinas Comet, Mario Scrocca, Evangelos Mitsakis, Chrysostomos Mylonas, Maria Stavara, Mihai Niculescu, Anastasia Founta, Ligia Conceiçao, Eva Thelisson.
+The collaborators of mobilityDCAT-AP are named in the [Acknowledgements](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#ack)
 
-**How can I raise questions and issues abut mobilityDCAT-AP? **
+**8. How can I raise questions and issues abut mobilityDCAT-AP? **
 
 User support is provided via a dedicated GitHub repository where users can interact with the editors, for example by raising questions and issues.
 There is also an online documentation of the mobilityDCAT-AP specification, including a human-readable vocabulary description, a set of usage notes, a set of machine-reada-ble serialisation formats to allow IT systems process the vocabulary, and schemas for automated conformance validation. 
@@ -59,25 +58,12 @@ There is also an online documentation of the mobilityDCAT-AP specification, incl
 Any problems encountered or suggestions for new functionalities can be submitted as [issues on the mobilityDCAT-AP repository on GitHub](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/issues). A short guideline for submitting issues can be found at [SEMICeu/DCAT-AP/wiki/Submission-guidelines](https://github.com/SEMICeu/DCAT-AP/wiki/Submission-guidelines).
 
 
-
-
-Question: 
-
-How is mobilityDCAT-AP governed and maintained? 
-
-Answer: 
+**9. How is mobilityDCAT-AP governed and maintained? **
 
 (Refer to Ed’s work) 
 
 
-
-
-
-Question: 
-
-How does mobilityDCAT-AP affect the functionalities of a NAP? 
-
-Answer: 
+**10. How does mobilityDCAT-AP affect the functionalities of a NAP? 
 
 First, mobilityDCAT-AP might be the baseline of the data model of the metadata registry on a NAP system.  
 
@@ -88,22 +74,13 @@ Second, mobilityDCAT-AP will affect any user interactions on a NAP system, which
 Third, mobilityDCAT-AP might be used as a format template when exporting metadata from NAP in a machine-readable format e.g., via an API or a harvesting mechanism. This is the basic function when exchanging metadata between NAPs or other portals in an interoperable manner. 
 
 
-
-Question: 
-
-Does mobilityDCAT-AP constitute the entire data model of the NAP metadata registry on a NAP? 
-
-Answer: 
+**11. Does mobilityDCAT-AP constitute the entire data model of the NAP metadata registry on a NAP? **
 
 No, NAP deployers can adopt metadata elements from mobilityDCAT-AP and/or add proprietary metadata elements. For example, a deployer could make an optional mobilityDCAT-AP element mandatory. Or he could introduce an element that has not been defined by mobilityDCAT-AP, see also question xxx. 
 
 
 
-Question: 
-
-How does a mobilityDCAT-AP-compliant data structure look like? 
-
-Answer: 
+**12. How does a mobilityDCAT-AP-compliant data structure look like?** 
 
 The data structure is important when querying and exporting NAP metadata in a machine-readable format (see question above). 
 
