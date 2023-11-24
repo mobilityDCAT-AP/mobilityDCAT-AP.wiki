@@ -21,4 +21,3 @@ Some text already formulated on DCAT-AP website:​
 
 https://joinup.ec.europa.eu/release/how-should-dctspatial-and-dctlocation-be-used​
 
-Authors: 
