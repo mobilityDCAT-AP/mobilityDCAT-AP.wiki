@@ -5,8 +5,6 @@ This chapter is formulated in a FAQ (Frequently Asked Questions) structure.
 
 _Question:_
 ***
-
-
 How should I implement mobilityDCAT-AP?
 _Answer:_
 
