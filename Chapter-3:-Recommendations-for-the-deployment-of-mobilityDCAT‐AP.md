@@ -4,8 +4,8 @@ This chapter serves as an operational manual to guide NAP operators in the imple
 This chapter is formulated in a FAQ (Frequently Asked Questions) structure.
 
 _Question:_
-***
-How should I implement mobilityDCAT-AP?
+  
+How should I implement mobilityDCAT-AP?  
 _Answer:_
 
 As a part of the information model for the metadata registry of the NAP system. The implementation might be a prerequisite for newly developed NAPs (e.g., via a specification sheet for an IT deployer) or an upgrade topic for existing NAPs (e.g., as a change request for an IT deployer).
