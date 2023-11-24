@@ -1,9 +1,5 @@
 Authors: Peter Lubrich / Eva Thelisson
 
-This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232.
-
-This mobilityDCAT-AP Wikipage serves as a practical orientation for users of mobilityDCAT-AP. This includes additional explanations and examples for specific vocabulary elements, recommendations for metadata handling and exposure on individual IT systems, as well as advice on metadata quality and validation processes. This Wikipage is an addendum to the formal metadata specification for mobility data portals as an extension of DCAT-AP, called mobilityDCAT-AP. 
-
 ## 1. What is mobilityDCAT-AP?  
 Unlike in other domains, a structured and community-based metadata for the wider mobility domain has not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. The Metadata Guideline clarifies the overall goals, previous works on metadata specification and harmonisation, the working process, concrete deliverables and future prospects of mobilityDCAT-AP.
   
@@ -14,6 +10,8 @@ mobilityDCAT-AP is a formal metadata specification for mobility data portals as 
 The latest version of the mobilityDCAT-AP (v1.0.0) is available:
 
 https://w3id.org/mobilitydcat-ap/releases/
+
+This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232.  
 
 ## 2. Why is mobilityDCAT-AP useful?
   
