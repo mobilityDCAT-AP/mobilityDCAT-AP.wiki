@@ -1,4 +1,9 @@
-# 2.1 Formatting of a dataset​ (Peter Lubrich)
+# 2.1 Mobility Data Theme (Peter Lubrich)
+
+Discussion about legacy / national vocabularies (emails with Jonas)
+
+
+# 2.2 Formatting of a dataset​ (Peter Lubrich)
 
 The formatting of a single distribution is done via the following four layers:
 
@@ -11,7 +16,7 @@ Values on dct:format and mobilitydcatap:mobilityDataStandard are mandatory, the 
 Controlled vocabularies for these layers are to be used.
 ​
 
-# 2.2 Geographical coverage​ (Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene)
+# 2.3 Geographical coverage​ (Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene)
 
 Explain how it can/should be described​
 
