@@ -7,7 +7,7 @@ mobilityDCAT-AP is an initiative of the [NAPCORE (National Access Point Coordina
 
 mobilityDCAT-AP is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) is a pure model with syntax and semantics definitions for data to be communicated. The elements of this conceptual model were then mapped to corresponding RDF elements (see point 5). 
 
-The latest version of the mobilityDCAT-AP is available:
+The latest version of the mobilityDCAT-AP is available at:
 
 https://w3id.org/mobilitydcat-ap/releases/
 
@@ -17,7 +17,7 @@ This work has been carried out in the context of NAPCORE, an EU-cofunded Program
   
 A formal metadata specification like mobilityDCAT-AP may foster interoperability and mobility data exchange among mobility data portals. It will also enable different data assets from different actors in the mobility system to be discoverable and accessible via Internet portals for mobility data. These portals have been developed all over the world in recent years. They often have specific spatial or thematic coverage e.g., providing public-transport timetable data for a specific region. In addition, legal obligations, such as those established at EU Level like the ITS- Directive and its Delegated Acts mandate the creation and population of such portals for enabling data exchanges. One scenario could be that mobility data is offered on a data portal, and is intended to be found, assessed and reused by data users. 
 
-## 3. Why are Metadata useful?
+## 3. Why are metadata useful?
 
 Metadata can help understanding the features and options of corresponding data, especially in complex and ever-changing ITS environments [2]. Thus, mobilityDCAT-AP structures and harmonises data descriptions with a formal metadata specification. This specification provides precise and unambiguous metadata designations for any mobility related data offerings, facilitating harmonised, platform-independent metadata descriptions both in human-readable and machine-readable formats.
 
@@ -38,7 +38,7 @@ Some of the vocabulary elements are restricted in such a way that the possible e
 
 ## 6. What is the history of mobilityDCAT-AP? 
 
-As a starting point, the NAPCORE Metadata Working Group, defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs and other mobility portals, harmonisation exer-cises, and feedback from experts. Fig. 1 shows an aggregated view of the essential aspects identified.
+As a starting point, the NAPCORE Metadata Working Group, defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs (National Access Points) and other mobility portals, harmonisation exer-cises, and feedback from experts. Fig. 1 shows an aggregated view of the essential aspects identified.
 
 (Refer to start of ReSpec page)  
 
@@ -73,7 +73,7 @@ Third, mobilityDCAT-AP might be used as a format template when exporting metadat
 
 ## 11. Does mobilityDCAT-AP constitute the entire data model of the NAP metadata registry on a NAP?
 
-No, NAP deployers can adopt metadata elements from mobilityDCAT-AP and/or add proprietary metadata elements. For example, a deployer could make an optional mobilityDCAT-AP element mandatory. Or he could introduce an element that has not been defined by mobilityDCAT-AP, see also question xxx. 
+No, NAP deployers can adopt metadata elements from mobilityDCAT-AP and/or add proprietary metadata elements. For example, a deployer could make an optional mobilityDCAT-AP element mandatory. Or they could introduce an element that has not been defined by mobilityDCAT-AP, see also question xxx. 
 
 
 ## 12. How does a mobilityDCAT-AP-compliant data structure look like? 
@@ -82,6 +82,6 @@ The data structure is important when querying and exporting NAP metadata in a ma
 
 Corresponding data should use the serialization formats suggested by mobilityDCAT-AP (link to RDF/XML ect. on ReSpec page). 
 
-Following the definitions of mandatory classes in the mobilityDCAT-AP data model, a fully-compliant data structure should contain the information on one instance of the class Catalogue (link to class def on ReSpec), at least one instance of the class Catalogue Record (dito), and instances of the corresponding classes Dataset (dito) and Distribution (dito). These four classes correspond to the four central classes by the mobilityDCAT-AP data model (link to ReSpec). 
+Following the definitions of mandatory classes in the mobilityDCAT-AP data model, a fully-compliant data structure should contain the information on one instance of the class Catalogue (link to class def on ReSpec), at least one instance of the class Catalogue Record (ditto), and instances of the corresponding classes Dataset (ditto) and Distribution (ditto). These four classes correspond to the four central classes by the mobilityDCAT-AP data model (link to ReSpec). 
 
 In practice, the files should correspond to the content of a query from an NAP system. E.g., when on only one dataset is queried, the information under the corresponding instances of the Dataset and Distribution classes should be communicated. In contrast, when the entire metadata registry is queried, all information from all instances of all four classes should be communicated.
