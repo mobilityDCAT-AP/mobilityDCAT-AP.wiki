@@ -22,7 +22,7 @@ First brainstorming done in Thessaloniki meeting, see notes at [Sharepoint](http
 
 Goal of this sub-chapter: Explain how a georeference for one data set (property "dct:spatial" under class Dataset)  can/should be described​!
 
-There are several options: by spatial regions (=geographic coordinates) and/or named place (?Controlled vocabulary)​
+There are several options: by spatial regions (=geographic coordinates) and/or named place (=Controlled vocabulary)​
 
 Some text already formulated on DCAT-AP website:​
 
