@@ -26,3 +26,8 @@ Some text already formulated on DCAT-AP website:​
 
 https://joinup.ec.europa.eu/release/how-should-dctspatial-and-dctlocation-be-used​
 
+Potential questions in this context: (Petr)
+
+What of the georeference options under property "dct:spatial" (under class Dataset) are recommended? -> make a recommendation!
+
+How does the "dct:spatial" property support/enable geographic search of datasets on a NAP portal? -> discuss!
