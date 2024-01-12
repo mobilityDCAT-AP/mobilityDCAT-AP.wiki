@@ -53,3 +53,5 @@ concrete deployment examples/step-by-step instructions/code snippets , e.g., bas
 what to do if a portal hosts both transport and non-transport data ? (Hilde)
 
 conformance with DCAT-AP v3 ? (Jasper)
+
+usage of SHACL shapes for the validation (Lina?)
