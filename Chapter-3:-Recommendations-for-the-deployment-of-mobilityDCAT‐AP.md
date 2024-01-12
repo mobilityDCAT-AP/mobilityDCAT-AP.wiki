@@ -51,3 +51,5 @@ minimum profile (Mario)
 concrete deployment examples/step-by-step instructions/code snippets , e.g., based on CKAN (Petr)
 
 what to do if a portal hosts both transport and non-transport data ? (Hilde)
+
+conformance with DCAT-AP v3 ? (Jasper)
