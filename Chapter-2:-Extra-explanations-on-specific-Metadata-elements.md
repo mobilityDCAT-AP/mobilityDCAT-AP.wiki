@@ -18,9 +18,11 @@ Controlled vocabularies for these layers are to be used.
 
 # 2.3 Geographical coverage​ (Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene)
 
-Explain how it can/should be described​
+First brainstorming done in Thessaloniki meeting, see notes at [Sharepoint](https://rupprechtconsultde.sharepoint.com/:w:/r/sites/NAPCOREallpartners/Shared%20Documents/SubWG4.4/Work%20Items/Work%20Item%204.4.3.3%20Support%20%26%20dissemination%20to%20NAP%20operators/Accompanying%20Guideline/Notes%20from%20Writing%20Session%20on%20June%2016th,%202023/Accompanying%20document%20notes%20from%20the%20discussion%20group%20on%20geographical%20coverage.docx?d=w9261b97ad84347ccaf20f5aad47686ad&csf=1&web=1&e=wjAb6Q)
 
-Alternatives: by spatial regions (=geographic coordinates) and/or named place (Controlled vocabulary)​
+Goal of this sub-chapter: Explain how a georeference for one data set (property "dct:spatial" under class Dataset)  can/should be described​!
+
+There are several options: by spatial regions (=geographic coordinates) and/or named place (?Controlled vocabulary)​
 
 Some text already formulated on DCAT-AP website:​
 
@@ -28,6 +30,6 @@ https://joinup.ec.europa.eu/release/how-should-dctspatial-and-dctlocation-be-use
 
 Potential questions in this context: (Petr)
 
-What of the georeference options under property "dct:spatial" (under class Dataset) are recommended? -> make a recommendation!
+What of the georeference options are recommended, and how are they realised? -> make a recommendation!
 
 How does the "dct:spatial" property support/enable geographic search of datasets on a NAP portal? -> discuss!
