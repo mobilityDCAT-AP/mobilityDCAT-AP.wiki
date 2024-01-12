@@ -54,3 +54,8 @@ Guidelines:
 
 _Our Tip..._  
 One approach can be to implement a notification system that alerts users when the last metadata update has exceeded a specified time period. This system should automatically identify metadata that has not been updated within the specified time period and should reflect the maximum acceptable period for metadata to remain unchanged before it is considered outdated. These alerts or user feedback can be in the form of email notifications, dashboard alerts, or other suitable communication channels ensures that the metadata remains relevant, reliable, and useful for decision-making processes. 
+
+## 6. Placeholders
+further issues about security, privacy, accessibility (Rodolfo)  
+reference to horizontal quality framework (by NAPCORE WG3) (Petr)
+reference to MQA / Dashboard with quality assessment about "population completeness" (Petr)
