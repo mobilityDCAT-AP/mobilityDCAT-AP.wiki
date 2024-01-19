@@ -44,9 +44,15 @@ mobilityDCAT-AP has a lot in common with geoDCAT-AP: all default model elements 
  
 No, even if all elements from mobilityDCAT-AP are meant to be exchanged, it does not need that they are explicitly visible to external users. For example, the information about the contact point for a specific dataset may contain an email address. The NAP deployer may stipulate that such contact information remains restricted or even anonymous. Thus, the NAP deployer might impose visibility constraints regarding the exposure of such information to external users. However, mobilityDCAT-AP does not prescribe visibility constraints.
 
+## 10. What is the minimum metadata profile to be compliant with mobilityDCAT-AP?
+
+The minimum metadata profile to be implemented to be compliant with mobilityDCAT-AP should contain all the classes and properties defined as mandatory by the mobilityDCAT-AP specification. The diagram below summarizes these classes and properties and highlights in red the main modifications introduced by mobilityDCAT-AP with respect to DCAT-AP.
+
+<img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/mobilityDCAT-AP_minimum-profile.png" width="800">
+
 ## 9. Placeholder (to be populated later)
  
-minimum profile (Mario)
+minimum profile (Mario -> ADDED)
 
 concrete deployment examples/step-by-step instructions/code snippets , e.g., based on CKAN (Petr)
 
