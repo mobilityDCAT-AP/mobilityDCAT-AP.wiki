@@ -20,29 +20,31 @@ Controlled vocabularies for these layers are to be used.
 
 Authors: Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene
 
-The Geographical Coverage is used in mobilityDCAT-AP for the describing the spatial reference of a data catalogue (via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-spatial-coverage) or a dataset (via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage).
-
-In both cases, the Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) is used, which provides some options for describing the georeference.
-
-There are some usage notes under [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) giving some recommendations on such options. These recommendations are concretised next:
+The Geographical Coverage is used in mobilityDCAT-AP for the describing the spatial reference of a dataset via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage).
 
 
-<!---
+This property is expressed via the Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location).
+This class allows for some options when describing the georeference. There are some usage notes under [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) giving some recommendations on such options. These recommendations are concretised next:
 
-First brainstorming done in Thessaloniki meeting, see notes at [Sharepoint](https://rupprechtconsultde.sharepoint.com/:w:/r/sites/NAPCOREallpartners/Shared%20Documents/SubWG4.4/Work%20Items/Work%20Item%204.4.3.3%20Support%20%26%20dissemination%20to%20NAP%20operators/Accompanying%20Guideline/Notes%20from%20Writing%20Session%20on%20June%2016th,%202023/Accompanying%20document%20notes%20from%20the%20discussion%20group%20on%20geographical%20coverage.docx?d=w9261b97ad84347ccaf20f5aad47686ad&csf=1&web=1&e=wjAb6Q)
+The main goal of the georeference is to support and enable a geographic search of datasets on a NAP portal, so an efficient georeferencing should be sought.
 
-Goal of this sub-chapter: Explain how a georeference for one dataset (property "dct:spatial" under class Dataset) can/should be described​!
+First, the [ Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.0.2/) by the SEMIC group should be used. This vocabulary allows three concepts to be used: Location, Geometry, and Address. From these, Location and Geometry are used to specify instances of Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location).
 
-There are several options: by spatial regions (=geographic coordinates) and/or named place (=Controlled vocabulary)​
+As stated under the Usage Notes for this Class, a named place is preferred, such as a state, a region, a municipality etc.
 
-Some text already formulated on DCAT-AP website:​
+This done via declaring a predefined geoplace vocabulary under property [skos:inScheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer), and one or several values from this vocabulary under property [dct:identifier](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier).
 
-https://joinup.ec.europa.eu/release/how-should-dctspatial-and-dctlocation-be-used​
 
-Potential questions in this context: (Petr)
+Many geoplace vocabularies are structured in a hierarchic way, i.e., from higher to lower spatial units.
+From such geoplace vocabularies, we recommend using always the lowest unit covering the whole area of the described data set.
+In addition,  a higher hierarchical unit can be found by parsing the NUTS code and therefore added automatically by the NAP system.
 
-What of the georeference options are recommended, and how are they realised? -> make a recommendation!
+For example NUTS: http://data.europa.eu/nuts/code/CZ020 
 
-How does the "dct:spatial" property support/enable geographic search of datasets on a NAP portal? -> discuss!
+Geonames: http://sws.geonames.org/3339576 (https://www.geonames.org/)  
 
--->
+In NAP systems should be able to allow for a name search, i.e., looking up a specific name of an area, a city etc. across the datasets on a NAP. This is done via a mapping names with the corresponding codes or values of the used geoname vocabularies. of us = how? 
+
+ 
+
+
