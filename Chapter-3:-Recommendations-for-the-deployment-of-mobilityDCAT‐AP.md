@@ -10,7 +10,7 @@ Please note that such metadata database might include NAP-specific elements whic
  
 ## 2. When should I implement mobilityDCAT-AP?  
 
-As quickly as possible, to ensure harmonization and interoperability among NAPs. To avoid having to re-contact dataproviders to ask them to fill out additional metadata elements (required by mobilityDCAT-AP) after the initial for their data provision, it is advisable to implement mobilityDCAT-AP as quickly as possible. However, critical implementation points are: (a) the compatibility of the NAP system with mobilityDCAT-AP, which can be established via an IT deployment, see question xxx; and (b) the adaption of existing metadata entries towards mobilityDCAT-AP, see question xxx. 
+As quickly as possible, to ensure harmonization and interoperability among NAPs. To avoid having to re-contact dataproviders to ask them to fill out additional metadata elements (required by mobilityDCAT-AP) after their initial (non conformant) data provision, it is advisable to implement mobilityDCAT-AP as quickly as possible. However, critical implementation points are: (a) the compatibility of the NAP system with mobilityDCAT-AP, which can be established via an IT deployment, see question xxx; and (b) the adaption of existing metadata entries towards mobilityDCAT-AP, see question xxx. 
   
 
 ## 3. How do the mobilityDCAT-AP definitions affect the user experience on a NAP?   
