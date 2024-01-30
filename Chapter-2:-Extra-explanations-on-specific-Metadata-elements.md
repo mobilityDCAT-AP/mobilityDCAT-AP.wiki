@@ -56,8 +56,4 @@ A data provider
 \</dct:spatial\> 
 
 
-In NAP systems should be able to allow for a name search, i.e., looking up a specific name of an area, a city etc. across the datasets on a NAP. This is done via a mapping names with the corresponding codes or values of the used geoname vocabularies. of us = how? 
-
- 
-
-
+NAP systems should be able to allow for a name search, i.e., looking up a specific name of an area, a city etc. across the datasets on a NAP. This is done via a mapping names with the corresponding codes or values of the used geoname vocabulary. Thus, the NAP should host corresponding mapping tables.
