@@ -55,4 +55,4 @@ The data provider will enter the georeference from a predefined list of geonames
     </dct:spatial> 
 
 The NAP system will also parse the "CZ01" city code to the next higher level, the national level for Czechia "CZ0".
-A data seeker will be able to find the data sets either by searching "Praha" or "Chechia" (if free-text search text is provided), or by clicking on corresponding geonames from a drop-down menu, or by clicking on the city on a NAP (if a map-based search us provided.)
+A data seeker will be able to find the data sets either by searching "Praha" or "Chechia" (if free-text search text is provided), or by clicking on corresponding geonames from a drop-down menu, or by clicking on the city on a map (if a map-based search us provided.)
