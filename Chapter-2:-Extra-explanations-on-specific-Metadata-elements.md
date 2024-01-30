@@ -45,14 +45,15 @@ NAP systems should be able to allow for a name search, i.e., looking up a specif
 An example:
 
 A data provider wants to publish a dataset for the City of Prague. The NAP system is using NUTS as the geoplace vocabulary.
-The data provider will enter the georeference from a predefined list of geonames (e.g., from a drop-down list listing "Praha" among others); or enter a free-text name ("Praha"), or use a map to click on the city. In the latter both cases, the NAP system will try to match the entry to the predefined list. In all cases, the NAP system will save the georeference via the NUTS code "CZ01" in the internal metadata registry. The code for the corresponding metadata property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage) will look in a RDF/XML syntax as follows:
+The data provider will enter the georeference from a predefined list of geonames (e.g., from a drop-down list listing "Praha city" among others); or enter a free-text name ("Praha city"), or use a map to click on the city. In the latter both cases, the NAP system will try to match the entry to the predefined list. In all cases, the NAP system will save the georeference via the NUTS code "CZ010" in the internal metadata registry. The code for the corresponding metadata property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage) will look in a RDF/XML syntax as follows:
 
     <dct:spatial>
        <dct:Location>
           <skos:inScheme rdf:resource="http://publications.europa.eu/resource/authority/notation-type/NUTS">          
-          <dct:identifier rdf:resource="http://data.europa.eu/nuts/code/CZ01"> 
+          <dct:identifier rdf:resource="http://data.europa.eu/nuts/code/CZ010"> 
        </dct:Location> 
     </dct:spatial> 
 
-The NAP system will also parse the "CZ01" city code to the next higher level, the national level for Czechia "CZ0".
-A data seeker will be able to find the data sets either by searching "Praha" or "Chechia" (if free-text search text is provided), or by clicking on corresponding geonames from a drop-down menu, or by clicking on the city on a map (if a map-based search us provided.)
+The NAP system will also parse the "CZ010" city code to the next higher level, the regional level (Praha region) "CZ01", and the national level for Czech Republic "CZ0".
+A data seeker will be able to find the corresponding dataset either by searching "Praha city" or "Praha region" or "Czech Republic" (if free-text search text is provided), or by clicking on corresponding geonames from a drop-down menu, or by clicking on the city on a map (if a map-based search is provided.)
+There might be cases, when the data seeker wants to only find datasets which cover the entire region or country. So, he is not interested for datasets which only cover one city, for example. In this case, the above search option for "Czech Republic" would be useless. It is thus recommended to refine the search function in a NAP system with options to be selected by the data seeker (E.g., checkboxes like "search only for datasets for entire spatial unit" vs. "search also for datasets partially covering spatial unit"). 
