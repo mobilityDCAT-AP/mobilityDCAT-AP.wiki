@@ -26,7 +26,7 @@ The Geographical Coverage is used in mobilityDCAT-AP for the describing the spat
 This property is expressed via the Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location).
 This class allows for some options when describing the georeference. There are some usage notes under [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) giving some recommendations on such options. These recommendations are concretised next:
 
-The main goal of the georeference is to support and enable a geographic search of datasets on a NAP portal, so an efficient georeferencing should be sought.
+The main goal of the georeference is to support and enable a geographic search of datasets on a NAP portal, so an efficient georeferencing method should be sought.
 
 First, the [ Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.0.2/) by the SEMIC group should be used. This vocabulary allows three concepts to be used: Location, Geometry, and Address. From these, Location and Geometry are used to specify instances of Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location).
 
