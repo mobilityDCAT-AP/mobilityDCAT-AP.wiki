@@ -16,11 +16,11 @@ Values on dct:format and mobilitydcatap:mobilityDataStandard are mandatory, the 
 Controlled vocabularies for these layers are to be used.
 ​
 
-# 2.3 Geographical coverage​ (Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene)
+# 2.3 Geographical coverage​ (Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene, Jasper Beernaerts)
 
 First brainstorming done in Thessaloniki meeting, see notes at [Sharepoint](https://rupprechtconsultde.sharepoint.com/:w:/r/sites/NAPCOREallpartners/Shared%20Documents/SubWG4.4/Work%20Items/Work%20Item%204.4.3.3%20Support%20%26%20dissemination%20to%20NAP%20operators/Accompanying%20Guideline/Notes%20from%20Writing%20Session%20on%20June%2016th,%202023/Accompanying%20document%20notes%20from%20the%20discussion%20group%20on%20geographical%20coverage.docx?d=w9261b97ad84347ccaf20f5aad47686ad&csf=1&web=1&e=wjAb6Q)
 
-Goal of this sub-chapter: Explain how a georeference for one data set (property "dct:spatial" under class Dataset)  can/should be described​!
+Goal of this sub-chapter: Explain how a georeference for one dataset (property "dct:spatial" under class Dataset) can/should be described​!
 
 There are several options: by spatial regions (=geographic coordinates) and/or named place (=Controlled vocabulary)​
 
