@@ -9,11 +9,10 @@ Challenge: Incomplete metadata can lead to missing or insufficient information, 
 Guidelines:  
 * a)	Provide clear instructions and guidelines (clear definitions) to data providers on the metadata elements.
 * b)	Implement automated checks to identify and prompt users to provide the missing information.
-* c)	Clearly define the mandatory fields in the mobilityDCAT-AP model and ensure they are filled.
+* c)	Clearly define the mandatory fields in the mobilityDCAT-AP model and ensure they are filled in.
 
 _Our Tip..._  
-To ensure flexibility when necessary, consider the following approach regarding mandatory fields: If the reality of a specific member state and/or authorities does not justify making a particular field mandatory, it may be advisable to designate that field as non-mandatory or optional. By adopting this approach, you can reach a balance between the need for complete mobility metadata and the recognition that certain fields may not always be applicable or necessary for certain jurisdictions and/or Member States. The aim is to find a balance between collecting essential information and not troubling data providers with unnecessary mandatory requirements.  
-
+To ensure flexibility when necessary, consider the following approach regarding mandatory fields: If the reality of a specific member state and/or authorities does not justify making a particular field mandatory, it may be advisable to designate that field as non-mandatory or optional. By adopting this approach, you can reach a balance between the need for complete mobility metadata and the recognition that certain fields may not always be applicable or necessary for certain jurisdictions and/or Member States. The aim is to find a balance between collecting essential information and not troubling data providers with unnecessary mandatory requirements. Alternatively, you as a nap operator can provide default values for metadata properties that are generic for a specific member state to reduce the burden for each data provider.
 
 ## 2. Accuracy
 Challenge: Erroneous metadata can result in misleading or incorrect interpretations of the dataset.  
