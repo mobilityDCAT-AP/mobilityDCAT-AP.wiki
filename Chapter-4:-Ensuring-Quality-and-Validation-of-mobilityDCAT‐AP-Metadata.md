@@ -1,7 +1,7 @@
 Author: Rodolfo Da Silva
 
-Quality and validation are crucial aspects when dealing with metadata to ensure its accuracy, reliability, and usability. This chapter provides guidelines for assessing the quality and validating metadata based on the mobilityDCAT-AP model. It outlines the best practices and recommended procedures for maintaining high-quality metadata in the context of mobility data.
-The suggested recommendations in this chapter are based on certain quality criteria and validation processes that the authors believe to be crucial in sharing with the metadata providers and NAP operators who have, or plan to have, data with metadata based on the mobilityDCAT-AP model.
+Quality and validation are crucial aspects when dealing with metadata to ensure its accuracy, reliability, and usability. This chapter provides guidelines for assessing the quality and validating metadata based on the mobilityDCAT-AP specification. It outlines the best practices and recommended procedures for maintaining high-quality metadata in the context of mobility data.
+The suggested recommendations in this chapter are based on certain quality criteria and validation processes that the authors believe to be crucial in sharing with the metadata providers and NAP operators who have, or plan to have, data with metadata based on the mobilityDCAT-AP specification.
 Some criteria are mentioned in previous chapters of this guideline report and therefore have not been included in this chapter.
 
 ## 1. Completeness
