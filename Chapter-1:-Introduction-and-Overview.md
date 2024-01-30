@@ -38,7 +38,7 @@ Some of the vocabulary elements are restricted in such a way that the possible e
 
 ## 6. What is the history of mobilityDCAT-AP? 
 
-As a starting point, the NAPCORE Metadata Working Group, defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs (National Access Points) and other mobility portals, harmonisation exer-cises, and feedback from experts. Fig. 1 shows an aggregated view of the essential aspects identified.
+As a starting point, the NAPCORE Metadata Working Group defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs (National Access Points) and other mobility portals, harmonisation exercises, and feedback from experts. Fig. 1 shows an aggregated view of the essential aspects identified.
 
 (Refer to start of ReSpec page)  
 
@@ -51,7 +51,7 @@ The collaborators of mobilityDCAT-AP are named in the [Acknowledgements](https:/
 ## 8. How can I raise questions and issues abut mobilityDCAT-AP?
 
 User support is provided via a dedicated GitHub repository where users can interact with the editors, for example by raising questions and issues.
-There is also an online documentation of the mobilityDCAT-AP specification, including a human-readable vocabulary description, a set of usage notes, a set of machine-reada-ble serialisation formats to allow IT systems process the vocabulary, and schemas for automated conformance validation. 
+There is also an online documentation of the mobilityDCAT-AP specification, including a human-readable vocabulary description, a set of usage notes, a set of machine-readable serialisation formats to allow IT systems process the vocabulary, and schemas for automated conformance validation. 
 
 Any problems encountered or suggestions for new functionalities can be submitted as [issues on the mobilityDCAT-AP repository on GitHub](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/issues). A short guideline for submitting issues can be found at [SEMICeu/DCAT-AP/wiki/Submission-guidelines](https://github.com/SEMICeu/DCAT-AP/wiki/Submission-guidelines).
 
@@ -73,7 +73,7 @@ Third, mobilityDCAT-AP might be used as a format template when exporting metadat
 
 ## 11. Does mobilityDCAT-AP constitute the entire data model of the NAP metadata registry on a NAP?
 
-No, NAP deployers can adopt metadata elements from mobilityDCAT-AP and/or add proprietary metadata elements. For example, a deployer could make an optional mobilityDCAT-AP element mandatory. Or they could introduce an element that has not been defined by mobilityDCAT-AP, see also question xxx. 
+No, NAP deployers can adopt metadata elements from mobilityDCAT-AP and/or add proprietary metadata elements. For example, an NAP deployer could make an optional mobilityDCAT-AP element mandatory. Or they could introduce an element that has not been defined by mobilityDCAT-AP, see also question xxx. 
 
 
 ## 12. How does a mobilityDCAT-AP-compliant data structure look like? 
