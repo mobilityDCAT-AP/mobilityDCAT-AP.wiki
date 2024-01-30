@@ -38,7 +38,7 @@ Common geoplace vocabularies are the EU authority tables, NUTS (Nomenclature des
 
 These geoplace vocabularies are structured in a hierarchic way, i.e., from higher to lower spatial units.
 From such vocabularies, we recommend using always the lowest unit covering the whole area of the described data set.
-In addition, a higher hierarchical unit can be found by parsing the NUTS code and therefore added automatically by the NAP system.
+In addition, a higher hierarchical unit can be found by parsing the selected code or value, and therefore added automatically by the NAP system.
 
 NAP systems should be able to allow for a name search, i.e., looking up a specific name of an area, a city etc. across the datasets on a NAP. This is done via a mapping names with the corresponding codes or values of the used geoname vocabulary. Thus, the NAP should host corresponding mapping tables.
 
