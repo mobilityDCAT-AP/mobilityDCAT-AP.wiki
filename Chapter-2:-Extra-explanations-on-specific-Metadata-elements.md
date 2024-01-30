@@ -32,12 +32,13 @@ First, the [ Core Location Vocabulary](https://semiceu.github.io/Core-Location-V
 
 As stated under the Usage Notes for this Class, a named place is preferred, such as a state, a region, a municipality etc.
 
-This done via declaring a predefined geoplace vocabulary under property [skos:inScheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer), and one or several values from this vocabulary under property [dct:identifier](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier).
+This done via declaring a predefined geoplace vocabulary under property [skos:inScheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer), and one or several codes or values from this vocabulary under property [dct:identifier](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier).
 
+Common geoplace vocabularies are the EU authority tables, NUTS (Nomenclature des unités territoriales statistiques) or Geonames. These are noted as [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) of mobilityDCAT-AP.
 
-Many geoplace vocabularies are structured in a hierarchic way, i.e., from higher to lower spatial units.
-From such geoplace vocabularies, we recommend using always the lowest unit covering the whole area of the described data set.
-In addition,  a higher hierarchical unit can be found by parsing the NUTS code and therefore added automatically by the NAP system.
+Thes geoplace vocabularies are structured in a hierarchic way, i.e., from higher to lower spatial units.
+From such vocabularies, we recommend using always the lowest unit covering the whole area of the described data set.
+In addition, a higher hierarchical unit can be found by parsing the NUTS code and therefore added automatically by the NAP system.
 
 For example NUTS: http://data.europa.eu/nuts/code/CZ020 
 
