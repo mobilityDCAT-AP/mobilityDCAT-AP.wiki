@@ -40,20 +40,19 @@ Thes geoplace vocabularies are structured in a hierarchic way, i.e., from higher
 From such vocabularies, we recommend using always the lowest unit covering the whole area of the described data set.
 In addition, a higher hierarchical unit can be found by parsing the NUTS code and therefore added automatically by the NAP system.
 
-For example NUTS: http://data.europa.eu/nuts/code/CZ020 
-
-Geonames: http://sws.geonames.org/3339576 (https://www.geonames.org/)  
+NAP systems should be able to allow for a name search, i.e., looking up a specific name of an area, a city etc. across the datasets on a NAP. This is done via a mapping names with the corresponding codes or values of the used geoname vocabulary. Thus, the NAP should host corresponding mapping tables.
 
 An example:
-A data provider 
 
+A data provider wants to publish a dataset for the City of Prague. The NAP system is using NUTS as the geoplace vocabulary.
+The data provider will enter the georeference from a predefined list of geonames (e.g., from a drop-down list listing "Praha" among others); or enter a free-text name ("Praha"), or use a map to click on the city. In the latter both cases, the NAP system will try to match the entry to the predefined list. In all cases, the NAP system will save the georeference via the NUTS code "CZ01" in the interal metadata registry. The code for the corresponding metadata property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage) will look in a RDF/XML syntax as follows:
 
-\<dct:spatial\>
-\<dct:Location\>
-\<skos:inScheme rdf:resource="http://publications.europa.eu/resource/authority/notation-type/NUTS"\>          
-\<dct:identifier rdf:resource="http://publications.europa.eu/resource/authority/country/SWE"\> 
-\</dct:Location\> 
-\</dct:spatial\> 
+    \<dct:spatial\>
+    \<dct:Location\>
+    \<skos:inScheme rdf:resource="http://publications.europa.eu/resource/authority/notation-type/NUTS"\>          
+    \<dct:identifier rdf:resource="http://data.europa.eu/nuts/code/CZ01"\> 
+    \</dct:Location\> 
+    \</dct:spatial\> 
 
-
-NAP systems should be able to allow for a name search, i.e., looking up a specific name of an area, a city etc. across the datasets on a NAP. This is done via a mapping names with the corresponding codes or values of the used geoname vocabulary. Thus, the NAP should host corresponding mapping tables.
+The NAP system will also parse the "CZ01" city code to the next higher level, the national level for Czechia "CZ0".
+A data seeker will be able to find the data sets either by searching "Praha" or "Chechia" (if free-text search text is provided), or by clicking on corresponding geonames from a drop-down menu, or by clicking on the city on a NAP (if a map-based search us provided.)
