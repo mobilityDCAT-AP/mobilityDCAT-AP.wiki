@@ -4,18 +4,18 @@ This chapter serves as an operational manual to guide NAP operators in the imple
 
 ## 1. How should I implement mobilityDCAT-AP?  
   
-As a part of the information model for the metadata registry of the NAP system. The implementation might be a prerequisite for newly developed NAPs (e.g., via a specification sheet for an IT deployer) or an upgrade topic for existing NAPs (e.g., as a change request for an IT deployer).
-Please note that such metadata database might include  NAP-specific elements which are not defined by mobilityDCAT-AP. Of course, the database might be expanded with its own, NAP-specific elements. However, a uniform syntax of the entire database should be ensured. A common way to do so is to use NAP-specific namespaces (e.g., “ext:”). 
+As a part of the information model for the metadata registry of the NAP system. The implementation might be a prerequisite for newly developed NAPs (e.g. via a specification sheet for an IT deployer) or an upgrade topic for existing NAPs (e.g., as a change request for an IT deployer).
+Please note that such metadata database might include NAP-specific elements which are not defined by mobilityDCAT-AP. Of course, the database might be expanded with its own, NAP-specific elements. However, a uniform syntax of the entire database should be ensured. A common way to do so is to use NAP-specific namespaces (e.g., “ext:”).
 
  
 ## 2. When should I implement mobilityDCAT-AP?  
 
-As quickly as possible, to ensure harmonization and interoperability among NAPs. However, critical implementation points are: (a) the compatibility of the NAP system with mobilityDCAT-AP, which can be established via an IT deployment, see question xxx; and (b) the adaption of existing metadata entries towards mobilityDCAT-AP, see question xxx.
+As quickly as possible, to ensure harmonization and interoperability among NAPs. To avoid having to re-contact dataproviders to ask them to fill out additional metadata elements (required by mobilityDCAT-AP) after the initial for their data provision, it is advisable to implement mobilityDCAT-AP as quickly as possible. However, critical implementation points are: (a) the compatibility of the NAP system with mobilityDCAT-AP, which can be established via an IT deployment, see question xxx; and (b) the adaption of existing metadata entries towards mobilityDCAT-AP, see question xxx. 
   
 
 ## 3. How do the mobilityDCAT-AP definitions affect the user experience on a NAP?   
  
-Mostly via any user interactions regarding the entry, search and look of dataset definitions (metadata) on a NAP system. Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUIs on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUIs, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”).  
+Mostly via any user interactions regarding the entry, search and look of dataset definitions (metadata) on a NAP system. Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUI's on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUIs, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”).  
   
 
 ## 4. How can I adapt existing metadata on my NAPs to mobilityDCAT-AP?  
