@@ -16,7 +16,16 @@ Values on dct:format and mobilitydcatap:mobilityDataStandard are mandatory, the 
 Controlled vocabularies for these layers are to be used.
 ​
 
-# 2.3 Geographical coverage​ (Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene, Jasper Beernaerts)
+# 2.3 Geographical coverage​ 
+
+Authors: Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene
+
+The Geographical Coverage is used in mobilityDCAT-AP for the describing the spatial reference of a data catalogue (via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-spatial-coverage) or a dataset (via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage).
+
+In both cases, the Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) is used, which provides some options for describing the georeference.
+
+There are some usage notes under [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) giving some recommendations on such options. These recommendations are concretised next:
+
 
 <!---
 
