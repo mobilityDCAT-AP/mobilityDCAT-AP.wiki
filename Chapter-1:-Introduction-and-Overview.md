@@ -66,7 +66,10 @@ First, mobilityDCAT-AP might be the baseline of the data model of the metadata r
 
 Second, mobilityDCAT-AP will affect any user interactions on a NAP system, which have to do with the above-mentioned data model. This has to do with the entry, search and look of dataset descriptions (the so-called metadata). Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUIs on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUIs, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”).  
 
-(show example from GUI on German NAP) 
+The following figure shows a GUI called "Data offer details" for a real data offer on the German NAP. This GUI pops up when a data seeker finds a dataset of interested on the NAP registry. Different metadata about this dataset are shown, which have been provided by the corresponding publisher on the NAP. In the figure, the GUI is overlayed with green rectangles which refer to elements of mobilityDCAT-AP. In most cases, properties from class "[dcat:Dataset](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset)" are used. Some metadata do not have any rectangles, which means that the NAP system has some additional metadata beyond mobilityDCAT-AP definitions.
+
+![properties vs. GUI elements](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/tree/gh-pages/drafts/latest/figures/240130_Figure for Wikipage_properties vs. GUI elements.png)
+ 
 
 Third, mobilityDCAT-AP might be used as a format template when exporting metadata from NAP in a machine-readable format e.g., via an API or a harvesting mechanism. This is the basic function when exchanging metadata between NAPs or other portals in an interoperable manner. 
 
