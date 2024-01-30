@@ -32,7 +32,7 @@ First, the [ Core Location Vocabulary](https://semiceu.github.io/Core-Location-V
 
 As stated under the Usage Notes for this Class, a named place is preferred, such as a state, a region, a municipality etc.
 
-This done via declaring a predefined geoplace vocabulary under property [skos:inScheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer), and one or several codes or values from this vocabulary under property [dct:identifier](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier).
+This is done via declaring a predefined geoplace vocabulary under property [skos:inScheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer), and one or several codes or values from this vocabulary under property [dct:identifier](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier).
 
 Common geoplace vocabularies are the EU authority tables, NUTS (Nomenclature des unités territoriales statistiques) or Geonames. These are noted as [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) of mobilityDCAT-AP.
 
@@ -48,10 +48,10 @@ A data provider wants to publish a dataset for the City of Prague. The NAP syste
 The data provider will enter the georeference from a predefined list of geonames (e.g., from a drop-down list listing "Praha" among others); or enter a free-text name ("Praha"), or use a map to click on the city. In the latter both cases, the NAP system will try to match the entry to the predefined list. In all cases, the NAP system will save the georeference via the NUTS code "CZ01" in the interal metadata registry. The code for the corresponding metadata property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage) will look in a RDF/XML syntax as follows:
 
     \<dct:spatial\>
-    \<dct:Location\>
-    \<skos:inScheme rdf:resource="http://publications.europa.eu/resource/authority/notation-type/NUTS"\>          
-    \<dct:identifier rdf:resource="http://data.europa.eu/nuts/code/CZ01"\> 
-    \</dct:Location\> 
+       \<dct:Location\>
+          \<skos:inScheme rdf:resource="http://publications.europa.eu/resource/authority/notation-type/NUTS"\>          
+          \<dct:identifier rdf:resource="http://data.europa.eu/nuts/code/CZ01"\> 
+       \</dct:Location\> 
     \</dct:spatial\> 
 
 The NAP system will also parse the "CZ01" city code to the next higher level, the national level for Czechia "CZ0".
