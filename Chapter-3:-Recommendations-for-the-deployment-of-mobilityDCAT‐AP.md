@@ -24,7 +24,7 @@ This depends on how the existing metadata entries are formatted. If the metadata
 Further, if the metadata are provided according to the Coordinated Metadata Catalogue (CMC), a mapping table to mobilityDCAT-AP is also provided, see [the Annex B of the mobilityDCAT-AP specification](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#Mapping-to-Coordinated-Metadata-Catalogue). In the case of other or proprietary metadata formats, it is advised to carefully study the metadata elements proposed by mobilityDCAT-AP and try to map and convert the existing metadata towards the syntax and semantics of the mobilityDCAT-AP elements.
 When talking about mapping and converting, different automated, semi-automated or manual methods might be applied. The method should be chosen based on effort and benefits. E.g., an automated mapping of a “free-text keyword” towards the “theme” property by mobilityDCAT-AP might be fast but error-prone in terms of semantics; on the other side, a manual, keyword-to-keyword mapping will take some time but is likely to provide the best semantic match.
 
-The [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/adopters) includes contact information for that data portals that are interesting and or in preparation/testing phase to implement the specification and might have best practices to share.
+The [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/adopters) includes contact information for that data portals that are interested in and/or in preparation/testing phase to implement the specification and might have best practices to share.
   
   
 ## 5. Who needs to do the mapping of existing metadata towards mobilityDCAT-AP?  
