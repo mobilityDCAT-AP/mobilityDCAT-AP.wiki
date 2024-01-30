@@ -22,7 +22,7 @@ Guidelines:
 * c)	Establish a data quality control process to identify and correct inaccuracies in metadata.
 
 _Our Tip..._  
-The user feedback can be valuable in detecting discrepancies between data and metadata. Users who interact with the dataset are often the ones who can provide real-world insights and identify potential inaccuracies or inconsistencies. By actively involving users and providing a mechanism and encouraging them to report discrepancies or inaccuracies that they encounter while using the dataset will make the data and metadata more trustworthy. 
+The user feedback can be valuable in detecting discrepancies between data and metadata. Users who interact with the dataset are often the ones who can provide real-world insights and identify potential inaccuracies or inconsistencies. By actively involving users and providing a mechanism and encouraging them to report discrepancies or inaccuracies that they encounter while using the dataset will make the metadata (and data) more trustworthy. 
 
 ## 3. Link and Cross-referencing Validation
 Challenge: Broken links or invalid cross-references in metadata can hinder the accessibility and usability of related resources.  
@@ -42,7 +42,7 @@ Guidelines:
 * c)	Provide the data suppliers with mobilityDCAT-AP Controlled Vocabulary.
 
 _Our Tip..._  
-Promoting the use of the mobilityDCAT-AP model can significantly contribute to achieving consistency in metadata representation and usage. Therefore, we suggest to consider the following tasks approach: Provide comprehensive documentation and training materials on the model and controlled vocabulary; organize workshops, webinars, or training sessions to familiarize data providers and stakeholders; encourage data portals and platforms to that use mobility-related datasets to support the model making available search filters or discovery mechanisms that facilitate the retrieval of mobilityDCAT-AP compliant datasets. 
+Promoting the use of the mobilityDCAT-AP specification can significantly contribute to achieving consistency in metadata representation and usage. Therefore, we suggest to consider the following tasks approach: Provide comprehensive documentation and training materials on the specification and controlled vocabularies; organize workshops, webinars, or training sessions to familiarize data providers and stakeholders; encourage data portals and platforms to that use mobility-related datasets to support the model making available search filters or discovery mechanisms that facilitate the retrieval of mobilityDCAT-AP compliant datasets. 
 
 ## 5. Timeliness
 Challenge: Outdated metadata can lead to a lack of relevance and delay decision-making.  
@@ -52,7 +52,7 @@ Guidelines:
 * c)	Implement notification systems or alerts to prompt users to review and update outdated metadata.
 
 _Our Tip..._  
-One approach can be to implement a notification system that alerts users when the last metadata update has exceeded a specified time period. This system should automatically identify metadata that has not been updated within the specified time period and should reflect the maximum acceptable period for metadata to remain unchanged before it is considered outdated. These alerts or user feedback can be in the form of email notifications, dashboard alerts, or other suitable communication channels ensures that the metadata remains relevant, reliable, and useful for decision-making processes. 
+One approach can be to implement a notification system that alerts users when the last metadata update has exceeded a specified time period. This system should automatically identify the catalog record/metadata that has not been updated within the specified time period and should reflect the maximum acceptable period for metadata to remain unchanged before it is considered outdated. These alerts or user feedback can be in the form of email notifications, dashboard alerts, or other suitable communication channels ensures that the metadata remains relevant, reliable, and useful for decision-making processes. 
 
 ## 6. Placeholders
 further issues about security, privacy, accessibility (Rodolfo)  
