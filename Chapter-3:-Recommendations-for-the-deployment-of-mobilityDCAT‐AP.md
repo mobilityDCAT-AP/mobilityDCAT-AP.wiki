@@ -66,7 +66,7 @@ However, it is important to note that DCAT-AP 3 maintains the DCAT-AP namespace 
 minimum profile (Mario -> ADDED)
 
 conformance with DCAT-AP v3 ? (Jasper -> ADDED)
----
+
 
 concrete deployment examples/step-by-step instructions/code snippets , e.g., based on CKAN (Petr)
 
