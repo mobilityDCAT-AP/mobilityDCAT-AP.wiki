@@ -29,14 +29,14 @@ The [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/ad
   
 ## 5. Who needs to do the mapping of existing metadata towards mobilityDCAT-AP?  
 
-We recommend that the NAP system does most of the mapping by itself. However, an external metadata provider (or data publisher) might be consulted when there is missing or ambiguous metadata. In such cases, we advise using a metadata update mechanism to do so. Many NAP systems offer a feature like “Update my metadata” or similar for registered metadata providers. And some NAPs even require metadata providers to confirm their metadata entries regularly. In the end, any missing information could be collected during the metadata update or confirmation process, in order to have a metadata entry according to mobilityDCAT-AP.
-There might be some interim solutions for the time until missing metadata information is added. We recommend providing proxy information like “Information will be provided later” in the metadata entry, so the person reading the metadata is aware. Please consider any ambiguous situations in case a metadata field is not populated: did the metadata provider leave this field out on purpose? Or: did the system not allow for the population of this field (E.g., because the mapping of existing metadata is not yet done)? Try to make this clear to the metadata reader.
+Once the internal metadata system of an NAP is adapted to mobilityDCAT-AP, the values populating the metadata fields should be mapped towards the new structure. We recommend that the NAP system does most of the mapping by itself. However, an external metadata provider (or data publisher) might be consulted when there is missing or ambiguous metadata. In such cases, we advise using a metadata update mechanism to do so. Many NAP systems offer a feature like “Update my metadata” or similar for registered metadata providers. And some NAPs even require metadata providers to confirm their metadata entries regularly. In the end, any missing information could be collected during the metadata update or confirmation process, in order to have a metadata entry according to mobilityDCAT-AP.
+There might be some interim solutions for the time until missing metadata information is added. We recommend providing proxy information like “Information will be provided later” in the metadata entry, so the person reading the metadata is aware. An alternative is to work with default values. Please consider any ambiguous situations in case a metadata field is not populated: did the metadata provider leave this field out on purpose? Or: did the system not allow for the population of this field (E.g., because the mapping of existing metadata is not yet done)? Try to make this clear to the metadata reader.
   
  
 ## 6. How do I handle metadata which is imported from some other portals via harvesting?  
   
-Many NAPs indeed harvest metadata from other portals. Such metadata needs to be handleddifferently than metadata which is natively created by a NAP user.
-Again, some mapping and conversion is most likely needed for harvested metadata, see questions 3 and 4. However, these processes can be eased when the metadata entry on the original portal is as much as possible compatible with mobilityDCAT-AP . Some agreements between the original portal and the NAP are recommended. E.g., the original portal might restrict the usage of keywords describing a dataset, provide a mapping table of such keywords towards native elements of mobilityDCAT-AP, and do some automated mapping during the harvesting process. 
+Many NAPs indeed harvest metadata from other portals. Such metadata needs to be handled differently than metadata which is natively created by a NAP user. Again, some mapping and conversion is most likely needed for harvested metadata, see questions 3 and 4. However, these processes can be eased when the metadata entry on the original portal is as much as possible compatible with mobilityDCAT-AP . Some agreements between the original portal and the NAP are recommended. E.g., the original portal might restrict the usage of keywords describing a dataset, provide a mapping table of such keywords towards native elements of mobilityDCAT-AP, and do some automated mapping during the harvesting process. In an ideal situation, however, the other portal provides a mobilityDCAT-AP feed that the NAP can directly harvest without any incompatibilities.
+
   
 ## 7. How do I ensure a co-existence between mobilityDCAT-AP metadata, and INSPIRE/geoDCAT-AP metadata?  
 
@@ -52,14 +52,24 @@ The minimum metadata profile to be implemented to be compliant with mobilityDCAT
 
 <img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/mobilityDCAT-AP_minimum-profile.png" width="800">
 
-## 10. Placeholder (to be populated later)
+
+
+## 10. How will mobilityDCAT-AP cope with changes to DCAT-AP?
+
+mobilityDCAT-AP v1.0.0 is based on DCAT-AP v2.0.1. In the future, consecutive versions of the specification will be upgraded to be compliant with [DCAT-AP v3](https://www.w3.org/TR/vocab-dcat-3/). The timing of this will be decided by the [long-term governing structure](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#9-how-is-mobilitydcat-ap-governed-and-maintained) of mobilityDCAT-AP. 
+
+However, it is important to note that DCAT-AP 3 maintains the DCAT-AP namespace as its terms preserve backward compatibility with DCAT-AP 2. DCAT-AP 3 relaxes constraints and adds new classes and properties, but these changes do not break the definition of previous terms.
+
+
+## 11. Placeholder (to be populated later)
  
 minimum profile (Mario -> ADDED)
+
+conformance with DCAT-AP v3 ? (Jasper -> ADDED)
+---
 
 concrete deployment examples/step-by-step instructions/code snippets , e.g., based on CKAN (Petr)
 
 what to do if a portal hosts both transport and non-transport data ? (Hilde)
-
-conformance with DCAT-AP v3 ? (Jasper)
 
 usage of SHACL shapes for the validation (Lina?)
