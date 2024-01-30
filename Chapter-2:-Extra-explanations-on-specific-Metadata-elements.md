@@ -46,12 +46,16 @@ Geonames: http://sws.geonames.org/3339576 (https://www.geonames.org/)
 
 An example:
 A data provider 
-      <dct:spatial> 
-        <dct:Location>
-           <skos:inScheme rdf:resource="http://publications.europa.eu/resource/authority/notation-type/NUTS         
-           <dct:identifier rdf:resource="http://publications.europa.eu/resource/authority/country/SWE"/><!-- ADDED; recommended property for class Location-->
-        </dct:Location>
-      </dct:spatial>
+
+
+<dct:spatial> 
+<dct:Location>
+<skos:inScheme rdf:resource="http://publications.europa.eu/resource/authority/notation-type/NUTS         
+<dct:identifier rdf:resource="http://publications.europa.eu/resource/authority/country/SWE"/><!-- ADDED; recommended property for class Location-->
+</dct:Location>
+</dct:spatial>
+
+
 In NAP systems should be able to allow for a name search, i.e., looking up a specific name of an area, a city etc. across the datasets on a NAP. This is done via a mapping names with the corresponding codes or values of the used geoname vocabularies. of us = how? 
 
  
