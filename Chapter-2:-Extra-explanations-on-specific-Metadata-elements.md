@@ -45,7 +45,7 @@ NAP systems should be able to allow for a name search, i.e., looking up a specif
 An example:
 
 A data provider wants to publish a dataset for the City of Prague. The NAP system is using NUTS as the geoplace vocabulary.
-The data provider will enter the georeference from a predefined list of geonames (e.g., from a drop-down list listing "Praha" among others); or enter a free-text name ("Praha"), or use a map to click on the city. In the latter both cases, the NAP system will try to match the entry to the predefined list. In all cases, the NAP system will save the georeference via the NUTS code "CZ01" in the interal metadata registry. The code for the corresponding metadata property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage) will look in a RDF/XML syntax as follows:
+The data provider will enter the georeference from a predefined list of geonames (e.g., from a drop-down list listing "Praha" among others); or enter a free-text name ("Praha"), or use a map to click on the city. In the latter both cases, the NAP system will try to match the entry to the predefined list. In all cases, the NAP system will save the georeference via the NUTS code "CZ01" in the internal metadata registry. The code for the corresponding metadata property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage) will look in a RDF/XML syntax as follows:
 
     <dct:spatial>
        <dct:Location>
