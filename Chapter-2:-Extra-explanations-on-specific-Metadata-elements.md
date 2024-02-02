@@ -1,9 +1,15 @@
-# 2.1 Mobility Data Theme (Peter Lubrich)
+# 2.1 Mobility Data Theme
+
+The Mobility Data Theme is used in mobilityDCAT-AP for the describing the mobility-related theme (i.e., a specific subject, category, or type) of the delivered content of a dataset via property [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme).
+
+This property is expressed via a Controlled Vocabulary. There are some usage notes under [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) giving some recommendations on how to use the Controlled Vocabulary, and as well affiliated properties such as [dcat:theme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-category) and [ dcat:keyword](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-keyword). These recommendations are concretised next:
 
 Discussion about legacy / national vocabularies (emails with Jonas)
 
 
-# 2.2 Formatting of a dataset​ (Peter Lubrich)
+# 2.2 Formatting of a dataset
+
+Author: Peter Lubrich
 
 The formatting of a single distribution is done via the following four layers:
 
