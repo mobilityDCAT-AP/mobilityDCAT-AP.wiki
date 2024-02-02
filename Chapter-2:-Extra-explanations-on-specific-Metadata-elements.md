@@ -4,6 +4,22 @@ The Mobility Data Theme is used in mobilityDCAT-AP for the describing the mobili
 
 This property is expressed via a Controlled Vocabulary. There are some usage notes under [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) giving some recommendations on how to use the Controlled Vocabulary, and as well affiliated properties such as [dcat:theme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-category) and [ dcat:keyword](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-keyword). These recommendations are concretised next:
 
+The Controlled Vocabulary is a pre-defined list of possible mobility-related themes. It was created as a native Vocabulary by mobilityDCAT-AP, see [Contr](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used). The setting up of this Vocabulary was quite challenging. There are many possible categories with all applicable EC Delegated Regulations, so a suitable Vocabulary should to be both extensive and practical. It was decided to use a two-hierarchy category description: 
+
+“Dataset type category”: mandatory, only one selection possible  
+
+“Dataset detailed description”: optional, multiple-selections possible 
+
+This means the data provider would select one generic option of a “Dataset type category” first, and then optionally concretise this with one or more options of “Dataset detailed description”. 
+
+As one purpose of the Metadata Catalogue is to allow data provisioning according to the EC Delegated Regulations, the defined categories may also be assigned to the datasets listed in the EC Delegated Regulations. In other cases, the definitions may be more based to a “logical clustering” of any possible mobility data (i.e. with or without reference to the EC Delegated Regulations). 
+
+This way, there are two variants below to define the possible dataset type categories: 
+
+Variant A: logical clustering - a category may be assigned to one or more of the EC Delegated Regulations 
+
+Variant B: strict reference to EC Delegated Regulations - each category is clearly assigned to one EC Delegated Regulation 
+
 Discussion about legacy / national vocabularies (emails with Jonas)
 
 
