@@ -1,4 +1,4 @@
-Authors: Peter Lubrich, Ben Witsch, Jasper Beernaerts, Sara de Oliveira  
+Authors: Peter Lubrich, Ben Witsch, Jasper Beernaerts, Sara de Oliveira, Mario Scrocca 
   
 This chapter serves as an operational manual to guide NAP operators in the implementation phase of mobilityDCAT-AP.
 
@@ -48,7 +48,7 @@ No, even if all elements from mobilityDCAT-AP are meant to be exchanged, it does
 
 ## 9. What is the minimum metadata profile to be compliant with mobilityDCAT-AP?
 
-The minimum metadata profile to be implemented to be compliant with mobilityDCAT-AP should contain all the classes and properties defined as mandatory by the mobilityDCAT-AP specification. The diagram below summarizes these classes and properties and highlights in red the main modifications introduced by mobilityDCAT-AP with respect to DCAT-AP.
+The minimum metadata profile to be implemented to be compliant with mobilityDCAT-AP should contain all the classes and properties defined as mandatory by the mobilityDCAT-AP specification. The diagram below summarizes these classes and properties and highlights in bold the main modifications introduced by mobilityDCAT-AP with respect to DCAT-AP.
 
 <img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/mobilityDCAT-AP_minimum-profile.png" width="800">
 
