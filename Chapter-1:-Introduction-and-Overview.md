@@ -80,13 +80,3 @@ Third, mobilityDCAT-AP might be used as a format template when exporting metadat
 
 No, NAP deployers can adopt metadata elements from mobilityDCAT-AP and/or add proprietary metadata elements. For example, an NAP deployer could make an optional mobilityDCAT-AP element mandatory. Or they could introduce an element that has not been defined by mobilityDCAT-AP, see also question xxx. 
 
-
-## 12. How does a mobilityDCAT-AP-compliant data structure look like? 
-
-The data structure is important when querying and exporting NAP metadata in a machine-readable format (see question above). 
-
-Corresponding data should use the serialization formats suggested by mobilityDCAT-AP (link to RDF/XML ect. on ReSpec page). 
-
-Following the definitions of mandatory classes in the mobilityDCAT-AP data model, a fully-compliant data structure should contain the information on one instance of the class Catalogue (link to class def on ReSpec), at least one instance of the class Catalogue Record (ditto), and instances of the corresponding classes Dataset (ditto) and Distribution (ditto). These four classes correspond to the four central classes by the mobilityDCAT-AP data model (link to ReSpec). 
-
-In practice, the files should correspond to the content of a query from an NAP system. E.g., when on only one dataset is queried, the information under the corresponding instances of the Dataset and Distribution classes should be communicated. In contrast, when the entire metadata registry is queried, all information from all instances of all four classes should be communicated.
