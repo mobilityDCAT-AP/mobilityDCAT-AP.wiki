@@ -2,21 +2,14 @@
 
 The Mobility Data Theme is used in mobilityDCAT-AP for the describing the mobility-related theme (i.e., a specific subject, category, or type) of the delivered content of a dataset via property [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme).
 
-This property is expressed via a Controlled Vocabulary. There are some usage notes under [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) giving some recommendations on how to use the Controlled Vocabulary, and as well affiliated properties such as [dcat:theme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-category) and [ dcat:keyword](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-keyword). These recommendations are concretised next:
+This property is expressed via a Controlled Vocabulary. There are some usage notes under [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) giving some recommendations on how to use the Controlled Vocabulary, and as well affiliated properties such as [dcat:theme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-category) and [dcat:keyword](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-keyword). These recommendations are concretised next:
 
-The Controlled Vocabulary is a pre-defined list of possible mobility-related themes. It was created as a native Vocabulary [Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/)by mobilityDCAT-AP. The setting up of this Vocabulary was quite challenging. There are many possible categories with all applicable EC Delegated Regulations, so a suitable Vocabulary should be both extensive and practical. It was decided to use a two-hierarchy category description: “Data content category” (mandatory) and “Data content sub-category” (optional).
+The Controlled Vocabulary is a pre-defined list of possible mobility-related themes. It was created as a native Vocabulary [Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) by mobilityDCAT-AP. It is using a two-hierarchy category description: “Data content category” (mandatory) and “Data content sub-category” (optional). This means the data provider would select one generic option of a “Data content category” first, and then optionally concretise this with one or more options of “Data content sub-category”. 
 
-This means the data provider would select one generic option of a “Data content category” first, and then optionally concretise this with one or more options of “Data content sub-category”. 
+The setting up of this Vocabulary was quite challenging. It should be extensive, logical and practical, and at the same time allow references to the applicable EC Delegated Regulations,
+As one purpose of NAPs is to allow data provisioning according to the EC Delegated Regulations, the data categories listed in these Regulations have been analysed as a potential Vocabulary. However, it was found that a listing and clustering of data categories based on the EC Delegated Regulations, is not the best template for a Controlled Vocabulary to be used in NAPs and other data portals. Thus, the defined Controlled Vocabulary "Mobility Data Theme" follows a different approach: it has a content based-clustering, rather than a regulation-based clustering. It still contains all data categories by the EC Delegated Regulations, but with a different structure, some rewordings and additional categories.
 
-As one purpose of the Metadata Catalogue is to allow data provisioning according to the EC Delegated Regulations, the defined categories may also be assigned to the datasets listed in the EC Delegated Regulations. In other cases, the definitions may be more based to a “logical clustering” of any possible mobility data (i.e. with or without reference to the EC Delegated Regulations). 
-
-This way, there are two variants below to define the possible dataset type categories: 
-
-Variant A: logical clustering - a category may be assigned to one or more of the EC Delegated Regulations 
-
-Variant B: strict reference to EC Delegated Regulations - each category is clearly assigned to one EC Delegated Regulation 
-
-Discussion about legacy / national vocabularies (emails with Jonas)
+Portal deployers who wish to have an explicit reference from a data set to a EC Delegated Regulation, might do so via a differen property called 
 
 
 # 2.2 Formatting of a dataset
