@@ -79,8 +79,8 @@ Thus, a proper validation would be against both a SHACL file for mobilityDCAT-AP
 
 The SHACL file for DCAT-AP is linked within the SHACL file for mobilityDCAT-AP as follows:
  
-   <http://w3id.org/mobilitydcat-ap#> a owl:Ontology , adms:Asset ;
-     owl:imports <https://raw.githubusercontent.com/SEMICeu/DCAT-AP/master/releases/2.0.1/dcat-ap_2.0.1_shacl_shapes.ttl> ;
+     <http://w3id.org/mobilitydcat-ap#> a owl:Ontology , adms:Asset ;
+       owl:imports <https://raw.githubusercontent.com/SEMICeu/DCAT-AP/master/releases/2.0.1/dcat-ap_2.0.1_shacl_shapes.ttl> ;
 
 
 ## 12. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
