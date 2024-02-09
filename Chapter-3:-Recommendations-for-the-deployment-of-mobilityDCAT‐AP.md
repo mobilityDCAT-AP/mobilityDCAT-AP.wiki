@@ -15,7 +15,10 @@ As quickly as possible, to ensure harmonization and interoperability among NAPs.
 
 ## 3. How do the mobilityDCAT-AP definitions affect the user experience on a NAP?   
  
-Mostly via any user interactions regarding the entry, search and look of dataset definitions (metadata) on a NAP system. Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUI's on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUI's, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”). Moreover, the controlled vocabularies used for dataset and/or distribution properties (e.g. "mobilitydcatap:TransportMode") might be used to allow harmonised filtering over the available datasets, to allow a user to quickly find interesting datasets in a similar manner for all NAPs.  
+Mostly via any user interactions regarding the entry, search and look of dataset definitions (metadata) on a NAP system. Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUI's on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUI's, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”). 
+An example mapping of elements of a NAP GUI to elements of mobilityDCAT-AP is shown in the [functionality section](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#10-how-does-mobilitydcat-ap-affect-the-functionalities-of-a-nap.
+
+Moreover, the controlled vocabularies used for dataset and/or distribution properties (e.g. "mobilitydcatap:TransportMode") might be used to allow harmonised filtering over the available datasets, to allow a user to quickly find interesting datasets in a similar manner for all NAPs.  
   
 
 ## 4. How can I adapt existing metadata on my NAPs to mobilityDCAT-AP?  
