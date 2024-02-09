@@ -16,7 +16,7 @@ As quickly as possible, to ensure harmonization and interoperability among NAPs.
 ## 3. How do the mobilityDCAT-AP definitions affect the user experience on a data portal?   
  
 Mostly via any user interactions regarding the entry, search and look of dataset definitions (metadata) on a data portal system. Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUI's on the portal, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUI's, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”). 
-An example mapping of elements of a NAP GUI to elements of mobilityDCAT-AP is shown in the [functionality section](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#10-how-does-mobilitydcat-ap-affect-the-functionalities-of-a-nap).
+An example mapping of elements of a NAP GUI to elements of mobilityDCAT-AP is shown in the [section on functionalities](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#10-how-does-mobilitydcat-ap-affect-the-functionalities-of-a-nap).
 
 Moreover, the controlled vocabularies used for dataset and/or distribution properties (e.g. "mobilitydcatap:TransportMode") might be used to allow harmonised filtering over the available datasets, to allow a user to quickly find interesting datasets in a similar manner for all NAPs.  
   
@@ -49,11 +49,11 @@ No, even if all elements from mobilityDCAT-AP are meant to be exchanged, it does
 
 ## 9. How does a mobilityDCAT-AP-compliant data structure look like? 
 
-The data structure is important when querying and exporting NAP metadata in a machine-readable format (see question above). 
+The data structure is important when querying and exporting metadata, as hosted on the data portal, in a machine-readable format (see the[section on functionalities](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#10-how-does-mobilitydcat-ap-affect-the-functionalities-of-a-nap)). 
 
-Corresponding data should use the serialization formats suggested by mobilityDCAT-AP (link to RDF/XML ect. on ReSpec page). 
+Corresponding data should be formatted in accordance to the serialization files provided by mobilityDCAT-AP. These files include a [RDF/XML](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap.rdf), [Turtle](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap.ttl), and [https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap.jsonld](JSON-LD) syntax.
 
-Following the definitions of mandatory classes in the mobilityDCAT-AP data model, a fully-compliant data structure should contain the information on one instance of the class Catalogue (link to class def on ReSpec), at least one instance of the class Catalogue Record (ditto), and instances of the corresponding classes Dataset (ditto) and Distribution (ditto). These four classes correspond to the four central classes by the mobilityDCAT-AP data model (link to ReSpec). 
+Following the definitions of mandatory classes in the mobilityDCAT-AP data model, a fully-compliant data structure should contain the information on one instance of the class Catalogue[Catalogue](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue), at least one instance of the class [Catalogue Record](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-record), and instances of the corresponding classes [Dataset](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset) and [Distribution](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution). These four classes correspond to the four central classes by the mobilityDCAT-AP data model, as noted in the [model overview](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#overview). 
 
 In practice, the files should correspond to the content of a query from an NAP system. E.g., when on only one dataset is queried, the information under the corresponding instances of the Dataset and Distribution classes should be communicated. In contrast, when the entire metadata registry is queried, all information from all instances of all four classes should be communicated.
 
@@ -66,10 +66,6 @@ The minimum metadata profile to be implemented to be compliant with mobilityDCAT
 
 
 
-
-## 12. How will mobilityDCAT-AP cope with changes to DCAT-AP?
-
-The initial version of mobilityDCAT-AP, v1.0.0 is based on DCAT-AP v2.0.1. In the future, consecutive versions of the specification will be upgraded to be compliant with [DCAT-AP v3](https://semiceu.github.io/DCAT-AP/releases/3.0.0/). The timing of this will be decided by the [long-term governing structure](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#9-how-is-mobilitydcat-ap-governed-and-maintained) of mobilityDCAT-AP. 
 
 
 ## Placeholders (to be populated later)
