@@ -60,7 +60,7 @@ In practice, the files should correspond to the content of a query from an NAP s
 
 ## 10. What is the minimum population of mobilityDCAT-AP-compliant data?
 
-A stated above, a file compliant with mobilityDCAT-AP should contain all the classes defined as mandatory by the mobilityDCAT-AP specification. For all these classes, any mandatory properties must be populated. These mandatory properties can be identified in the [Reference of Classes and Properties](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#all-classes-and-properties). The  minimum class/property populations are also visualised as an UML diagram, and explained as example files (add links).
+A stated above, a file compliant with mobilityDCAT-AP should contain all the classes defined as mandatory by the mobilityDCAT-AP specification. For all these classes, any mandatory properties must also be populated. These mandatory properties can be identified in the [Reference of Classes and Properties](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#all-classes-and-properties). The  minimum class/property populations are also visualised as an UML diagram, and explained as example files (add links).
 
 The diagram below summarizes these classes and properties and highlights in bold the main modifications introduced by mobilityDCAT-AP with respect to DCAT-AP.
 
