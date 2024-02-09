@@ -79,6 +79,7 @@ The author team will do the following:
 * The author team will produce a RDF-compliant representation of the alternative Vocabulary.
 * The author team will publish this alternative as a variant of an official Vocabulary. (E.g,. there might be a variant of https://w3id.org/mobilitydcat-ap/mobility-theme/1.0.0 like this:  https://w3id.org/mobilitydcat-ap/mobility-theme/AT_Variant_1.0.0)
 * For each value under the variant, references will be made to the official vocabulary using the SKOS language (e.g., via properties “skos:semanticRelation” etc.).
+
 This way, the alternative vocabulary will be equally hosted as any official vocabulary (under the mobilityDCAT-AP vocabulary repository), allowing RDF retrieving, parsing between vocabularies, etc.
 
 
