@@ -75,7 +75,9 @@ A validation using this SHACL file checks if and how data elements with all cons
 It is noted that not all properties, as defined by mobilityDCAT-AP, are defined in the above-linked SHACL file. 
 This is it because this SHACL file only deals with the additions of mobilityDCAT-AP, comparing to DCAT-AP.
 Thus, a proper validation would be against both a SHACL file for mobilityDCAT-AP and a SHACL file for DCAT-AP.
-The SHACL file for DCAT-AP is linked within SHACL file for mobilityDCAT-AP P as follows:
+
+
+The SHACL file for DCAT-AP is linked within the SHACL file for mobilityDCAT-AP as follows:
  
    <http://w3id.org/mobilitydcat-ap#> a owl:Ontology , adms:Asset ;
      owl:imports <https://raw.githubusercontent.com/SEMICeu/DCAT-AP/master/releases/2.0.1/dcat-ap_2.0.1_shacl_shapes.ttl> ;
