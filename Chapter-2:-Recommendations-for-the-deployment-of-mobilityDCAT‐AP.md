@@ -66,7 +66,20 @@ The diagram below summarizes these classes and properties and highlights in bold
 
 <img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/mobilityDCAT-AP_minimum-profile.png" width="800">
 
+## 11. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
+ 
+Some existing NAPs use native Controlled Vocabularies, due do legacy systems, e.g., based on the Coordinated Metadata Catalogue.
+These “native” Vocabularies might be different to the “official” Controlled Vocabularies defined by mobility DCAT-AP. E.g., there might be differently named values, differently clustered values, or additional values.
+An alignment of existing metadata entries to the official mobilityDCAT-AP Vocabularies might be challenging. There might be also plausible reasons, why a NAP system wants to use a different Controlled Vocabulary.
 
+As a solution, alternative (such as nation-specific) vocabularies are allowed as “variants” of the mobilitDCAT-AP vocabularies. For such cases, the NAP operators are asked to send a proposal of an alternative Vocabulary to the author team of mobililtyDCAT-AP.
+The author team will do the following:
+* Check if the alternative Vocabulary is affiliated to one of the official Vocabularies.
+* If the check is positive:
+* The author team will produce a RDF-compliant representation of the alternative Vocabulary.
+* The author team will publish this alternative as a variant of an official Vocabulary. (E.g,. there might be a variant of https://w3id.org/mobilitydcat-ap/mobility-theme/1.0.0 like this:  https://w3id.org/mobilitydcat-ap/mobility-theme/AT_Variant_1.0.0)
+* For each value under the variant, references will be made to the official vocabulary using the SKOS language (e.g., via properties “skos:semanticRelation” etc.).
+This way, the alternative vocabulary will be equally hosted as any official vocabulary (under the mobilityDCAT-AP vocabulary repository), allowing RDF retrieving, parsing between vocabularies, etc.
 
 
 
