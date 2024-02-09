@@ -8,9 +8,9 @@ The Controlled Vocabulary is a pre-defined list of possible mobility-related the
 
 The setting up of this Vocabulary was quite challenging. It should be extensive, logical and practical, and at the same time allow references to the applicable EC Delegated Regulations, as one purpose of NAPs is to allow data provisioning according to these Regulations. The data categories listed in these Regulations have been analysed as a potential Vocabulary basis. However, it was found that the listing and clustering of data categories based on the EC Delegated Regulations is not the best template to be used in NAPs and other data portals. Thus, the defined Controlled Vocabulary "Mobility Data Theme" follows a different approach: it is rather content-based(looking at possible contents of mobility data), rather than regulation-based (looking at a legislature act). It still contains all data categories by the EC Delegated Regulations, but with a different structure, some rewordings and additional categories.
 
-Portal deployers who wish to have an explicit reference from a data set to a EC Delegated Regulation, might do so via another property called [applicable legislation](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-applicable-legislation).
+Portal deployers who wish to have an explicit reference between a data set and an EC Delegated Regulation, might do so via another property called [applicable legislation](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-applicable-legislation).
 
-Portal deployers who face issues with Controlled Vocabularies which are already deployed on their systems, but are different to the official Vocabularies defined by mobilityDCAT-AP, should read this section.
+Portal deployers who face issues with Controlled Vocabularies which are already deployed on their systems, but are different to the official Vocabularies defined by mobilityDCAT-AP, should read the [section about alternative Controlled Vocabularies](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-2:-Recommendations-for-the-deployment-of-mobilityDCAT%E2%80%90AP#11-what-should-i-do-if-my-nap-is-already-using-a-controlled-vocabulary-that-is-different-to-the-vocabularies-defined-by-mobilitydcat-ap).
 
 # 2.2 Formatting of a dataset
 
