@@ -70,7 +70,7 @@ The diagram below summarizes these classes and properties and highlights in bold
 ## 11. How can I validate, if my data is mobilityDCAT-AP-compliant?
 
 The [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl) provided by mobilityDCAT-AP allows an automated validation of test files. 
-This shape files allows checks if and how data elements with all constraints (Mandatory, Recommended, Optional)are provisioend by a test file. This shape also allows checks for the usage of Controlled Vocabularies.
+A validation using this SHACL file checks if and how data elements with all constraints (mandatory, recommended, optional) are provisioned by a test file. It also checks the correct usage of Controlled Vocabularies.
 
 It is noted that not all properties, as defined by mobilityDCAT-AP, are defined in the above-linked SHACL file. 
 This is it because this SHACL file only deals with the additions of mobilityDCAT-AP, comparing to DCAT-AP.
