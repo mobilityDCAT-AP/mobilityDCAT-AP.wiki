@@ -66,7 +66,22 @@ The diagram below summarizes these classes and properties and highlights in bold
 
 <img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/mobilityDCAT-AP_minimum-profile.png" width="800">
 
-## 11. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
+
+## 11. How can I validate, if my data is mobilityDCAT-AP-compliant?
+
+The [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl) provided by mobilityDCAT-AP allows an automated validation of test files. 
+This shape files allows checks if and how data elements with all constraints (Mandatory, Recommended, Optional)are provisioend by a test file. This shape also allows checks for the usage of Controlled Vocabularies.
+
+It is noted that not all properties, as defined by mobilityDCAT-AP, are defined in the above-linked SHACL file. 
+This is it because this SHACL file only deals with the additions of mobilityDCAT-AP, comparing to DCAT-AP.
+Thus, a proper validation would be against both a SHACL file for mobilityDCAT-AP and a SHACL file for DCAT-AP.
+The SHACL file for DCAT-AP is linked within SHACL file for mobilityDCAT-AP P as follows:
+ 
+   <http://w3id.org/mobilitydcat-ap#> a owl:Ontology , adms:Asset ;
+     owl:imports <https://raw.githubusercontent.com/SEMICeu/DCAT-AP/master/releases/2.0.1/dcat-ap_2.0.1_shacl_shapes.ttl> ;
+
+
+## 12. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
  
 Some existing NAPs use native Controlled Vocabularies, due do legacy systems, e.g., based on the Coordinated Metadata Catalogue.
 These native Vocabularies might be different to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used). E.g., there might be differently named values, differently clustered values, or additional values.
@@ -93,4 +108,4 @@ concrete deployment examples/step-by-step instructions/code snippets , e.g., bas
 
 what to do if a portal hosts both transport and non-transport data ? (Hilde)
 
-usage of SHACL shapes for the validation (Lina?)
+
