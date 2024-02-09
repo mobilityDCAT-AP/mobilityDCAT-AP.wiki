@@ -46,7 +46,19 @@ mobilityDCAT-AP has a lot in common with geoDCAT-AP: all default model elements 
  
 No, even if all elements from mobilityDCAT-AP are meant to be exchanged, it does not need that they are explicitly visible to external users. For example, the information about the contact point for a specific dataset may contain an email address. The NAP deployer may stipulate that such contact information remains restricted or even anonymous. Thus, the NAP deployer might impose visibility constraints regarding the exposure of such information to external users. However, mobilityDCAT-AP does not prescribe visibility constraints.
 
-## 9. What is the minimum metadata profile to be compliant with mobilityDCAT-AP?
+
+## 9. How does a mobilityDCAT-AP-compliant data structure look like? 
+
+The data structure is important when querying and exporting NAP metadata in a machine-readable format (see question above). 
+
+Corresponding data should use the serialization formats suggested by mobilityDCAT-AP (link to RDF/XML ect. on ReSpec page). 
+
+Following the definitions of mandatory classes in the mobilityDCAT-AP data model, a fully-compliant data structure should contain the information on one instance of the class Catalogue (link to class def on ReSpec), at least one instance of the class Catalogue Record (ditto), and instances of the corresponding classes Dataset (ditto) and Distribution (ditto). These four classes correspond to the four central classes by the mobilityDCAT-AP data model (link to ReSpec). 
+
+In practice, the files should correspond to the content of a query from an NAP system. E.g., when on only one dataset is queried, the information under the corresponding instances of the Dataset and Distribution classes should be communicated. In contrast, when the entire metadata registry is queried, all information from all instances of all four classes should be communicated.
+
+
+## 10. What is the minimum metadata profile to be compliant with mobilityDCAT-AP?
 
 The minimum metadata profile to be implemented to be compliant with mobilityDCAT-AP should contain all the classes and properties defined as mandatory by the mobilityDCAT-AP specification. The diagram below summarizes these classes and properties and highlights in bold the main modifications introduced by mobilityDCAT-AP with respect to DCAT-AP.
 
@@ -54,18 +66,15 @@ The minimum metadata profile to be implemented to be compliant with mobilityDCAT
 
 
 
-## 10. How will mobilityDCAT-AP cope with changes to DCAT-AP?
+
+## 12. How will mobilityDCAT-AP cope with changes to DCAT-AP?
 
 The initial version of mobilityDCAT-AP, v1.0.0 is based on DCAT-AP v2.0.1. In the future, consecutive versions of the specification will be upgraded to be compliant with [DCAT-AP v3](https://semiceu.github.io/DCAT-AP/releases/3.0.0/). The timing of this will be decided by the [long-term governing structure](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#9-how-is-mobilitydcat-ap-governed-and-maintained) of mobilityDCAT-AP. 
 
-However, it is important to note that DCAT-AP 3 maintains the DCAT-AP namespace as its terms preserve backward compatibility with DCAT-AP 2. DCAT-AP 3 relaxes constraints and adds new classes and properties, but these changes do not break the definition of previous terms.
 
-
-## 11. Placeholder (to be populated later)
+## Placeholders (to be populated later)
  
-minimum profile (Mario -> ADDED)
 
-conformance with DCAT-AP v3 ? (Jasper -> ADDED)
 
 
 concrete deployment examples/step-by-step instructions/code snippets , e.g., based on CKAN (Petr)
