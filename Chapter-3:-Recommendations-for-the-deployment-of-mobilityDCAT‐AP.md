@@ -13,22 +13,19 @@ Please note that such metadata database might include NAP-specific elements whic
 As quickly as possible, to ensure harmonization and interoperability among NAPs. To avoid having to re-contact dataproviders to ask them to fill out additional metadata elements (required by mobilityDCAT-AP) after their initial (non conformant) data provision, it is advisable to implement mobilityDCAT-AP as quickly as possible. However, critical implementation points are: (a) the compatibility of the NAP system with mobilityDCAT-AP, which can be established via an IT deployment, see question xxx; and (b) the adaption of existing metadata entries towards mobilityDCAT-AP, see question xxx. 
   
 
-## 3. How do the mobilityDCAT-AP definitions affect the user experience on a NAP?   
+## 3. How do the mobilityDCAT-AP definitions affect the user experience on a data portal?   
  
-Mostly via any user interactions regarding the entry, search and look of dataset definitions (metadata) on a NAP system. Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUI's on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUI's, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”). 
-An example mapping of elements of a NAP GUI to elements of mobilityDCAT-AP is shown in the [functionality section](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#10-how-does-mobilitydcat-ap-affect-the-functionalities-of-a-nap.
+Mostly via any user interactions regarding the entry, search and look of dataset definitions (metadata) on a data portal system. Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUI's on the portal, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUI's, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”). 
+An example mapping of elements of a NAP GUI to elements of mobilityDCAT-AP is shown in the [functionality section](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#10-how-does-mobilitydcat-ap-affect-the-functionalities-of-a-nap).
 
 Moreover, the controlled vocabularies used for dataset and/or distribution properties (e.g. "mobilitydcatap:TransportMode") might be used to allow harmonised filtering over the available datasets, to allow a user to quickly find interesting datasets in a similar manner for all NAPs.  
   
 
-## 4. How can I adapt existing metadata on my NAPs to mobilityDCAT-AP?  
+## 4. How can I adapt existing metadata on my data portal to mobilityDCAT-AP?  
  
 This depends on how the existing metadata entries are formatted. If the metadata are already in a DCAT-AP-compatible format, it is easy to adapt to mobilityDCAT-AP via mappings and conversions, as mobilityDCAT-AP is reusing a lot of the DCAT-AP data model.  Examples of how to do this will be provided by mobilityDCAT-AP. Notice that some common metadata software such as CKAN allows for DCAT-AP export, which might be taken as a baseline.  
 Further, if the metadata are provided according to the Coordinated Metadata Catalogue (CMC), a mapping table to mobilityDCAT-AP is also provided, see [the Annex B of the mobilityDCAT-AP specification](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#Mapping-to-Coordinated-Metadata-Catalogue). In the case of other or proprietary metadata formats, it is advised to carefully study the metadata elements proposed by mobilityDCAT-AP and try to map and convert the existing metadata towards the syntax and semantics of the mobilityDCAT-AP elements.
 When talking about mapping and converting, different automated, semi-automated or manual methods might be applied. The method should be chosen based on effort and benefits. E.g., an automated mapping of a “free-text keyword” towards the “theme” property by mobilityDCAT-AP might be fast but error-prone in terms of semantics; on the other side, a manual, keyword-to-keyword mapping will take some time but is likely to provide the best semantic match.
-
-The [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/adopters) includes contact information for that data portals that are interested in and/or in preparation/testing phase to implement the specification and might have best practices to share.
-  
   
 ## 5. Who needs to do the mapping of existing metadata towards mobilityDCAT-AP?  
 
