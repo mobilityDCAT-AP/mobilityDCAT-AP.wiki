@@ -29,11 +29,10 @@ There are some usage notes under these four properties explaining the exact mean
 
 In addition, any information about the format, which is not captured by the four properties above, can be noted as free text in property [mobilitydcatap:dataFormatNotes](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-dataformatnotes).
 
-Values on dct:format and mobilitydcatap:mobilityDataStandard are mandatory, the others are optional.
-Controlled vocabularies for these layers are to be used.
+Values on [dct:format](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-format) and [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) are mandatory, the others are optional.
+[Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) for these properties are to be used.
 
-
-The main reason for a disaggregation of the formattin info is that different aspects of the format, including the encoding, syntax and the information models, usually complement independent each other, and should be noted separately as metadata. For example, a single distribution might have a specific encoding, and a specific syntax format and an information model. 
+The main reason for a disaggregation of the formatting information into sevaral properties is the following:  different aspects of the format, including the encoding, syntax and the information models, usually complement each other, and should be noted separately as metadata. For example, a single distribution might have a specific encoding, and a specific syntax format and an information model. All these should be saved as dedicated metadata. In contrast, it is observed that such different formatting aspects are often mixed up in metadata records, especially on Open Data portals.
 
 For the information model, mobilityDCAT-AP takes account for the many mobility data standards introduced by various international organisations, such as DATEX II, Transmodel, etc. Usually, such standards contain an own information model, and other aspects. A dedicated property [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) is introduced, which has a dedicated Class [mobilitydcatap:MobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-mobility-data-standard) as range, which is a sub-class of dct:Standard.
 Under this class, various aspects of the applied Data Standard can be declared as further properties, such as the applied version and schema file. See the usage notes for [mobilitydcatap:MobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-mobility-data-standard) for more information.
