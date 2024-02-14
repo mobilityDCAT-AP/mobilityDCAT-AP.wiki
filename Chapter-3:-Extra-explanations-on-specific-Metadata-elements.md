@@ -1,5 +1,7 @@
 # 2.1 Mobility Data Theme
 
+Author: Peter Lubrich
+
 The Mobility Data Theme is used in mobilityDCAT-AP for the describing the mobility-related theme (i.e., a specific subject, category, or type) of the delivered content of a dataset via property [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme).
 
 This property is expressed via a Controlled Vocabulary. There are some usage notes under [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) giving some recommendations on how to use the Controlled Vocabulary, and as well affiliated properties such as [dcat:theme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-category) and [dcat:keyword](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-keyword). These recommendations are concretised next:
@@ -16,15 +18,23 @@ Portal deployers who face issues with Controlled Vocabularies which are already 
 
 Author: Peter Lubrich
 
-The formatting of a single distribution is done via the following four layers:
+The formatting of a distribution is expressed in mobilityDCAT-AP via a set of four properties. These are:
 
 * [cnt:characterEncoding](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-character-encoding)
 * [dct:format](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-format)
 * [mobilitydcatap:grammar](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-grammar)
 * [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard)
 
+In aditin,  any additional information about the format, which are not captured by the four properties abovem can be notes as free text in propoerty [mobilitydcatap:dataFormatNotes](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-dataformatnotes)
 Values on dct:format and mobilitydcatap:mobilityDataStandard are mandatory, the others are optional.
 Controlled vocabularies for these layers are to be used.
+ There are some usage notes under these four for properties explaining the exact meaning.
+
+The main reason for a disaggregation of the formattin info is that different aspects of the format, including the encoding, syntax and the information models, usually complement independent each other, and should be noted separately as metadata. For example, a single distribution might have a specific encoding, and a specific syntax format and an information model. 
+
+For the information model, mobilityDCAT-AP takes account for the many mobility data standards introduced by various international organisations, such as DATEX II, Transmodel, etc. Usually, such standards contain an own information model, and other aspects. A dedicated property [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) is introduced, which has a dedicated Class [mobilitydcatap:MobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-mobility-data-standard) as range, which is a sub-class of dct:Standard.
+Under this class, various aspects of the applied Data Standard can be declared as further properties, such as the applied version and schema file. See the usage notes for [mobilitydcatap:MobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-mobility-data-standard) for more information.
+
 ​
 
 # 2.3 Geographical coverage​ 
