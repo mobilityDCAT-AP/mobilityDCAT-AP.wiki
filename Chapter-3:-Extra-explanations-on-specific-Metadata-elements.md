@@ -25,10 +25,13 @@ The formatting of a distribution is expressed in mobilityDCAT-AP via a set of fo
 * [mobilitydcatap:grammar](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-grammar)
 * [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard)
 
-In aditin,  any additional information about the format, which are not captured by the four properties abovem can be notes as free text in propoerty [mobilitydcatap:dataFormatNotes](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-dataformatnotes)
+There are some usage notes under these four properties explaining the exact meaning.
+
+In addition, any information about the format, which is not captured by the four properties above, can be noted as free text in property [mobilitydcatap:dataFormatNotes](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-dataformatnotes).
+
 Values on dct:format and mobilitydcatap:mobilityDataStandard are mandatory, the others are optional.
 Controlled vocabularies for these layers are to be used.
- There are some usage notes under these four for properties explaining the exact meaning.
+
 
 The main reason for a disaggregation of the formattin info is that different aspects of the format, including the encoding, syntax and the information models, usually complement independent each other, and should be noted separately as metadata. For example, a single distribution might have a specific encoding, and a specific syntax format and an information model. 
 
