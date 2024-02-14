@@ -14,7 +14,7 @@ Portal deployers who wish to have an explicit reference between a data set and a
 
 Portal deployers who face issues with Controlled Vocabularies which are already deployed on their systems, but are different to the official Vocabularies defined by mobilityDCAT-AP, should read the [section about alternative Controlled Vocabularies](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-2:-Recommendations-for-the-deployment-of-mobilityDCAT%E2%80%90AP#11-what-should-i-do-if-my-nap-is-already-using-a-controlled-vocabulary-that-is-different-to-the-vocabularies-defined-by-mobilitydcat-ap).
 
-# 2.2 Formatting of a dataset
+# 2.2 Format information
 
 Author: Peter Lubrich
 
