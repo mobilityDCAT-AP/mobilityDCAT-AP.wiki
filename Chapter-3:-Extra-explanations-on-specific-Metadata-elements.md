@@ -57,7 +57,11 @@ As stated under the Usage Notes for this Class, a named place is preferred, such
 
 This is done via declaring a predefined geoplace vocabulary under property [skos:inScheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer), and one or several codes or values from this vocabulary under property [dct:identifier](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier).
 
-Common geoplace vocabularies are the EU authority tables, NUTS (Nomenclature des unités territoriales statistiques) or Geonames. These are noted as [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) of mobilityDCAT-AP.
+Common geoplace vocabularies are the EU authority tables, NUTS (Nomenclature des unités territoriales statistiques) or Geonames. These are noted as [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) of mobilityDCAT-AP.  
+
+- EU authority tables for places [http://publications.europa.eu/resource/dataset/place](http://publications.europa.eu/resource/dataset/place), for administrative units [http://publications.europa.eu/resource/dataset/atu](http://publications.europa.eu/resource/dataset/atu) and for NUTS codes [https://publications.europa.eu/resource/authority/nuts](https://publications.europa.eu/resource/authority/nuts).  
+
+- Geonames [https://www.geonames.org/](https://www.geonames.org/) and DBPedia [[http://dbpedia.org](http://dbpedia.org](http://dbpedia.org](http//dbpedia.org)).
 
 These geoplace vocabularies are structured in a hierarchic way, i.e., from higher to lower spatial units.
 From such vocabularies, we recommend using always the lowest unit covering the whole area of the described data set.
