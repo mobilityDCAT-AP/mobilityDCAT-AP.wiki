@@ -101,15 +101,15 @@ The author team will do the following:
 
 This way, the alternative vocabulary will be equally hosted as any official vocabulary (under the mobilityDCAT-AP vocabulary repository), allowing RDF retrieving, parsing between vocabularies, etc.
 
+As an alternative, an alternative Controlled Vocabulary can be also hosted on the NAP system.
+(Remember that in the RDF world, it doesn’t matter where a RDF vocabulary is hosted, as long as the IRIs are persistent and referenceable.)
+Still, any alternative Controlled Vocabularies should be sent to the mobilityDCAT-AP author team for a review.
 
-
+<!--
 ## Placeholders (to be populated later)
  
-
-
-
 concrete deployment examples/step-by-step instructions/code snippets , e.g., based on CKAN (Petr)
 
 what to do if a portal hosts both transport and non-transport data ? (Hilde)
-
+-->
 
