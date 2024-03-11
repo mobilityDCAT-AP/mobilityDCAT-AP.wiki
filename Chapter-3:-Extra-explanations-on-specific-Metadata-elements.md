@@ -10,11 +10,20 @@ The Controlled Vocabulary is a pre-defined list of possible mobility-related the
 
 The setting up of this Vocabulary was quite challenging. It should be extensive, logical and practical, and at the same time allow references to the applicable EC Delegated Regulations, as one purpose of NAPs is to allow data provisioning according to these Regulations. The data categories listed in these Regulations have been analysed as a potential Vocabulary basis. However, it was found that the listing and clustering of data categories based on the EC Delegated Regulations is not the best template to be used in NAPs and other data portals. Thus, the defined [Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) follows a different approach: it is rather content-based (looking at possible contents of mobility data), than regulation-based (looking at a legislature act). It still contains all data categories by the EC Delegated Regulations, but with a different structure, some rewordings and additional categories.
 
-Portal deployers who wish to have an explicit reference between a data set and an EC Delegated Regulation, might do so via another property called [applicable legislation](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-applicable-legislation).
-
 Portal deployers who face issues with Controlled Vocabularies which are already deployed on their systems, but are different to the official Vocabularies defined by mobilityDCAT-AP, should read the [section about alternative Controlled Vocabularies](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-2:-Recommendations-for-the-deployment-of-mobilityDCAT%E2%80%90AP#12-what-should-i-do-if-my-nap-is-already-using-a-controlled-vocabulary-that-is-different-to-the-vocabularies-defined-by-mobilitydcat-ap).
 
-# 2.2 Format information
+# 2.2 Reference of a data set to EC Delegated Regulations and other legislature
+
+Author: Peter Lubrich
+
+Portal deployers who wish to have an explicit reference between a data set and an EC Delegated Regulation (or other legislature), might do so via another property called [<code>dcatap:applicableLegislation</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-applicable-legislation). 
+
+A question that might arise is: how do I reference a specific data category, which is listed in a EC Delegated Regulation, to my data set?
+
+In fact, there is a huge overlap between the [Controlled Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) (see above) and the categories from the EC Delegated Regulations. To link this Controlled Vocabulary and the EC Delegated Regulations, the property <code>dcatap:applicableLegislation</code> will be also embedded in the Controlled Vocabulary. In particular, there will be an additional entry under each “category” & “sub category”, as listed in the Controlled Vocabulary, referring to one or more categories from the EC Delegated Regulations via property <code>dcatap:applicableLegislation”</code>.
+This will be done in a future version of mobilityDCAT-AP.
+
+# 2.3 Format information
 
 Author: Peter Lubrich
 
@@ -39,7 +48,7 @@ Under this class, various aspects of the applied Data Standard can be declared a
 
 ​
 
-# 2.3 Geographical coverage​ 
+# 2.4 Geographical coverage​ 
 
 Authors: Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene
 
