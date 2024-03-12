@@ -113,6 +113,7 @@ In practice, for each data distribution, you would need to provide the following
 * [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence): one value from the [Controlled Vocabulary "License"](http://publications.europa.eu/resource/authority/licence).
 
 An example population will be as follows in RDF/XML syntax (the user selected the license "CC0" in this case):
+
     <dcat:Distribution rdf:about= [insert uri of this distribution]>
         <dct:rights>
             <dct:RightsStatement>
