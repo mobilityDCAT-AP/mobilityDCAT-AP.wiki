@@ -109,7 +109,8 @@ These two classes, in return, have each one property which needs to be provided,
 These properties are then described via [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used).
  
 In practice, for each data distribution, you would need to provide the following info:
-* [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights): one value from this  [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/)
-* [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence): one value from this [Controlled Vocabulary](http://publications.europa.eu/resource/authority/licence).
+* [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights): one value from the  [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/)
+* [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence): one value from the [Controlled Vocabulary "License"](http://publications.europa.eu/resource/authority/licence).
 
-
+Please note that the values from both Controlled Vocabulary might have a logical relationship. For example, any standard licence listed in the [Controlled Vocabulary "License"](http://publications.europa.eu/resource/authority/licence) will imply that the value ["License provided"](https://w3id.org/mobilitydcat-ap/conditions-for-access-and-usage/licence-provided) from the [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/) is selected.
+However, mobilityDCAT-AP does not set up any rules, constraints etc. for such logical relationships.
