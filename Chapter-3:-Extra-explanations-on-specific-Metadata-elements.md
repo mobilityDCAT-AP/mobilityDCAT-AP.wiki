@@ -109,7 +109,7 @@ These two classes, in return, have each one property which needs to be provided,
 These properties are then described via [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used).
  
 In practice, for each data distribution, you would need to provide the following info:
-* [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights): one value from this  [Controlled Vocabulary](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/)
+* [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights): one value from this  [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/)
 * [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence): one value from this [Controlled Vocabulary](http://publications.europa.eu/resource/authority/licence).
 
 
