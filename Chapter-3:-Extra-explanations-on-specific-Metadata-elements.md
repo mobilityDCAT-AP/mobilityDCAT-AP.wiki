@@ -98,7 +98,7 @@ There might be cases, when the data seeker wants to only find datasets which cov
 
 Author: Peter Lubrich
 
-For a Distribution, information about the type of usage and and a concrete license can be given, each via a dedficated property of Class <code>dcat:Distribution</code>.
+For a Distribution, information about the type of usage and and a concrete license can be given, each via a dedicated property of Class <code>dcat:Distribution</code>.
 
 Please have a look at the usage notes under property [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights) (mandatory) v.s. under property [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence) (optional), which should tell you the difference of the meanings.
  
