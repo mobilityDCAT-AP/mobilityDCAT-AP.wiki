@@ -112,5 +112,16 @@ In practice, for each data distribution, you would need to provide the following
 * [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights): one value from the  [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/)
 * [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence): one value from the [Controlled Vocabulary "License"](http://publications.europa.eu/resource/authority/licence).
 
+An example population will be as follows in RDF/XML syntax (the user selected the licese "CC0" in this case):
+        <dcat:Distribution rdf:about= [insert uri of this distribution]>
+          <dct:rights>
+            <dct:RightsStatement>
+              <dct:type rdf:resource=https://w3id.org/mobilitydcat-ap/conditions-for-access-and-usage/licence-provided/>
+            </dct:RightsStatement>
+          </dct:rights>
+          <dct:license rdf:resource=http://publications.europa.eu/resource/authority/licence/CC0/>
+          [insert other properties for this distribution]  
+        </dcat:Distribution>
+
 Please note that the values from both Controlled Vocabularies might have a logical relationship. For example, any standard licence listed in the [Controlled Vocabulary "License"](http://publications.europa.eu/resource/authority/licence) will imply that the value ["License provided"](https://w3id.org/mobilitydcat-ap/conditions-for-access-and-usage/licence-provided) from the [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/) is selected.
 However, mobilityDCAT-AP does not set up any rules, constraints etc. for such logical relationships.
