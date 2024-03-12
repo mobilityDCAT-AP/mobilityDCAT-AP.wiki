@@ -93,3 +93,23 @@ The data provider will enter the georeference from a predefined list of geonames
 The NAP system will also parse the "CZ010" city code to the next higher level, the regional level (Praha region) "CZ01", and the national level for Czech Republic "CZ0".
 A data seeker will be able to find the corresponding dataset either by searching "Praha city" or "Praha region" or "Czech Republic" (if free-text search text is provided), or by clicking on corresponding geonames from a drop-down menu, or by clicking on the city on a map (if a map-based search is provided.)
 There might be cases, when the data seeker wants to only find datasets which cover the entire region or country. So, he is not interested for datasets which only cover one city, for example. In this case, the above search option for "Czech Republic" would be useless. It is thus recommended to refine the search function in a NAP system with options to be selected by the data seeker (E.g., checkboxes like "search only for datasets for entire spatial unit" vs. "search also for datasets partially covering spatial unit"). 
+
+# 2.5 Rights and Licenses
+
+Author: Peter Lubrich
+
+For a Distribution, information about the type of usage and and a concrete license can be given, each via a dedficated property of Class <code>dcat:Distribution</code>.
+
+Please have a look at the usage notes under property [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights) (mandatory) v.s. under property [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence) (optional), which should tell you the difference of the meanings.
+ 
+Both properties have dedicated classes as a range, which explain how the properties need to be populated:
+Class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement) and Class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document)
+
+These two classes, in return, have each one property which needs to be provided, when using this class.
+These properties are then described via [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used).
+ 
+In practice, for each data distribution, you would need to provide the following info:
+* [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights): one value from this  [Controlled Vocabulary](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/)
+* [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence): one value from this [Controlled Vocabulary](http://publications.europa.eu/resource/authority/licence).
+
+
