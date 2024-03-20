@@ -5,7 +5,7 @@ Unlike in other domains, a structured and community-based metadata for the wider
   
 mobilityDCAT-AP is an initiative of the [NAPCORE (National Access Point Coordination Organisation for Europe)](https://napcore.eu/), a formed organisation to coordinate and harmonise more than 30 mobility data platforms across Europe.
 
-mobilityDCAT-AP is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) is a pure model with syntax and semantics definitions for data to be communicated. The elements of this conceptual model were then mapped to corresponding RDF elements (see point 5). 
+mobilityDCAT-AP is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) contains a model with defintions of the syntax and semantics for various data elements, and on how these data elements relate to each other.
 
 The latest version of the mobilityDCAT-AP is available at:
 
