@@ -5,7 +5,7 @@ Unlike in other domains, a structured and community-based metadata for the wider
   
 mobilityDCAT-AP is an initiative of the [NAPCORE (National Access Point Coordination Organisation for Europe)](https://napcore.eu/), a formed organisation to coordinate and harmonise more than 30 mobility data platforms across Europe.
 
-mobilityDCAT-AP is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) contains a model with defintions of the syntax and semantics for various data elements, and on how these data elements relate to each other.
+mobilityDCAT-AP is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) contains a model with defintions of the syntax and semantics for various data elements, and on how these data elements relate to each other. This way, mobilityDCAT-AP provides precise and unambiguous metadata designations for any mobility related data offerings, facilitating harmonised, platform-independent metadata descriptions both in human-readable and machine-readable formats.
 
 The latest version of the mobilityDCAT-AP is available at:
 
@@ -13,7 +13,16 @@ https://w3id.org/mobilitydcat-ap/releases/
 
 This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232.  
 
-## 2. Why is mobilityDCAT-AP useful?
+
+## 2. How does mobilityDCAT-AP affect the functionalities of a NAP?
+
+First, mobilityDCAT-AP might be the baseline of the data model of the metadata registry on a NAP system.  
+
+Second, mobilityDCAT-AP will affect any user interactions on a NAP system, which have to do with the above-mentioned data model. This has to do with the entry, search and look of dataset descriptions (the so-called metadata). Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUIs on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUIs, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”).  
+
+Third, mobilityDCAT-AP might be used as a format template when exporting metadata from NAP in a machine-readable format e.g., via an API or a harvesting mechanism. This is the basic function when exchanging metadata between NAPs or other portals in an interoperable manner. 
+
+## 3. Why is mobilityDCAT-AP useful?
   
 There are various benefits for deploying mobilityDCAT-AP:
 
@@ -23,11 +32,6 @@ There are various benefits for deploying mobilityDCAT-AP:
 * **To save efforts for building a proprietary metadata model:** Such model needs to be conceptually and logically developed by a NAP operator/deployer anyway. mobilityDCAT-AP provides a conceptual and logical blueprint (via a conceptual model) and even a serialisation (as downloadable data schemes to be reused by a NAP data base).
 * **To take advantage of the ongoing maintenance cycles of mobilityDCAT-AP and its close relationship with the super specifications DCAT-AP and DCAT:** This will ensure that a NAP metadata model, when following closely any mobilityDCAT -AP updates, stays up-to-date with any progress in a wider community of metadate stakeholders.
 
-
-
-## 3. Why are metadata useful?
-
-Metadata can help understanding the features and options of corresponding data, especially in complex and ever-changing ITS environments. Thus, mobilityDCAT-AP structures and harmonises data descriptions with a formal metadata specification. This specification provides precise and unambiguous metadata designations for any mobility related data offerings, facilitating harmonised, platform-independent metadata descriptions both in human-readable and machine-readable formats.
 
 ## 4. Why is interoperability a key factor in the mobility data ecosystem ?
 
@@ -68,20 +72,13 @@ The first releases of mobilityDCAT-AP have been provided within the NAPCORE proj
 
 For the long term, i.e., after NAPCORE, a governance concept is being elaborated. This concept defines actors and processes dealing with issue-tracking and update cycles for the mobilityDCAT-AP releases, among others. It mainly follows the [Change and Release Management Policy for DCAT-AP](https://joinup.ec.europa.eu/sites/default/files/document/2017-12/Change%20and%20Release%20Management%20Policy%20for%20DCAT-AP%20v1.0.pdf). The basic idea is to align the frameworks of mobilityDCAT-AP management with the overarching DCAT-AP management. In this scenario, focus will be on changes within mobilityDCAT-AP while leveraging the overarching management organization for changes at the higher DCAT-AP level. The governance concept will be soon published on the NAPCORE website.
 
-## 10. How does mobilityDCAT-AP affect the functionalities of a NAP?
 
-First, mobilityDCAT-AP might be the baseline of the data model of the metadata registry on a NAP system.  
-
-Second, mobilityDCAT-AP will affect any user interactions on a NAP system, which have to do with the above-mentioned data model. This has to do with the entry, search and look of dataset descriptions (the so-called metadata). Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUIs on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUIs, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”).  
-
-Third, mobilityDCAT-AP might be used as a format template when exporting metadata from NAP in a machine-readable format e.g., via an API or a harvesting mechanism. This is the basic function when exchanging metadata between NAPs or other portals in an interoperable manner. 
-
-## 11. How will mobilityDCAT-AP cope with changes to DCAT-AP?
+## 10. How will mobilityDCAT-AP cope with changes to DCAT-AP?
 
 The initial version of mobilityDCAT-AP, v1.0.0 is based on DCAT-AP v2.0.1. In the future, consecutive versions of the specification will be upgraded to be compliant with [DCAT-AP v3](https://semiceu.github.io/DCAT-AP/releases/3.0.0/). The timing of this will be decided by the [long-term governing structure](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#9-how-is-mobilitydcat-ap-governed-and-maintained) of mobilityDCAT-AP. 
 
 However, it is important to note that DCAT-AP 3 maintains the DCAT-AP namespace as its terms preserve backward compatibility with DCAT-AP 2. DCAT-AP 3 relaxes constraints and adds new classes and properties, but these changes do not break the definition of previous terms.
 
-## 12. Is anyone already implementing or deploying mobilityDCAT-AP in real NAP/data platform systems?
+## 11. Is anyone already implementing or deploying mobilityDCAT-AP in real NAP/data platform systems?
 
 The NAPCORE team is maintaining a list of NAP actors, that are interested in and/or in preparation/testing phase to implementing mobilityDCAT-AP in their systems. This [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/adopters) lists these actors including theuir contact information. Any interested parties are invited to reach out to these actors, to exchange questions or best practices.
