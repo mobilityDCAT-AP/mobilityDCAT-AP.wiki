@@ -14,13 +14,13 @@ https://w3id.org/mobilitydcat-ap/releases/
 This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232.  
 
 
-## 2. How does mobilityDCAT-AP affect the functionalities of a NAP?
+## 2. How does mobilityDCAT-AP affect the functionalities of a mobility data portal?
 
-First, mobilityDCAT-AP might be the baseline of the data model of the metadata registry on a NAP system.  
+First, mobilityDCAT-AP might be the baseline of the data model of the metadata registry on a portal system.  
 
-Second, mobilityDCAT-AP will affect any user interactions on a NAP system, which have to do with the above-mentioned data model. This has to do with the entry, search and look of dataset descriptions (the so-called metadata). Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUIs on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUIs, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”).  
+Second, mobilityDCAT-AP will affect any user interactions on a portal system, which have to do with the above-mentioned data model. This has to do with the entry, search and look of dataset descriptions (the so-called metadata). Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUIs on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUIs, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”).  
 
-Third, mobilityDCAT-AP might be used as a format template when exporting metadata from NAP in a machine-readable format e.g., via an API or a harvesting mechanism. This is the basic function when exchanging metadata between NAPs or other portals in an interoperable manner. 
+Third, mobilityDCAT-AP might be used as a format template when exporting metadata from portal in a machine-readable format e.g., via an API or a harvesting mechanism. This is the basic function when exchanging metadata between NAPs or other portals in an interoperable manner. 
 
 ## 3. Why is mobilityDCAT-AP useful?
   
