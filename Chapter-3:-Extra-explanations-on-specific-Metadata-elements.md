@@ -1,4 +1,4 @@
-# 2.1 Mobility Data Theme
+# 1. Mobility Data Theme
 
 Author: Peter Lubrich
 
@@ -12,7 +12,7 @@ The setting up of this Vocabulary was quite challenging. It should be extensive,
 
 Portal deployers who face issues with Controlled Vocabularies which are already deployed on their systems, but are different to the official Vocabularies defined by mobilityDCAT-AP, should read the [section about alternative Controlled Vocabularies](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-2:-Recommendations-for-the-deployment-of-mobilityDCAT%E2%80%90AP#12-what-should-i-do-if-my-nap-is-already-using-a-controlled-vocabulary-that-is-different-to-the-vocabularies-defined-by-mobilitydcat-ap).
 
-# 2.2 Reference of a data set to EC Delegated Regulations and other legislature
+# 2. Reference of a data set to EC Delegated Regulations and other legislature
 
 Author: Peter Lubrich
 
@@ -23,7 +23,7 @@ A question that might arise is: how do I reference a specific data category, whi
 In fact, there is a huge overlap between the [Controlled Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) (see above) and the categories from the EC Delegated Regulations. To link this Controlled Vocabulary and the EC Delegated Regulations, the property <code>dcatap:applicableLegislation</code> will be also embedded in the Controlled Vocabulary. In particular, there will be an additional entry under each “category” & “sub category”, as listed in the Controlled Vocabulary, referring to one or more categories from the EC Delegated Regulations via property <code>dcatap:applicableLegislation</code>.
 This will be done in a future version of mobilityDCAT-AP.
 
-# 2.3 Format information
+# 3. Format information
 
 Author: Peter Lubrich
 
@@ -48,7 +48,7 @@ Under this class, various aspects of the applied Data Standard can be declared a
 
 ​
 
-# 2.4 Geographical coverage​ 
+# 4. Geographical coverage​ 
 
 Authors: Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene
 
@@ -94,7 +94,7 @@ The NAP system will also parse the "CZ010" city code to the next higher level, t
 A data seeker will be able to find the corresponding dataset either by searching "Praha city" or "Praha region" or "Czech Republic" (if free-text search text is provided), or by clicking on corresponding geonames from a drop-down menu, or by clicking on the city on a map (if a map-based search is provided.)
 There might be cases, when the data seeker wants to only find datasets which cover the entire region or country. So, he is not interested for datasets which only cover one city, for example. In this case, the above search option for "Czech Republic" would be useless. It is thus recommended to refine the search function in a NAP system with options to be selected by the data seeker (E.g., checkboxes like "search only for datasets for entire spatial unit" vs. "search also for datasets partially covering spatial unit"). 
 
-# 2.5 Rights and Licenses
+# 5. Rights and Licenses
 
 Author: Peter Lubrich
 
