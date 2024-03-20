@@ -12,8 +12,11 @@ Please note that such metadata database might include NAP-specific elements whic
 
 As quickly as possible, to ensure harmonization and interoperability among NAPs. To avoid having to re-contact dataproviders to ask them to fill out additional metadata elements (required by mobilityDCAT-AP) after their initial (non conformant) data provision, it is advisable to implement mobilityDCAT-AP as quickly as possible. However, critical implementation points are: (a) the compatibility of the NAP system with mobilityDCAT-AP, which can be established via an IT deployment, see question xxx; and (b) the adaption of existing metadata entries towards mobilityDCAT-AP, see question xxx. 
   
+## 3. Does mobilityDCAT-AP constitute the entire data model of the NAP metadata registry on a NAP?
 
-## 3. How do the mobilityDCAT-AP definitions affect the user experience on a data portal?   
+No, NAP deployers can adopt metadata elements from mobilityDCAT-AP and/or add proprietary metadata elements. For example, an NAP deployer could make an optional mobilityDCAT-AP element mandatory. Or they could introduce an element that has not been defined by mobilityDCAT-AP, see also question xxx. 
+
+## 4. How do the mobilityDCAT-AP definitions affect the user experience on a data portal?   
  
 Mostly via any user interactions regarding the entry, search and lookup of dataset definitions (metadata) on a data portal system. Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUIs on the portal, such as “Create Dataset”, “Search for Dataset”, “Dataset Details” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUI's, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”). 
 
@@ -25,33 +28,33 @@ The following figure shows a GUI called "Data offer details" for a [real dataset
 Moreover, the controlled vocabularies used for dataset and/or distribution properties (e.g. "mobilitydcatap:TransportMode") might be used to allow harmonised filtering over the available datasets, to allow a user to quickly find interesting datasets in a similar manner for all NAPs.  
   
 
-## 4. How can I adapt existing metadata on my data portal to mobilityDCAT-AP?  
+## 5. How can I adapt existing metadata on my data portal to mobilityDCAT-AP?  
  
 This depends on how the existing metadata entries are formatted. If the metadata are already in a DCAT-AP-compatible format, it is easy to adapt to mobilityDCAT-AP via mappings and conversions, as mobilityDCAT-AP is reusing a lot of the DCAT-AP data model.  Examples of how to do this will be provided by mobilityDCAT-AP. Notice that some common metadata software such as CKAN allows for DCAT-AP export, which might be taken as a baseline.  
 Further, if the metadata are provided according to the Coordinated Metadata Catalogue (CMC), a mapping table to mobilityDCAT-AP is also provided, see [the Annex B of the mobilityDCAT-AP specification](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#Mapping-to-Coordinated-Metadata-Catalogue). In the case of other or proprietary metadata formats, it is advised to carefully study the metadata elements proposed by mobilityDCAT-AP and try to map and convert the existing metadata towards the syntax and semantics of the mobilityDCAT-AP elements.
 When talking about mapping and converting, different automated, semi-automated or manual methods might be applied. The method should be chosen based on effort and benefits. E.g., an automated mapping of a “free-text keyword” towards the “theme” property by mobilityDCAT-AP might be fast but error-prone in terms of semantics; on the other side, a manual, keyword-to-keyword mapping will take some time but is likely to provide the best semantic match.
   
-## 5. Who needs to do the mapping of existing metadata towards mobilityDCAT-AP?  
+## 6. Who needs to do the mapping of existing metadata towards mobilityDCAT-AP?  
 
 Once the internal metadata system of an NAP is adapted to mobilityDCAT-AP, the values populating the metadata fields should be mapped towards the new structure. We recommend that the NAP system does most of the mapping by itself. However, an external metadata provider (or data publisher) might be consulted when there is missing or ambiguous metadata. In such cases, we advise using a metadata update mechanism to do so. Many NAP systems offer a feature like “Update my metadata” or similar for registered metadata providers. And some NAPs even require metadata providers to confirm their metadata entries regularly. In the end, any missing information could be collected during the metadata update or confirmation process, in order to have a metadata entry according to mobilityDCAT-AP.
 There might be some interim solutions for the time until missing metadata information is added. We recommend providing proxy information like “Information will be provided later” in the metadata entry, so the person reading the metadata is aware. An alternative is to work with default values. Please consider any ambiguous situations in case a metadata field is not populated: did the metadata provider leave this field out on purpose? Or: did the system not allow for the population of this field (E.g., because the mapping of existing metadata is not yet done)? Try to make this clear to the metadata reader.
   
  
-## 6. How do I handle metadata which is imported from some other portals via harvesting?  
+## 7. How do I handle metadata which is imported from some other portals via harvesting?  
   
 Many NAPs indeed harvest metadata from other portals. Such metadata needs to be handled differently than metadata which is natively created by a NAP user. Again, some mapping and conversion is most likely needed for harvested metadata, see questions 3 and 4. However, these processes can be eased when the metadata entry on the original portal is as much as possible compatible with mobilityDCAT-AP . Some agreements between the original portal and the NAP are recommended. E.g., the original portal might restrict the usage of keywords describing a dataset, provide a mapping table of such keywords towards native elements of mobilityDCAT-AP, and do some automated mapping during the harvesting process. In an ideal situation, however, the other portal provides a mobilityDCAT-AP feed that the NAP can directly harvest without any incompatibilities.
 
   
-## 7. How do I ensure a co-existence between mobilityDCAT-AP metadata, and INSPIRE/geoDCAT-AP metadata?  
+## 8. How do I ensure a co-existence between mobilityDCAT-AP metadata, and INSPIRE/geoDCAT-AP metadata?  
 
 mobilityDCAT-AP has a lot in common with geoDCAT-AP: all default model elements from DCAT-AP v2.0.1 are reused in both extensions; and even some additions from geoDCAT v2.0.0 are reused as additions in mobilityDCAT-AP v1.0.0. However, there might be issues when exchanging metadata between geoDCAT-AP and mobilityDCAT-AP in the following case: one of the extensions has a mandatory element which is optional (or non-existent) in the other extension. In such case, some additional mapping or proxy information (e.g., “information unknown”) related to such missing metadata is needed. 
 
-## 8. Are all elements from mobilityDCAT-AP data model exposed for external users of the NAP, such as data seekers?  
+## 9. Are all elements from mobilityDCAT-AP data model exposed for external users of the NAP, such as data seekers?  
  
 No, even if all elements from mobilityDCAT-AP are meant to be exchanged, it does not need that they are explicitly visible to external users. For example, the information about the contact point for a specific dataset may contain an email address. The NAP deployer may stipulate that such contact information remains restricted or even anonymous. Thus, the NAP deployer might impose visibility constraints regarding the exposure of such information to external users. However, mobilityDCAT-AP does not prescribe visibility constraints.
 
 
-## 9. How does a mobilityDCAT-AP-compliant data structure look like? 
+## 10. How does a mobilityDCAT-AP-compliant data structure look like? 
 
 The data structure is important when querying and exporting metadata, as hosted on the data portal, in a machine-readable format (see the [section on functionalities](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#10-how-does-mobilitydcat-ap-affect-the-functionalities-of-a-nap)). 
 
@@ -62,14 +65,14 @@ Following the definitions of mandatory classes in the mobilityDCAT-AP data model
 In practice, the files should correspond to the content of a query from an NAP system. E.g., when on only one dataset is queried, the information under the corresponding instances of the Dataset and Distribution classes should be communicated. In contrast, when the entire metadata registry is queried, all information from all instances of all four classes should be communicated.
 
 
-## 10. What is the minimum population of mobilityDCAT-AP-compliant data?
+## 11. What is the minimum population of mobilityDCAT-AP-compliant data?
 
 A stated above, a file compliant with mobilityDCAT-AP should contain all the classes defined as mandatory by the mobilityDCAT-AP specification. For all these classes, any mandatory properties must also be populated. These mandatory properties can be identified in the [Reference of Classes and Properties](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#all-classes-and-properties). 
 
 The minimum class/property populations are also visualised as an UML diagram, see [section 2.2 mobilityDCAT-AP Overview](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#overview) and explained as example files, see [Appendix C (mobilityDCAT-AP example populations)](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#examples).
 
 
-## 11. How can I validate if my data is mobilityDCAT-AP-compliant?
+## 12. How can I validate if my data is mobilityDCAT-AP-compliant?
 
 The [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl) provided by mobilityDCAT-AP allows an automated validation of test files. 
 A validation using this SHACL file checks if and how data elements with all constraints (mandatory, recommended, optional) are provisioned by a test file. It also checks the correct usage of Controlled Vocabularies.
@@ -85,7 +88,7 @@ The SHACL file for DCAT-AP is linked within the SHACL file for mobilityDCAT-AP a
        owl:imports <https://raw.githubusercontent.com/SEMICeu/DCAT-AP/master/releases/2.0.1/dcat-ap_2.0.1_shacl_shapes.ttl> ;
 
 
-## 12. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
+## 13. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
  
 Some existing NAPs use native Controlled Vocabularies, due do legacy systems, e.g., based on the Coordinated Metadata Catalogue.
 These native Vocabularies might be different to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used). E.g., there might be differently named values, differently clustered values, or additional values.
