@@ -40,7 +40,7 @@ Unlike in other domains, a well-maintained and community-based metadata specific
 
 mobilityDCAT-AP establishes a common understanding of relevant metadata aspects in the context of mobility data. It includes generic metadata aspects (valid for any data portals) as well as mobility-specific aspects (valid only for mobility data portals). The following figure shows such relevant metadata aspects.
 
-<img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/Metadata overview.png" width="800">
+<img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/Metadata overview.png" width="500">
 
 ## 5. What is the Resource Description Framework (RDF) Vocabulary?
 
