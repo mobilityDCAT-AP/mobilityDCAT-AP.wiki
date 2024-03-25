@@ -1,17 +1,14 @@
 Authors: Peter Lubrich / Eva Thelisson
 
 ## 1. What is mobilityDCAT-AP?  
-Unlike in other domains, a structured and community-based metadata for the wider mobility domain had not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. The Metadata Guideline clarifies the overall goals, previous works on metadata specification and harmonisation, the working process, concrete deliverables and future prospects of mobilityDCAT-AP.
   
-mobilityDCAT-AP is an initiative of the [NAPCORE (National Access Point Coordination Organisation for Europe)](https://napcore.eu/), a formed organisation to coordinate and harmonise more than 30 mobility data platforms across Europe.
-
 mobilityDCAT-AP is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) contains a model with definitions of the syntax and semantics for various data elements, and on how these data elements relate to each other. This way, mobilityDCAT-AP provides precise and unambiguous metadata designations for any mobility-related data offerings, facilitating harmonised, platform-independent metadata descriptions in both human-readable and machine-readable formats.
 
 The latest version of the mobilityDCAT-AP is available at:
 
 https://w3id.org/mobilitydcat-ap/releases/
 
-This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232.  
+This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232. [NAPCORE (National Access Point Coordination Organisation for Europe)](https://napcore.eu/) forms an organisation to coordinate and harmonise more than 30 mobility data platforms across Europe. 
 
 
 ## 2. How does mobilityDCAT-AP affect the functionalities of a mobility data portal?
@@ -34,9 +31,12 @@ There are various benefits for deploying mobilityDCAT-AP:
 * **To take advantage of the ongoing maintenance cycles of mobilityDCAT-AP and its close relationship with the super specifications DCAT-AP and DCAT:** This will ensure that a NAP metadata model when following closely any mobilityDCAT-AP updates, stays up-to-date with any progress in a wider community of metadata stakeholders.
 
 
-## 4. Why is interoperability a key factor in the mobility data ecosystem?
+## 4. Why is metadata a key factor in the mobility data ecosystem?
 
 The mobility data ecosystem consists of different elements that complement and relate to each other. For example, a single dataset may be bound to a single use case or a single geographical region. To get a complete picture, multiple data sources from multiple portals may need to be combined. However, handling multiple data sources requires that the corresponding metadata are interoperable in terms of semantics and syntax. Interoperability depends on domain-specific metadata specifications or standards. They aim to provide an agreed and uniform way of describing metadata, regardless of the metadata origin or user. They precise formal structures, vocabularies and agreements on their use. Another driver is the need for efficient ways of storing and sharing metadata, giving a key role to Resource Description Framework (RDF), which is also a prerequisite for Linked Data and Semantic Web concepts. As a result, many of the established metadata standards and specifications are based on RDF.
+
+Unlike in other domains, a well-maintained and community-based metadata specification for the wider mobility domain had not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. mobilityDCAT-AP is filling this gap, with
+
 
 Recommended literature on that manner is [Understanding Metadata: What Is Metadata, and What Is It For? (Riley, J.)](https://www.niso.org/publications/understanding-metadata-2017) and [Introduction to Metadata (M. Baca, ed.)](https://www.getty.edu/publications/intrometadata/).
 
@@ -48,8 +48,10 @@ In cases where neither DCAT-AP nor any other known RDF vocabulary provided appli
 Some of the vocabulary elements are restricted in such a way that the possible expressions of the vocabulary are bound to predefined value lists. Such value lists are stored under Controlled Vocabularies. For example, the Controlled Vocabulary of the above-mentioned property “mobilitydcatap:transportMode” contains the values “car, truck, bike, pedestrian, etc.”. Such predefinitions aim at the unambiguous use of frequently used terms. In addition, Controlled Vocabularies are also expressed as RDF vocabularies and allow interoperable processing. For example, a Controlled Vocabulary could be provided in multilingual versions. mobilityDCAT-AP provides a [list of Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) to be used under affected properties. Some of these are reused from other specifications, some are newly introduced by mobilityDCAT-AP.
 
 ## 6. What is the history of mobilityDCAT-AP? 
+mobilityDCAT-AP has been established by a dedicated Metadata Working Group within the [NAPCORE](https://napcore.eu/) project.
+The working process, concrete deliverables and future prospects of this Working Group are regularly communicated via the [NAPCORE website](https://napcore.eu/metadata/).
 
-As a starting point, the NAPCORE Metadata Working Group defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs (National Access Points) and other mobility portals, harmonisation exercises, and feedback from experts. 
+As a starting point, the Working Group defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs (National Access Points) and other mobility portals, harmonisation exercises, and feedback from experts. 
 
 These preparatory actions are summarized on the [NAPCORE website](https://napcore.eu/providing-a-baseline-for-a-new-metadata-scheme-for-european-naps/).
 
