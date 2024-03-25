@@ -90,11 +90,15 @@ The SHACL file for DCAT-AP is linked within the SHACL file for mobilityDCAT-AP a
 
 ## 13. How can I validate my data against the mobilityDCAT-AP SHACL shape file?
 
-First, one should differentiate the following concepts:
+First, one should differentiate between the following concepts:
 
-Data Graph
+* Data Graph: refers to the file in which an RDF graph is represented; such graph contains information about a certain topic, in our case data about mobility coming from the existing NAPs. 
 
-Shapes Graphs
+* Shapes Graphs: refers to the SHACL shapes file in which constraints in SHACL are expressed as RDF. In our case, the [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl)
+
+Once we have both files, we can use some existing tools online, such as [SHACL-VALIDATOR](https://www.itb.ec.europa.eu/shacl/any/upload), [SHACL-PLAY](https://shacl-play.sparna.fr/play/validate) or [SHACL-PLAYGROUND](https://shacl-playground.zazuko.com/). The last one is also available as a library [accessible here.](https://github.com/zazuko/rdf-validate-shacl?tab=readme-ov-file)
+
+It is enough to provide the data and shape graphs, and then one gets warning or error messages, depending on the severity of the validation of the constraints.
 
 ## 14. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
  
