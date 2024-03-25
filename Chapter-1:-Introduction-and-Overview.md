@@ -38,6 +38,10 @@ Recommended literature on that manner is [Understanding Metadata: What Is Metada
 
 Unlike in other domains, a well-maintained and community-based metadata specification for the wider mobility domain had not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. mobilityDCAT-AP is filling this gap, with a phased development process and long-lasting maintenance structure, involving the deployer and user community of NAPs and other mobility portals.
 
+mobilityDCAT-AP establishes a common understanding of relevant metadata aspects in the context of mobility data. It includes generic metadata aspects (valid for any data portals) as well as mobility-specific aspects (valid only for mobility data portals). The following figure shows such relevant metadata aspects.
+
+<img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/Metadata overview.png" width="800">
+
 ## 5. What is the Resource Description Framework (RDF) Vocabulary?
 
 RDF data representations are based on a data model architecture that includes classes and properties. As mobilityDCAT-AP is planned as an extension to DCAT-AP, the first step was to check if and how existing elements from the general DCAT-AP vocabulary correspond to the elements of the conceptual model for the mobility metadata. In fact, many existing elements could be reused, although some definitions and usage notes had to be rewritten, and some obligation levels had to be changed. Further, additional classes and properties from other vocabularies were incorporated. For example, the quality description of a data offer, being an essential aspect to be provided via metadata, was considered by reusing the established [Data Quality Vocabulary (DQV)](https://content.iospress.com/articles/semantic-web/sw200382), which is another RDF vocabulary.
