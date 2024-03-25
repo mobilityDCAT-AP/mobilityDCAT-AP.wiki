@@ -38,7 +38,7 @@ Recommended literature on that manner is [Understanding Metadata: What Is Metada
 
 Unlike in other domains, a well-maintained and community-based metadata specification for the wider mobility domain had not been established yet. With such specification, an agreed usage of metadata among different portals, easier access to mobility data, improved interoperability in the mobility data eco-system, and the leveraging of semantic technologies are envisioned. In addition, the Resource Description Framework (RDF) as a de-facto standard for metadata, is applied to model the metadata vocabulary. mobilityDCAT-AP is filling this gap, with a phased development process and long-lasting maintenance structure, involving the deployer and user community of NAPs and other mobility portals.
 
-mobilityDCAT-AP establishes a common understanding of relevant metadata aspects in the context of mobility data. It includes generic metadata aspects (valid for any data portals) as well as mobility-specific aspects (valid only for mobility data portals). The following figure shows such relevant metadata aspects.
+mobilityDCAT-AP establishes a common understanding of relevant metadata aspects in the context of mobility data. It includes generic metadata aspects (valid for any data portals) as well as mobility-specific aspects (valid only for mobility data portals). The following figure shows such relevant metadata aspects on an aggregated level. These aspects are detailed out as part of the data model of mobilityDCAT-AP.
 
 <img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/Metadata overview.png" width="500">
 
