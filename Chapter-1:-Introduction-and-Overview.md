@@ -16,11 +16,12 @@ This work has been carried out in the context of NAPCORE, an EU-cofunded Program
 
 ## 2. How does mobilityDCAT-AP affect the functionalities of a mobility data portal?
 
-First, mobilityDCAT-AP might be the baseline of the data model of the metadata registry on a portal system.  
+First, mobilityDCAT-AP might be the baseline of the data model of the metadata registry on a portal system. This means that the internal data model (in a specific IT platform) can be derived from the (platform-agnostic) data model defined by mobilityDCAT-AP.
 
 Second, mobilityDCAT-AP will affect any user interactions on a portal system which have to do with the above-mentioned data model. This has to do with the entry, search and look of dataset descriptions (the so-called metadata). Accordingly, many of the mobilityDCAT-AP elements will appear as elements of corresponding GUIs on the NAP platform, such as “Create Dataset”, “Search for Dataset”, “Look up Dataset” or similar. Thus, many properties from mobilityDCAT-AP (most-likely those under the classes Dataset and Distribution) will appear at such GUIs, maybe with identical names (“Dataset title”) or synonymous names (“Dataset name”).  
+More details on the GUI relevance, including a GUI example, are shown in [section 2](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-2:-Recommendations-for-the-deployment-of-mobilityDCAT%E2%80%90AP#4-how-do-the-mobilitydcat-ap-definitions-affect-the-user-experience-on-a-data-portal).
 
-Third, mobilityDCAT-AP might be used as a format template when exporting metadata from portal in a machine-readable format e.g., via an API or a harvesting mechanism. This is the basic function when exchanging metadata between NAPs or other portals in an interoperable manner. 
+Third, mobilityDCAT-AP might be used as a format template when exporting metadata from the portal in a machine-readable format e.g., via an API or a harvesting mechanism. This is the basic function when exchanging metadata between NAPs or other portals in an interoperable manner. 
 
 ## 3. Why is mobilityDCAT-AP useful?
   
