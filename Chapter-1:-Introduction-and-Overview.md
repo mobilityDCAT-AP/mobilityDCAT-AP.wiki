@@ -5,7 +5,6 @@ Authors: Peter Lubrich / Eva Thelisson
 mobilityDCAT-AP is a formal metadata specification for mobility data portals as an extension of DCAT-AP. A metadata specification (as any data specification) contains a model with definitions of the syntax and semantics for various data elements, and on how these data elements relate to each other. This way, mobilityDCAT-AP provides precise and unambiguous metadata designations for any mobility-related data offerings, facilitating harmonised, platform-independent metadata descriptions in both human-readable and machine-readable formats.
 
 The latest version of the mobilityDCAT-AP is available at:
-
 https://w3id.org/mobilitydcat-ap/releases/
 
 This work has been carried out in the context of NAPCORE, an EU-cofunded Programme Support Action under the Grant Agreement No MOVE/B4/SUB/2020-123/SI2.852232. [NAPCORE (National Access Point Coordination Organisation for Europe)](https://napcore.eu/) forms an organisation to coordinate and harmonise more than 30 mobility data platforms across Europe. 
