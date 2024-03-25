@@ -80,6 +80,6 @@ The initial version of mobilityDCAT-AP, v1.0.0 is based on DCAT-AP v2.0.1. In th
 
 However, it is important to note that DCAT-AP 3 maintains the DCAT-AP namespace as its terms preserve backward compatibility with DCAT-AP 2. DCAT-AP 3 relaxes constraints and adds new classes and properties, but these changes do not break the definition of previous terms.
 
-## 11. Is anyone already implementing or deploying mobilityDCAT-AP in real NAP/data platform systems?
+## 11. Is anyone already implementing or deploying mobilityDCAT-AP in real NAP or other platform systems?
 
 The NAPCORE team is maintaining a list of NAP actors, that are interested in and/or in preparation/testing phase to implementing mobilityDCAT-AP in their systems. This [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/adopters) lists these actors including their contact information. Any interested parties are invited to reach out to these actors to exchange questions or learn best practices.
