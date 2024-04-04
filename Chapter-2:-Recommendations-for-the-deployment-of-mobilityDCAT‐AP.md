@@ -23,7 +23,7 @@ Mostly via user interactions regarding the entry, search and lookup of dataset d
 An example mapping of elements of a GUI to elements of mobilityDCAT-AP is shown next.
 The following figure shows a GUI called "Data offer details" for a [real dataset on the German NAP](https://mobilithek.info/offers/648509554457178112). This GUI pops up when a data seeker finds a dataset on the NAP registry and clicks on the button "Offer Details". The GUI reveals various metadata about this dataset, which have been provided by the corresponding publisher on the NAP. In the figure, the GUI is overlayed with green rectangles which refer to elements of mobilityDCAT-AP. In most cases, properties from class "[dcat:Dataset](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset)" are used. Some metadata do not have any rectangles, which means that the NAP system has some additional metadata beyond mobilityDCAT-AP definitions.
 
-<img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/240130_Figure_for_Wikipage_properties_vs_GUI_elements.png" width="800">
+<img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/releases/figures/Properties_vs_GUI_elements_Wikipage_240130.png" width="800">
 
 Moreover, the controlled vocabularies used for dataset and/or distribution properties (e.g. "mobilitydcatap:TransportMode") might be used to allow harmonised filtering over the available datasets, to allow a user to quickly find interesting datasets in a similar manner for all NAPs.  
   
