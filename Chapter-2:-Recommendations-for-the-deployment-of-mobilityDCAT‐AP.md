@@ -33,7 +33,7 @@ The following figure shows a GUI called "Data offer details" for a [real dataset
 Moreover, the controlled vocabularies used for dataset and/or distribution properties (e.g. "mobilitydcatap:TransportMode") might be used to allow harmonised filtering over the available datasets, to allow a user to quickly find interesting datasets in a similar manner for all NAPs.  
   
 
-## 5. How can I adapt existing metadata on my data portal to mobilityDCAT-AP?  
+## 5. How can I adopt mobilityDCAT-AP on my data portal, when there are already metadata entries which are not conformant with mobiltiyDCAT-AP?  
  
 This depends on how the existing metadata entries are formatted. There are three constellations:
 
@@ -43,7 +43,7 @@ This depends on how the existing metadata entries are formatted. There are three
 
 When talking about mapping and converting, different automated, semi-automated or manual methods might be applied. The method should be chosen based on effort and benefits. E.g., an automated mapping of a “free-text keyword” towards the “theme” property by mobilityDCAT-AP might be fast but error-prone in terms of semantics; on the other side, a manual, keyword-to-keyword mapping will take some time but is likely to provide the best semantic match.
   
-## 6. Who needs to do the mapping of existing metadata towards mobilityDCAT-AP?  
+## 6. How to do the mapping of existing metadata towards mobilityDCAT-AP?  
 
 Once the internal metadata system of an NAP is adapted to mobilityDCAT-AP, the values populating the metadata fields should be mapped towards the new structure. We recommend that the NAP system does most of the mapping by itself. However, an external metadata provider (or data publisher) might be consulted when there is missing or ambiguous metadata. In such cases, we advise using a metadata update mechanism to do so. Many NAP systems offer a feature like “Update my metadata” or similar for registered metadata providers. And some NAPs even require metadata providers to confirm their metadata entries regularly. In the end, any missing information could be collected during the metadata update or confirmation process, to have a metadata entry according to mobilityDCAT-AP.
 There might be some interim solutions for the time until missing metadata information is added. We recommend providing proxy information like “Information will be provided later” in the metadata entry, so the person reading the metadata is aware. An alternative is to work with default values. Please consider any ambiguous situations if a metadata field is not populated: did the metadata provider leave this field out on purpose? Or: did the system not allow for the population of this field (E.g., because the mapping of existing metadata is not yet done)? Try to make this clear to the metadata reader.
