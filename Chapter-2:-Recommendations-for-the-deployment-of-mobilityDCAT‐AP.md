@@ -35,8 +35,12 @@ Moreover, the controlled vocabularies used for dataset and/or distribution prope
 
 ## 5. How can I adapt existing metadata on my data portal to mobilityDCAT-AP?  
  
-This depends on how the existing metadata entries are formatted. If the metadata are already in a DCAT-AP-compatible format, it is easy to adapt to mobilityDCAT-AP via mappings and conversions, as mobilityDCAT-AP is reusing a lot of the DCAT-AP data model.  Examples of how to do this will be provided by mobilityDCAT-AP. Notice that some common metadata software such as CKAN allows for DCAT-AP export, which might be taken as a baseline.  
-Further, if the metadata are provided according to the Coordinated Metadata Catalogue (CMC), a mapping table to mobilityDCAT-AP is also provided, see [the Annex B of the mobilityDCAT-AP specification](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#Mapping-to-Coordinated-Metadata-Catalogue). In the case of other or proprietary metadata formats, it is advised to carefully study the metadata elements proposed by mobilityDCAT-AP and try to map and convert the existing metadata towards the syntax and semantics of the mobilityDCAT-AP elements.
+This depends on how the existing metadata entries are formatted. There are three constellations:
+
+* If the metadata are already in a DCAT-AP-compatible format, it is easy to adapt to mobilityDCAT-AP via mappings and conversions, as mobilityDCAT-AP is reusing a lot of the DCAT-AP data model.  Notice that some common metadata software such as CKAN allows for DCAT-AP export, which might be taken as a baseline.  
+* If the metadata are provided according to the Coordinated Metadata Catalogue (CMC), a mapping table to mobilityDCAT-AP is provided, see [the Annex B of the mobilityDCAT-AP specification](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#Mapping-to-Coordinated-Metadata-Catalogue).
+* In the case of other or proprietary metadata formats, it is advised to carefully study the metadata elements proposed by mobilityDCAT-AP and try to map and convert the existing metadata towards the syntax and semantics of the mobilityDCAT-AP elements.
+
 When talking about mapping and converting, different automated, semi-automated or manual methods might be applied. The method should be chosen based on effort and benefits. E.g., an automated mapping of a “free-text keyword” towards the “theme” property by mobilityDCAT-AP might be fast but error-prone in terms of semantics; on the other side, a manual, keyword-to-keyword mapping will take some time but is likely to provide the best semantic match.
   
 ## 6. Who needs to do the mapping of existing metadata towards mobilityDCAT-AP?  
