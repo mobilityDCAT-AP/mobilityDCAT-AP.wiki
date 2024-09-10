@@ -81,7 +81,13 @@ As stated above, a file compliant with mobilityDCAT-AP should contain all the cl
 The minimum class/property populations are also visualised as a UML diagram, see [section 2.2 mobilityDCAT-AP Overview](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#overview) and explained as example files, see [Appendix C (mobilityDCAT-AP example populations)](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#examples).
 
 
-## 12. How can I validate if my data is mobilityDCAT-AP-compliant?
+## 12. Are there any example or test files with metadata descriptions compliant to mobilityDCAT-AP?
+
+Yes, there is a set of example files, see [Appendix C (mobilityDCAT-AP example populations)](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#examples). This set contains a regular and minimum population of metadata elements, each provided in RDF/XML and TTL serialisations. 
+
+There is also an [mobilityDCAT-AP Generator Tool](https://mobilitydcat-ap.github.io/mobilitydcatap-ui/) where you can generate test files on your own! In this tool: you enter metadata elements manually, click on "Generate" and receive a TTL file compliant with mobilityDCAT-AP. Please note that only a few (but important) elements of mobilityDCAT-AP are covered. This tool was provided by our partner [Cefriel.](https://www.cefriel.com/?lang=en) 
+
+## 13. How can I validate if my data is mobilityDCAT-AP-compliant?
 
 The [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl) provided by mobilityDCAT-AP allows an automated validation of test files. 
 A validation using this SHACL file checks if and how data elements with all constraints (minimum and/or maximum cardinality, expected datatype, etc.) are provisioned by a test file. It also checks that a certain property conforms to the specified Controlled Vocabularies. Moreover, in the SHACL shape file, there is an indication of which data elements are mandatory, recommended, or optional.
@@ -97,7 +103,7 @@ The SHACL file for DCAT-AP is linked within the SHACL file for mobilityDCAT-AP a
        owl:imports <https://raw.githubusercontent.com/SEMICeu/DCAT-AP/master/releases/2.0.1/dcat-ap_2.0.1_shacl_shapes.ttl> ;
 
 
-## 13. How can I validate my data against the mobilityDCAT-AP SHACL shape file?
+## 14. How can I validate my data against the mobilityDCAT-AP SHACL shape file?
 
 First, one should differentiate between the following concepts:
 
@@ -109,7 +115,7 @@ Once we have both files, we can use some existing tools online, such as [SHACL-V
 
 It is enough to provide the data and shape graphs, and then one gets warning or error messages, depending on the severity of the validation of the constraints.
 
-## 14. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
+## 15. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
  
 Some existing NAPs use native Controlled Vocabularies, due to legacy systems, e.g., based on the Coordinated Metadata Catalogue.
 These native Vocabularies might be different to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used). E.g., there might be differently named values, differently clustered values, or additional values.
