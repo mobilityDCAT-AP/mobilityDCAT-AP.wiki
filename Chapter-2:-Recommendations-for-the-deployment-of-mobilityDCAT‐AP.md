@@ -85,7 +85,9 @@ The minimum class/property populations are also visualised as a UML diagram, see
 
 Yes, there is a set of example files, see [Appendix C (mobilityDCAT-AP example populations)](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#examples). This set contains a regular and minimum population of metadata elements for an exemplary NAP data offer, each provided in RDF/XML and TTL serialisations. 
 
-There is also an [mobilityDCAT-AP Generator Tool](https://mobilitydcat-ap.github.io/mobilitydcatap-ui/) where you can generate test files on your own! In this tool, you enter some metadata elements manually, click on "Generate" and receive a TTL file compliant with mobilityDCAT-AP. Please note that only a few (but important) elements of mobilityDCAT-AP are covered here. Thanks to our partner [Cefriel](https://www.cefriel.com/?lang=en) for providing this tool. 
+There is also a [mobilityDCAT-AP Generator Tool](https://mobilitydcat-ap.github.io/mobilitydcatap-ui/) where you can generate test files on your own! In this tool, you enter some metadata elements manually, click on "Generate" and receive a TTL file compliant with mobilityDCAT-AP. Please note that only a few elements of mobilityDCAT-AP are covered here, but the generated metadata are complaint with the minimum profile required by mobilityDCAT-AP. Thanks to our partner [Cefriel](https://www.cefriel.com/?lang=en) for providing this tool. 
+
+<img src="https://github.com/user-attachments/assets/c16ffe27-7b08-476a-8127-8e6b74770af0" width="1000">
 
 ## 13. How can I validate if my data is mobilityDCAT-AP-compliant?
 
