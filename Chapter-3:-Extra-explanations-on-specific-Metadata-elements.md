@@ -16,11 +16,11 @@ Portal deployers who face issues with Controlled Vocabularies which are already 
 
 Author: Peter Lubrich
 
-Portal deployers who wish to have an explicit reference between a data set and an EC Delegated Regulation (or other legislature), might do so via another property called [<code>dcatap:applicableLegislation</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-applicable-legislation). 
+Portal deployers who wish to have a reference between a data set and an EC Delegated Regulation (or other legislature), might do so in two ways:
 
-A question that might arise is: how do I reference a specific data category, which is listed in a EC Delegated Regulation, to my data set?
+* Explicitely via property [<code>dcatap:applicableLegislation</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-applicable-legislation) on the dataset level.
 
-In fact, there is a huge overlap between the [Controlled Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) (see above) and the categories from the EC Delegated Regulations. To link this Controlled Vocabulary and the EC Delegated Regulations, the property <code>dcatap:applicableLegislation</code> is embedded in the [Controlled Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/). In particular, there is an additional entry under each “category” & “sub category”, as listed in the Controlled Vocabulary, referring to one or more applicable EC Delegated Regulations via property <code>dcatap:applicableLegislation</code>.
+* Implicitely by linking from property [<code>mobilitydcatap:mobilityTheme</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) to a EC Delegated Regulation. This is done by linking the [Controlled Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) related to this property and the applicable EC Delegated Regulations. Within this [Controlled Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/). To link this Controlled Vocabulary and the  the property <code>dcatap:applicableLegislation</code> is embedded, referring to one or more applicable EC Delegated Regulations via property <code>dcatap:applicableLegislation</code>.
 
 # 3. Format information
 
