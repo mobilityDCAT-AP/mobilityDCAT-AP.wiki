@@ -20,8 +20,7 @@ Portal deployers who wish to have an explicit reference between a data set and a
 
 A question that might arise is: how do I reference a specific data category, which is listed in a EC Delegated Regulation, to my data set?
 
-In fact, there is a huge overlap between the [Controlled Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) (see above) and the categories from the EC Delegated Regulations. To link this Controlled Vocabulary and the EC Delegated Regulations, the property <code>dcatap:applicableLegislation</code> will be also embedded in the Controlled Vocabulary. In particular, there will be an additional entry under each “category” & “sub category”, as listed in the Controlled Vocabulary, referring to one or more categories from the EC Delegated Regulations via property <code>dcatap:applicableLegislation</code>.
-This will be done in a future version of mobilityDCAT-AP.
+In fact, there is a huge overlap between the [Controlled Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) (see above) and the categories from the EC Delegated Regulations. To link this Controlled Vocabulary and the EC Delegated Regulations, the property <code>dcatap:applicableLegislation</code> is embedded in the [Controlled Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/). In particular, there is an additional entry under each “category” & “sub category”, as listed in the Controlled Vocabulary, referring to one or more applicable EC Delegated Regulations via property <code>dcatap:applicableLegislation</code>.
 
 # 3. Format information
 
