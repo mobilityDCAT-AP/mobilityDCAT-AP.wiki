@@ -3,7 +3,7 @@
 
 Author: Daham Mohammed Mustafa, Mario Scrocca
 
-#  How to to do the validation
+# 🔍 How to do the validation?
 
 First, one should differentiate between the following concepts:
 
@@ -27,7 +27,7 @@ The SHACL file for DCAT-AP is linked within the SHACL file for mobilityDCAT-AP a
      <http://w3id.org/mobilitydcat-ap#> a owl:Ontology , adms:Asset ;
        owl:imports <https://raw.githubusercontent.com/SEMICeu/DCAT-AP/master/releases/2.0.1/dcat-ap_2.0.1_shacl_shapes.ttl> ;
 
-# 🔍 Introduction to SHACL
+# 🔍 SHACL Basics
 
 ## 🎯 What is SHACL and Why Use It?
 
