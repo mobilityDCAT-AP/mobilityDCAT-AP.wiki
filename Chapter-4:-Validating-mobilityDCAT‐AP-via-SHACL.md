@@ -25,7 +25,7 @@ The SHACL file for DCAT-AP is linked within the SHACL file for mobilityDCAT-AP a
      <http://w3id.org/mobilitydcat-ap#> a owl:Ontology , adms:Asset ;
        owl:imports <https://raw.githubusercontent.com/SEMICeu/DCAT-AP/master/releases/2.0.1/dcat-ap_2.0.1_shacl_shapes.ttl> ;
 
-# 🔍 SHACL Basics
+# 🔍 Introduction to SHACL
 
 ## 🎯 What is SHACL and Why Use It?
 
