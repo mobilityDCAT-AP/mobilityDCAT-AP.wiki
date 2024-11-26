@@ -91,6 +91,8 @@ There is also a [mobilityDCAT-AP Generator Tool](https://mobilitydcat-ap.github.
 
 ## 13. How can I validate if my data is mobilityDCAT-AP-compliant?
 
+We have produced an [extra Wiki chapter about validation](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-4:-Validating-mobilityDCAT%E2%80%90AP-instances-via-SHACL), have a look! 
+
 The [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl) provided by mobilityDCAT-AP allows an automated validation of test files. 
 A validation using this SHACL file checks if and how data elements with all constraints (minimum and/or maximum cardinality, expected datatype, etc.) are provisioned by a test file. It also checks that a certain property conforms to the specified Controlled Vocabularies. Moreover, in the SHACL shape file, there is an indication of which data elements are mandatory, recommended, or optional.
 
@@ -113,11 +115,11 @@ First, one should differentiate between the following concepts:
 
 * Shapes Graphs: refers to the SHACL shapes file in which constraints in SHACL are expressed as RDF. In our case, the [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl)
 
-Once we have both files, we can use some existing tools online, such as [SHACL-VALIDATOR](https://www.itb.ec.europa.eu/shacl/any/upload), [SHACL-PLAY](https://shacl-play.sparna.fr/play/validate) or [SHACL-PLAYGROUND](https://shacl-playground.zazuko.com/). The last one is also available as a library [accessible here.](https://github.com/zazuko/rdf-validate-shacl?tab=readme-ov-file)
+Once we have both files, you can validate the Data Graph against the Shape Graph. You can do so via some existing tools online, such as [SHACL-VALIDATOR](https://www.itb.ec.europa.eu/shacl/any/upload), [SHACL-PLAY](https://shacl-play.sparna.fr/play/validate) or [SHACL-PLAYGROUND](https://shacl-playground.zazuko.com/). The last one is also available as a library [accessible here.](https://github.com/zazuko/rdf-validate-shacl?tab=readme-ov-file)
 
 It is enough to provide the data and shape graphs, and then one gets warning or error messages, depending on the severity of the validation of the constraints.
 
-## 15. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
+## 14. What should I do, if my NAP is already using a Controlled Vocabulary, that is different to the Vocabularies defined by mobilityDCAT-AP?
  
 Some existing NAPs use native Controlled Vocabularies, due to legacy systems, e.g., based on the Coordinated Metadata Catalogue.
 These native Vocabularies might be different to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used). E.g., there might be differently named values, differently clustered values, or additional values.
