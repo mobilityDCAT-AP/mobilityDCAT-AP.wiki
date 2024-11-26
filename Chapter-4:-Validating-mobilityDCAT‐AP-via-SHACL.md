@@ -1,6 +1,32 @@
 
 # 📚 mobilityDCAT-AP SHACL Documentation
 
+Author: Daham Mohammed Mustafa, Mario Scrocca
+
+#  How to to do the validation
+
+First, one should differentiate between the following concepts:
+
+* Data Graph: refers to the file in which an RDF graph is represented; such graph contains information about a certain topic, in our case data about mobility coming from the existing NAPs. 
+
+* Shapes Graphs: refers to a SHACL shapes file in which constraints for a Data Graph are expressed as RDF. In our case, the [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl)
+
+Once we have both files, you can validate the Data Graph against the Shape Graph. You can do so via some existing tools online, such as [SHACL-VALIDATOR](https://www.itb.ec.europa.eu/shacl/any/upload), [SHACL-PLAY](https://shacl-play.sparna.fr/play/validate) or [SHACL-PLAYGROUND](https://shacl-playground.zazuko.com/). The last one is also available as a library [accessible here.](https://github.com/zazuko/rdf-validate-shacl?tab=readme-ov-file)
+
+It is enough to provide the data and shape graphs, and then one gets warning or error messages, depending on the severity of the validation of the constraints.
+
+A validation using the SHACL shape file checks if and how data elements with all constraints (minimum and/or maximum cardinality, expected datatype, etc.) are provisioned by a test file. It also checks that a certain property conforms to the specified Controlled Vocabularies. Moreover, in the SHACL shape file, there is an indication of which data elements are mandatory, recommended, or optional.
+
+It is noted that not all properties, as defined by mobilityDCAT-AP, are defined in the above-linked SHACL file. 
+This is because this SHACL file only deals with the additions of mobilityDCAT-AP, compared to DCAT-AP.
+Thus, a proper validation would be against both a SHACL file for mobilityDCAT-AP and a SHACL file for DCAT-AP.
+
+
+The SHACL file for DCAT-AP is linked within the SHACL file for mobilityDCAT-AP as follows:
+ 
+     <http://w3id.org/mobilitydcat-ap#> a owl:Ontology , adms:Asset ;
+       owl:imports <https://raw.githubusercontent.com/SEMICeu/DCAT-AP/master/releases/2.0.1/dcat-ap_2.0.1_shacl_shapes.ttl> ;
+
 # 🔍 Introduction to SHACL
 
 ## 🎯 What is SHACL and Why Use It?
