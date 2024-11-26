@@ -103,9 +103,9 @@ These native Vocabularies might be different to the [official Controlled Vocabul
 A first step is to check if the legacy vocabulary can be mapped and converted to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used).
 For the mapping, the same guidance is given as for the entire metadata model, see [above](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-2:-Recommendations-for-the-deployment-of-mobilityDCAT%E2%80%90AP#6-how-to-do-the-mapping-of-existing-metadata-towards-mobilitydcat-ap)
 
-However, there might be also plausible reasons, why a NAP system wants to use a variant of a Controlled Vocabulary, comparing to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used). Such variants might include additional values, or differently clustered values, for example.
+However, there might be also plausible reasons, why a NAP system wants to use a "variant of a Controlled Vocabulary", comparing to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used). Such variants might make sense, when a mapping/conversion does not seem fuitful.
 
-For such cases, the NAP operators are asked to send a proposal of such a "variant" of Controlled Vocabulary to the author team of mobilityDCAT-AP.
+For such cases, the NAP operators are asked to send a proposal of such a "variant of Controlled Vocabulary" to the author team of mobilityDCAT-AP.
 The author team will do the following:
 * Check if the alternative Vocabulary is affiliated with one of the official Vocabularies.
 * If the check is positive:
