@@ -1,13 +1,11 @@
 
-# 📚 mobilityDCAT-AP SHACL Documentation
-
 Author: Daham Mohammed Mustafa, Mario Scrocca
 
-# 🔍 How to do the validation?
+# 🔍 The concept of validation via SHACL
 
-First, one should differentiate between the following concepts:
+First, one should differentiate between the following file types:
 
-* Data Graph: refers to the file in which an RDF graph is represented; such graph contains information about a certain topic, in our case data about mobility coming from the existing NAPs. 
+* Data Graph: refers to the file in which an RDF graph is represented; such graph contains information about a certain topic, in our case this is a real-life metadata description from a real-life mobility data portal, expressed in mobilityDCAT-AP, and serialised in RDF/XML, JSON-LD or TTL. 
 
 * Shapes Graphs: refers to a SHACL shapes file in which constraints for a Data Graph are expressed as RDF. In our case, the [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl)
 
