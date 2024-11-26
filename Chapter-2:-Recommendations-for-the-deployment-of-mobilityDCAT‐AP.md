@@ -99,9 +99,13 @@ We have produced an [extra Wiki chapter about validation](https://github.com/mob
  
 Some existing NAPs use native Controlled Vocabularies, due to legacy systems, e.g., based on the Coordinated Metadata Catalogue.
 These native Vocabularies might be different to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used). E.g., there might be differently named values, differently clustered values, or additional values.
-An alignment of existing metadata entries to the official mobilityDCAT-AP Vocabularies might be challenging. There might be also plausible reasons, why a NAP system wants to use a different Controlled Vocabulary.
 
-As a solution, alternative (such as nation-specific) vocabularies are allowed as “variants” of the mobilitDCAT-AP vocabularies. For such cases, the NAP operators are asked to send a proposal of an alternative Vocabulary to the author team of mobilityDCAT-AP.
+A first step is to check if the legacy vocabulary can be mapped and converted to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used).
+For the mapping, the same guidance is given as for the entire metadata model, see [above](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-2:-Recommendations-for-the-deployment-of-mobilityDCAT%E2%80%90AP#6-how-to-do-the-mapping-of-existing-metadata-towards-mobilitydcat-ap)
+
+However, there might be also plausible reasons, why a NAP system wants to use a variant of a Controlled Vocabulary, comparing to the [official Controlled Vocabularies by mobilityDCAT-AP](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used). Such variants might include additional values, or differently clustered values, for example.
+
+For such cases, the NAP operators are asked to send a proposal of such a "variant" of Controlled Vocabulary to the author team of mobilityDCAT-AP.
 The author team will do the following:
 * Check if the alternative Vocabulary is affiliated with one of the official Vocabularies.
 * If the check is positive:
