@@ -10,6 +10,13 @@ Please note that such metadata database might include NAP-specific elements whic
  
 ## 2. When should I implement mobilityDCAT-AP?  
 
+The official recommendation by the NAPCORE Steering Committee (SCOM of December 12, 2023) is formulated as follows:
+
+**Recommendation to align your NAPs, at least during any upcoming upgrades/new developments, with mobilityDCAT-AP for metadata management.**
+
+This means that an NAP operator is advised to implement the latest version of mobilityDCAT-AP, as soon as a NAP system is newly installed or is being upgraded. As the upgrage levels might vary (e.g., smaller vs. bigger upgrades), we recommend considering any upgrades that touch on (i.e., change or upgrade) the metadata model of a NAP system.
+
+
 There are two main reasons to implement mobilityDCAT-AP as quickly as possible:
 
 * to ensure harmonization and interoperability among NAPs
