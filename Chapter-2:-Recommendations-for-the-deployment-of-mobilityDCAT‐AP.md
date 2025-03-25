@@ -5,6 +5,8 @@ This chapter serves as an operational manual to guide NAP operators in the imple
 ## 1. How should I implement mobilityDCAT-AP?  
   
 As a part of the information model for the metadata registry of the NAP system, the implementation might be a prerequisite for newly developed NAPs (e.g. via a specification sheet for an IT deployer) or an upgrade topic for existing NAPs (e.g., as a change request for an IT deployer).
+
+
 Please note that such metadata database might include NAP-specific elements which are not defined by mobilityDCAT-AP. Of course, the database might be expanded with its own NAP-specific elements. However, a uniform syntax of the entire database should be ensured. A common way to do so is to use NAP-specific namespaces (e.g., “ext:”).
 
  
