@@ -59,7 +59,14 @@ These preparatory actions are summarized on the [NAPCORE website](https://napcor
 
 ## 7. Who are the authors of mobilityDCAT-AP?
 
-mobilityDCAT-AP is a project resulting from the European project NAPCORE. NAPCORE aims at create a coordination mechanisms among member states to foster data exchange on mobility in Europe. This project started in April 2021 and continue until 31.12.2024.
+mobilityDCAT-AP is a project by a dedicated[[Working Group within the EU-funded project NAPCORE](https://napcore.eu/metadata/)]. NAPCORE is an EU-cofunded Programme Support Action under the GRANT AGREEMENT No MOVE/B4/SUB/2020-123/SI2.852232. This Programme Support Action aims at supporting the implementation of Delegated Regulations under Directive 2010/40/EU [[EC-ITS-Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32010L0040)], focusing on making infrastructure, safety, traffic, and travel data accurate and accessible to various user types, such as transport authorities or service providers through NAPs. It aims to stimulate and promote the coordinated provision of Intelligent Transport Systems (ITS) data through NAPs, thereby enhancing the quality of services that are based on this data.
+This project started in April 2021 and continue runs 30.06.2025. A follow-up project which will continue to maintain mobilityDCAT-AP from mid 2025 is being set up.
+
+This Working Group been tasked with defining and maintaining a common metadata schema for all NAPs in Europe and other mobility data portals.
+
+Starting from the analysis of the European recommendations for the interoperability of data catalogues, the Working Group has defined a roadmap for the design, implementation and publication of the metadata schema.
+
+The roadmap is explained in detail at [[NAPCORE-Metadata-preparatory-activities](https://napcore.eu/providing-a-baseline-for-a-new-metadata-scheme-for-european-naps/)]. It consists of five key steps: (1) gathering of requirements from experts and transport stakeholders, (2) definition of a conceptual model, (3) implementation of the conceptual model as a proper metadata scheme, (4) documentation of the scheme and provision of guidelines, and (5) hosting and publication of all outputs. The conceptual model contains definitions of essential metadata elements for mobility data portals. Further, this model was linked to established metadata specifications, particularly DCAT-AP. Moreover, the conceptual model served as the foundation for a formal metadata specification as an extension to DCAT-AP, called mobilityDCAT-AP.
  
 The collaborators of mobilityDCAT-AP are named in the [Acknowledgements](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#ack)
 
