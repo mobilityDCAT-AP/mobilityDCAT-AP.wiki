@@ -51,7 +51,7 @@ Some of the vocabulary elements are restricted in such a way that the possible e
 
 ## 6. What is the background of mobilityDCAT-AP? 
 
-mobilityDCAT-AP is a project by a dedicated [Working Group within the EU-funded project NAPCORE(https://napcore.eu/metadata/)]. 
+mobilityDCAT-AP is a project by a dedicated [Working Group within the EU-funded project NAPCORE](https://napcore.eu/metadata/). 
 
 NAPCORE is an EU-cofunded Programme Support Action under the GRANT AGREEMENT No MOVE/B4/SUB/2020-123/SI2.852232. This Programme Support Action aims at supporting the implementation of Delegated Regulations under [EC-ITS-Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32010L0040), focusing on making infrastructure, safety, traffic, and travel data accurate and accessible to various user types, such as transport authorities or service providers through NAPs. It aims to stimulate and promote the coordinated provision of Intelligent Transport Systems (ITS) data through NAPs, thereby enhancing the quality of services that are based on this data.
 This project started in April 2021 and continue runs 30.06.2025. A follow-up project which will continue to maintain mobilityDCAT-AP from mid 2025 is being set up.
@@ -60,7 +60,7 @@ This Working Group been tasked with defining and maintaining a common metadata s
 
 Starting from the analysis of the European recommendations for the interoperability of data catalogues, the Working Group has defined a roadmap for the design, implementation and publication of the metadata schema.
 
-As a starting point, the Working Group defined a roadmap for the design, implementation and publication of the envisaged metadata specification. The roadmap is explained in detail at [[NAPCORE-Metadata-preparatory-activities](https://napcore.eu/providing-a-baseline-for-a-new-metadata-scheme-for-european-naps/)]. It consists of five key steps:
+As a starting point, the Working Group defined a roadmap for the design, implementation and publication of the envisaged metadata specification. The roadmap is explained in detail at [NAPCORE-Metadata-preparatory-activities](https://napcore.eu/providing-a-baseline-for-a-new-metadata-scheme-for-european-naps/). It consists of five key steps:
 1. gathering of requirements from experts and mobility-data stakeholders,
 2. definition of a conceptual model, translating the before-formulated requirements into a technology-independent data structure, focusing on essential information about a mobility data offering on a data portal, and analysing common practice in NAPs (National Access Points) and other mobility portals, harmonisation exercises, and feedback from experts,
 3. implementation of the conceptual model as a formal metadata specification called mobilityDCAT-AP, linking to established metadata specifications, particularly DCAT-AP,
