@@ -49,28 +49,29 @@ In cases where neither DCAT-AP nor any other known RDF vocabulary provided appli
 
 Some of the vocabulary elements are restricted in such a way that the possible expressions of the vocabulary are bound to predefined value lists. Such value lists are stored under Controlled Vocabularies. For example, the Controlled Vocabulary of the above-mentioned property “mobilitydcatap:transportMode” contains the values “car, truck, bike, pedestrian, etc.”. Such predefinitions aim at the unambiguous use of frequently used terms. In addition, Controlled Vocabularies are also expressed as RDF vocabularies and allow interoperable processing. For example, a Controlled Vocabulary could be provided in multilingual versions. mobilityDCAT-AP provides a [list of Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) to be used under affected properties. Some of these are reused from other specifications, some are newly introduced by mobilityDCAT-AP.
 
-## 6. What is the history of mobilityDCAT-AP? 
-mobilityDCAT-AP has been established by a dedicated Metadata Working Group within the [NAPCORE](https://napcore.eu/) project.
-The working process, concrete deliverables and future prospects of this Working Group are regularly communicated via the [NAPCORE website](https://napcore.eu/metadata/).
+## 6. What is the background of mobilityDCAT-AP? 
 
-As a starting point, the Working Group defined a roadmap for the design, implementation and publication of the envisaged metadata specification. A first action was a detailed requirement analysis involving experts and mobility-data stakeholders. Based on this, a conceptual model was developed, which translates the before-formulated requirements into a technology-independent data structure. We focused on essential information about a mobility data offering on a data portal, and analysed common practice in NAPs (National Access Points) and other mobility portals, harmonisation exercises, and feedback from experts. 
+mobilityDCAT-AP is a project by a dedicated [Working Group within the EU-funded project NAPCORE(https://napcore.eu/metadata/)]. 
 
-These preparatory actions are summarized on the [NAPCORE website](https://napcore.eu/providing-a-baseline-for-a-new-metadata-scheme-for-european-naps/).
-
-## 7. Who are the authors of mobilityDCAT-AP?
-
-mobilityDCAT-AP is a project by a dedicated[[Working Group within the EU-funded project NAPCORE](https://napcore.eu/metadata/)]. NAPCORE is an EU-cofunded Programme Support Action under the GRANT AGREEMENT No MOVE/B4/SUB/2020-123/SI2.852232. This Programme Support Action aims at supporting the implementation of Delegated Regulations under Directive 2010/40/EU [[EC-ITS-Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32010L0040)], focusing on making infrastructure, safety, traffic, and travel data accurate and accessible to various user types, such as transport authorities or service providers through NAPs. It aims to stimulate and promote the coordinated provision of Intelligent Transport Systems (ITS) data through NAPs, thereby enhancing the quality of services that are based on this data.
+NAPCORE is an EU-cofunded Programme Support Action under the GRANT AGREEMENT No MOVE/B4/SUB/2020-123/SI2.852232. This Programme Support Action aims at supporting the implementation of Delegated Regulations under [EC-ITS-Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32010L0040), focusing on making infrastructure, safety, traffic, and travel data accurate and accessible to various user types, such as transport authorities or service providers through NAPs. It aims to stimulate and promote the coordinated provision of Intelligent Transport Systems (ITS) data through NAPs, thereby enhancing the quality of services that are based on this data.
 This project started in April 2021 and continue runs 30.06.2025. A follow-up project which will continue to maintain mobilityDCAT-AP from mid 2025 is being set up.
 
 This Working Group been tasked with defining and maintaining a common metadata schema for all NAPs in Europe and other mobility data portals.
 
 Starting from the analysis of the European recommendations for the interoperability of data catalogues, the Working Group has defined a roadmap for the design, implementation and publication of the metadata schema.
 
-The roadmap is explained in detail at [[NAPCORE-Metadata-preparatory-activities](https://napcore.eu/providing-a-baseline-for-a-new-metadata-scheme-for-european-naps/)]. It consists of five key steps: (1) gathering of requirements from experts and transport stakeholders, (2) definition of a conceptual model, (3) implementation of the conceptual model as a proper metadata scheme, (4) documentation of the scheme and provision of guidelines, and (5) hosting and publication of all outputs. The conceptual model contains definitions of essential metadata elements for mobility data portals. Further, this model was linked to established metadata specifications, particularly DCAT-AP. Moreover, the conceptual model served as the foundation for a formal metadata specification as an extension to DCAT-AP, called mobilityDCAT-AP.
- 
-The collaborators of mobilityDCAT-AP are named in the [Acknowledgements](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#ack)
+As a starting point, the Working Group defined a roadmap for the design, implementation and publication of the envisaged metadata specification. The roadmap is explained in detail at [[NAPCORE-Metadata-preparatory-activities](https://napcore.eu/providing-a-baseline-for-a-new-metadata-scheme-for-european-naps/)]. It consists of five key steps:
+1. gathering of requirements from experts and mobility-data stakeholders,
+2. definition of a conceptual model, translating the before-formulated requirements into a technology-independent data structure, focusing on essential information about a mobility data offering on a data portal, and analysing common practice in NAPs (National Access Points) and other mobility portals, harmonisation exercises, and feedback from experts,
+3. implementation of the conceptual model as a formal metadata specification called mobilityDCAT-AP, linking to established metadata specifications, particularly DCAT-AP,
+4. documentation of the scheme and provision of guidelines, and 
+5. hosting and publication of all outputs. 
 
-## 8. How can I raise questions and issues about mobilityDCAT-AP?
+The collaborators of mobilityDCAT-AP are named in the [Acknowledgements](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#ack).
+
+The working process, concrete deliverables and future prospects of this Working Group are regularly communicated via the [NAPCORE website](https://napcore.eu/) and the [LinkedIn Channel](https://www.linkedin.com/groups/12432452/).
+
+## 7. How can I raise questions and issues about mobilityDCAT-AP?
 
 User support is provided via a dedicated GitHub repository where users can interact with the editors, for example by raising questions and issues.
 There is also online documentation of the mobilityDCAT-AP specification, including a human-readable vocabulary description, a set of usage notes, a set of machine-readable serialisation formats to allow IT systems process the vocabulary, and schemas for automated conformance validation. 
@@ -78,19 +79,19 @@ There is also online documentation of the mobilityDCAT-AP specification, includi
 Any problems encountered or suggestions for new functionalities can be submitted as [issues on the mobilityDCAT-AP repository on GitHub](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/issues). A short guideline for submitting issues can be found at [SEMICeu/DCAT-AP/wiki/Submission-guidelines](https://github.com/SEMICeu/DCAT-AP/wiki/Submission-guidelines).
 
 
-## 9. How is mobilityDCAT-AP governed and maintained?
+## 8. How is mobilityDCAT-AP governed and maintained?
 
 The first releases of mobilityDCAT-AP have been provided within the NAPCORE project. Thus, the Metadata group of the NAPCORE consortium takes care of governance and maintenance within the NAPCORE runtime. After an initial release (version 1.0.0) in October 2023, minor upgrades (version 1.0.1) are expected in 2024/2025. Such minor updates will address wording and layout improvements or obvious mistakes in the model (i.e., class, property, or vocabulary) definitions.
 
-For the long term, i.e., after NAPCORE, a governance concept is being elaborated. This concept defines actors and processes dealing with issue-tracking and update cycles for the mobilityDCAT-AP releases, among others. It mainly follows the [Change and Release Management Policy for DCAT-AP](https://joinup.ec.europa.eu/sites/default/files/document/2017-12/Change%20and%20Release%20Management%20Policy%20for%20DCAT-AP%20v1.0.pdf). The basic idea is to align the frameworks of mobilityDCAT-AP management with the overarching DCAT-AP management. In this scenario, focus will be on changes within mobilityDCAT-AP while leveraging the overarching management organization for changes at the higher DCAT-AP level. The governance concept will be soon published on the NAPCORE website.
+For the long term, i.e., after NAPCORE, a governance concept is being elaborated. This concept defines actors and processes dealing with issue-tracking and update cycles for the mobilityDCAT-AP releases, among others. It mainly follows the [Change and Release Management Policy for DCAT-AP](https://joinup.ec.europa.eu/sites/default/files/document/2017-12/Change%20and%20Release%20Management%20Policy%20for%20DCAT-AP%20v1.0.pdf). The basic idea is to align the frameworks of mobilityDCAT-AP management with the overarching DCAT-AP management. In this scenario, focus will be on changes within mobilityDCAT-AP while leveraging the overarching management organization for changes at the higher DCAT-AP level. The governance concept is published here.
 
 
-## 10. How will mobilityDCAT-AP cope with changes to DCAT-AP?
+## 9. How will mobilityDCAT-AP cope with changes to DCAT-AP?
 
 The initial version of mobilityDCAT-AP, v1.0.0 is based on DCAT-AP v2.0.1. In the future, consecutive versions of the specification will be upgraded to be compliant with [DCAT-AP v3](https://semiceu.github.io/DCAT-AP/releases/3.0.0/). The timing of this will be decided by the [long-term governing structure](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#9-how-is-mobilitydcat-ap-governed-and-maintained) of mobilityDCAT-AP. 
 
 However, it is important to note that DCAT-AP 3 maintains the DCAT-AP namespace as its terms preserve backward compatibility with DCAT-AP 2. DCAT-AP 3 relaxes constraints and adds new classes and properties, but these changes do not break the definition of previous terms.
 
-## 11. Is anyone already implementing or deploying mobilityDCAT-AP in real NAP or other platform systems?
+## 10. Is anyone already implementing or deploying mobilityDCAT-AP in real NAP or other platform systems?
 
 The NAPCORE team is maintaining a list of NAP actors, that are interested in and/or in preparation/testing phase to implementing mobilityDCAT-AP in their systems. This [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/adopters) lists these actors including their contact information. Any interested parties are invited to reach out to these actors to exchange questions or learn best practices.
