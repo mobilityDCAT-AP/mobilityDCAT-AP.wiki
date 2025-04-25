@@ -67,6 +67,8 @@ As a starting point, the Working Group defined a roadmap for the design, impleme
 4. documentation of the scheme and provision of guidelines, and 
 5. hosting and publication of all outputs. 
 
+Following its initoal release in the summer of 2023, this specification has been promoted for wide-scale usage in mobility data portals. To ensure its acceptance and sustainability, continous maintenance, governance and support procedures have been established. 
+
 The collaborators of mobilityDCAT-AP are named in the [Acknowledgements](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#ack).
 
 The working process, concrete deliverables and future prospects of this Working Group are regularly communicated via the [NAPCORE website](https://napcore.eu/) and the [LinkedIn Channel](https://www.linkedin.com/groups/12432452/).
