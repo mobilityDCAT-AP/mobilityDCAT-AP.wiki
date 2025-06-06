@@ -83,9 +83,9 @@ Any problems encountered or suggestions for new functionalities can be submitted
 
 ## 8. How is mobilityDCAT-AP governed and maintained?
 
-The first releases of mobilityDCAT-AP have been provided within the NAPCORE project. Thus, the Metadata group of the NAPCORE consortium takes care of governance and maintenance within the NAPCORE runtime. After an initial release (version 1.0.0) in October 2023, minor upgrades (version 1.0.1) are expected in 2024/2025. Such minor updates will address wording and layout improvements or obvious mistakes in the model (i.e., class, property, or vocabulary) definitions.
+The Metadata group of the NAPCORE consortium takes care of governance and maintenance within the NAPCORE runtime. 
 
-For the long term, i.e., after NAPCORE, a governance concept is being elaborated. This concept defines actors and processes dealing with issue-tracking and update cycles for the mobilityDCAT-AP releases, among others. It mainly follows the [Change and Release Management Policy for DCAT-AP](https://joinup.ec.europa.eu/sites/default/files/document/2017-12/Change%20and%20Release%20Management%20Policy%20for%20DCAT-AP%20v1.0.pdf). The basic idea is to align the frameworks of mobilityDCAT-AP management with the overarching DCAT-AP management. In this scenario, focus will be on changes within mobilityDCAT-AP while leveraging the overarching management organization for changes at the higher DCAT-AP level. The governance concept is published here.
+To do so, a concept for governance and maintainance of mobilityDCAT-AP has been elaborated. This concept defines actors and processes dealing with issue-tracking and update cycles for the mobilityDCAT-AP releases, among others. It mainly follows the [Change and Release Management Policy for DCAT-AP](https://joinup.ec.europa.eu/sites/default/files/document/2017-12/Change%20and%20Release%20Management%20Policy%20for%20DCAT-AP%20v1.0.pdf). The basic idea is to align the frameworks of mobilityDCAT-AP management with the overarching DCAT-AP management. In this scenario, focus will be on changes within mobilityDCAT-AP while leveraging the overarching management organization for changes at the higher DCAT-AP level. 
 
 
 ## 9. How will mobilityDCAT-AP cope with changes to DCAT-AP?
