@@ -133,11 +133,13 @@ Author: Peter Lubrich
 One of the innovations of [DCAT-AP v3.0.0](https://semiceu.github.io/DCAT-AP/releases/3.0.0/) is the addition of the class Dataset Series. A dataset series is defined as "A collection of datasets that are published separately, but share some characteristics that group them.".
 Such concept was discussed in the mobilityDCAT-AP authors group and was found that it might be also beneficial for the mobility domain.
 
-Thus, a class [`dcat:DatasetSeries`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#class-dataset-series) was introduced in mobilityDCAT-AP v3.0.0, with the same properties as used in DCAT-AP v3.0.0 for dataset series, but with partially adjusted usage notes. Also, a property [`dcat:inSeries`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#dataset-in-series) was introduced, allowing for a relation from dataset to a dataset series. 
+Thus, a class [`dcat:DatasetSeries`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#class-dataset-series) was introduced in mobilityDCAT-AP v3.0.0, with the same properties as used in DCAT-AP v3.0.0 for dataset series, but with partially adjusted definitions and usage notes. Also, a property [`dcat:inSeries`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#dataset-in-series) was introduced, allowing for a relation from dataset to a dataset series. 
 
 The mobilityDCAT-AP authors group also provided the following conceptualisation about the usage of dataset series for NAPs and mobility data portals:
 
 **Dataset Series**
+
+
 
 * Primary Purpose: A grouping of closely related datasets that share common characteristics but vary along specific dimensions
 * Scope: Narrow and focused on variations of the same data
