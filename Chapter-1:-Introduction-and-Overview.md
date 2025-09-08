@@ -97,3 +97,11 @@ However, it is important to note that DCAT-AP 3 maintains the DCAT-AP namespace 
 ## 10. Is anyone already implementing or deploying mobilityDCAT-AP in real NAP or other platform systems?
 
 The NAPCORE team is maintaining a list of NAP actors, that are interested in and/or in preparation/testing phase to implementing mobilityDCAT-AP in their systems. This [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/adopters) lists these actors including their contact information. Any interested parties are invited to reach out to these actors to exchange questions or learn best practices.
+
+## 10. Are there any technical articles about mobilityDCAT-AP where I can found more details?
+
+Yes, we are regularly contributing to technical conferences where we publish technical articles. Here is a selection:
+
+* Lubrich, et al. (2024): Enhancing accessibility and interoperability of mobility data: mobilityDCAT-AP, a metadata specification for mobility data portals. 10th TRA Conference, 2024, Dublin, Ireland. [https://link.springer.com/book/9783032067623](url)
+
+* Scrocca, M., et al. (2025): mobilityDCAT-AP: a Metadata Specification for Enhanced Cross-border Mobility Data Sharing. 22nd European Semantic Web Conference, ESWC 2025 Portoroz, Slovenia. [Link](https://link.springer.com/chapter/10.1007/978-3-031-94578-6_13)
