@@ -126,7 +126,7 @@ An example population will be as follows in RDF/XML syntax (the user selected th
 Please note that the values from both Controlled Vocabularies might have a logical relationship. For example, any standard licence listed in the [Controlled Vocabulary "License"](http://publications.europa.eu/resource/authority/licence) will imply that the value ["License provided"](https://w3id.org/mobilitydcat-ap/conditions-for-access-and-usage/licence-provided) from the [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/) is selected.
 However, mobilityDCAT-AP does not set up any rules, constraints etc. for such logical relationships.
 
-# 5. Dataset Series
+# 6. Dataset Series
 
 Author: Peter Lubrich
 
@@ -139,9 +139,7 @@ The mobilityDCAT-AP authors group also provided the following conceptualisation 
 
 **Dataset Series**
 
-
-
-* Primary Purpose: A grouping of closely related datasets that share common characteristics but vary along specific dimensions
+<!--* Primary Purpose: A grouping of closely related datasets that share common characteristics but vary along specific dimensions
 * Scope: Narrow and focused on variations of the same data
 * Relationship Type: Sequential or dimensional variations of essentially the same data
 * Management: Typically managed by the same publisher who produces all datasets in the series
@@ -205,55 +203,79 @@ This is when you have the same type of infrastructure or service data for differ
 * Station locations for buses
 * Station locations for trams
 
-The data structure and purpose are the same, but each dataset focuses on a different transport mode.
+The data structure and purpose are the same, but each dataset focuses on a different transport mode.-->
 
 **Why This Concept Matters**
 
-Understanding that these are variations of the same data rather than completely different datasets is crucial because:
+Organising datasets via dataset series is beneficial for datasets that share the same fundamental nature but differ in specific, well-defined ways. These variations typically occur along one or more dimensions while maintaining the core identity of the data.
+
+Understanding that these are variations of the same data rather than independent datasets is crucial because:
 
 1.	They share common metadata elements
 2.	They can be processed with the same tools
 3.	They can be compared meaningfully
 4.	They often supersede or complement each other
 5.	Users often need to find specific variations of the same data
+
 Dataset series in (mobility) data provide the structure to organize these variations, making it easier for data consumers to find exactly the variation they need while understanding its relationship to other similar datasets.
+
 There is a defined set of specific dimensions along which datasets typically vary. These dimensions provide the organizing principle for the series and determine how datasets relate to each other.
+
 The main dimensions for dataset variations are:
-1. Temporal Dimension.
+
+1. Temporal Dimension
+
 This is when datasets vary by time period. The temporal dimension can be further categorized by:
-●	Frequency: Daily, weekly, monthly, quarterly, annual
-●	Coverage: The specific time period each dataset represents
-●	Reference time: Whether data represents historical records, current conditions, or forecasts
+
+* Frequency: Daily, weekly, monthly, quarterly, annual
+* Coverage: The specific time period each dataset represents
+* Reference time: Whether data represents historical records, current conditions, or forecasts
+
 2. Spatial Dimension
+
 This is when datasets vary by geographic coverage. The spatial dimension can be structured as:
-●	Administrative boundaries: Countries, regions, cities, districts
-●	Transportation zones: Service areas, fare zones, operational regions
-●	Network segments: Corridors, routes, line sections
-●	Hierarchical areas: From national level down to local areas
+
+* Administrative boundaries: Countries, regions, cities, districts
+* Transportation zones: Service areas, fare zones, operational regions
+* Network segments: Corridors, routes, line sections
+* Hierarchical areas: From national level down to local areas
+
 3. Version Dimension
+
 This represents changes to methodology, corrections, or enhancements:
-●	Sequential versioning: Numbered updates (v1.0, v1.1, v2.0)
-●	Release states: Draft, published, deprecated, superseded
-●	Quality improvements: Corrections, calibration adjustments
-●	Methodology changes: Algorithm updates, calculation method changes
+
+* Sequential versioning: Numbered updates (v1.0, v1.1, v2.0)
+* Release states: Draft, published, deprecated, superseded
+* Quality improvements: Corrections, calibration adjustments
+* Methodology changes: Algorithm updates, calculation method changes
+
 4. Processing Level Dimension
+
 This represents different levels of processing applied to the same source data:
-●	Raw data: Original unprocessed measurements or records
-●	Filtered data: Cleaned data with anomalies removed
-●	Aggregated data: Statistical summaries derived from raw data
-●	Enriched data: Raw data with additional derived attributes
+
+* Raw data: Original unprocessed measurements or records
+* Filtered data: Cleaned data with anomalies removed
+* Aggregated data: Statistical summaries derived from raw data
+* Enriched data: Raw data with additional derived attributes
+
 5. Modal Dimension
+
 This represents different transport modes for the same type of data:
-●	Rail: Train, tram, metro
-●	Road: Bus, car, bicycle
-●	Maritime: Ferry, shipping
-●	Air: Flights, airports
+
+* Rail: Train, tram, metro
+* Road: Bus, car, bicycle
+* Maritime: Ferry, shipping
+* Air: Flights, airports
+
 6. Granularity Dimension
+
 This represents different levels of detail for the same data:
-●	Temporal granularity: Minute-by-minute vs. hourly vs. daily
-●	Spatial granularity: Individual points vs. routes vs. zones
-●	Entity granularity: Individual vehicles vs. lines vs. fleets
+
+* Temporal granularity: Minute-by-minute vs. hourly vs. daily
+* Spatial granularity: Individual points vs. routes vs. zones
+* Entity granularity: Individual vehicles vs. lines vs. fleets
 
 While these are the most common dimensions in mobility data, the specification is flexible enough to accommodate other dimensions that might be relevant for specific use cases. The key is that the dimension must provide a clear, consistent principle for organizing related datasets within a meaningful series.
+
 In practice, many dataset series use hybrid versioning patterns that combine two or more of these dimensions, such as spatio-temporal series (varying by both region and time period) or modal-spatial series (varying by both transport mode and region).
 
