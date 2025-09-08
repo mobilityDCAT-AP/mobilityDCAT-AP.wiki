@@ -131,11 +131,101 @@ However, mobilityDCAT-AP does not set up any rules, constraints etc. for such lo
 Author: Peter Lubrich
 
 One of the innovations of [DCAT-AP v3.0.0](https://semiceu.github.io/DCAT-AP/releases/3.0.0/) is the addition of the class Dataset Series. A dataset series is defined as "A collection of datasets that are published separately, but share some characteristics that group them.".
-Such concept has been discussed in the mobilityDCAT-AP authors group and was found that it might be beneficial for the mobility domain.
+Such concept was discussed in the mobilityDCAT-AP authors group and was found that it might be also beneficial for the mobility domain.
 
 Thus, a class [`dcat:DatasetSeries`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#class-dataset-series) was introduced in mobilityDCAT-AP v3.0.0, with the same properties as used in DCAT-AP v3.0.0 for dataset series, but with partially adjusted usage notes. Also, a property [`dcat:inSeries`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#dataset-in-series) was introduced, allowing for a relation from dataset to a dataset series. 
 
-
 The mobilityDCAT-AP authors group also provided the following conceptualisation about the usage of dataset series for NAPs and mobility data portals:
 
+Dataset Series
+●	Primary Purpose: A grouping of closely related datasets that share common characteristics but vary along specific dimensions
+●	Scope: Narrow and focused on variations of the same data
+●	Relationship Type: Sequential or dimensional variations of essentially the same data
+●	Management: Typically managed by the same publisher who produces all datasets in the series
+●	Example: A collection of monthly traffic flow measurements where each dataset covers a different time period
+Practical Distinctions
+1.	Relationship Strength: Series items have stronger relationships (often temporal, spatial, or versioning), while catalogue items may be completely unrelated
+2.	Properties: A series often has specific properties to describe versioning patterns and relationships between members, while catalogues focus on overall inventory management
+3.	Discovery Purpose:
+○	You use a catalogue to find datasets across domains ("show me all transport datasets")
+○	You use a series to find variations of the same dataset ("show me traffic data for January 2023")
+4.	Hierarchical Structure: A catalogue often contains dataset series, but a dataset series would not contain catalogues
+When we talk about "variations of the same data" in the context of dataset series, we're referring to datasets that share the same fundamental nature but differ in specific, well-defined ways. These variations typically occur along one or more dimensions while maintaining the core identity of the data. Let me explain with some concrete examples:
+Temporal Variations
+This is when you have the same type of data collected over different time periods:
+●	Monthly traffic counts for the same highway (January 2023, February 2023, March 2023...)
+●	Annual air quality measurements for the same city (2021, 2022, 2023...)
+●	Quarterly public transport ridership statistics (Q1 2023, Q2 2023, Q3 2023...)
+The data structure, collection methodology, and geographical scope remain consistent, but each dataset represents a different time period.
+Spatial Variations
+This is when you have the same type of data collected for different geographical areas:
+●	Bus stop locations for different regions (North Region, South Region, East Region...)
+●	Road network maps for different cities (Berlin, Hamburg, Munich...)
+●	Bike-sharing station data for different districts within a city
+The data structure and attributes are consistent, but each dataset covers a different geographical area.
+Version Variations
+This is when you have the same dataset that has been updated, corrected, or enhanced:
+●	Traffic sensor data v1.0 (initial release)
+●	Traffic sensor data v1.1 (with calibration corrections)
+●	Traffic sensor data v2.0 (with new calculation methodology)
+The core data content remains focused on the same subject, but quality improvements or methodological changes create different versions.
+Processing Level Variations
+This is when the same source data is processed at different levels:
+●	Raw traffic sensor readings (unprocessed)
+●	Filtered traffic sensor data (removing anomalies)
+●	Aggregated traffic statistics (daily averages derived from raw data)
+The original source data is the same, but the level of processing creates different datasets.
+Modal Variations
+This is when you have the same type of infrastructure or service data for different transport modes:
+●	Station locations for trains
+●	Station locations for buses
+●	Station locations for trams
+The data structure and purpose are the same, but each dataset focuses on a different transport mode.
+Why This Concept Matters
+Understanding that these are variations of the same data rather than completely different datasets is crucial because:
+1.	They share common metadata elements
+2.	They can be processed with the same tools
+3.	They can be compared meaningfully
+4.	They often supersede or complement each other
+5.	Users often need to find specific variations of the same data
+Dataset series in (mobility) data provide the structure to organize these variations, making it easier for data consumers to find exactly the variation they need while understanding its relationship to other similar datasets.
+There is a defined set of specific dimensions along which datasets typically vary. These dimensions provide the organizing principle for the series and determine how datasets relate to each other.
+The main dimensions for dataset variations are:
+1. Temporal Dimension.
+This is when datasets vary by time period. The temporal dimension can be further categorized by:
+●	Frequency: Daily, weekly, monthly, quarterly, annual
+●	Coverage: The specific time period each dataset represents
+●	Reference time: Whether data represents historical records, current conditions, or forecasts
+2. Spatial Dimension
+This is when datasets vary by geographic coverage. The spatial dimension can be structured as:
+●	Administrative boundaries: Countries, regions, cities, districts
+●	Transportation zones: Service areas, fare zones, operational regions
+●	Network segments: Corridors, routes, line sections
+●	Hierarchical areas: From national level down to local areas
+3. Version Dimension
+This represents changes to methodology, corrections, or enhancements:
+●	Sequential versioning: Numbered updates (v1.0, v1.1, v2.0)
+●	Release states: Draft, published, deprecated, superseded
+●	Quality improvements: Corrections, calibration adjustments
+●	Methodology changes: Algorithm updates, calculation method changes
+4. Processing Level Dimension
+This represents different levels of processing applied to the same source data:
+●	Raw data: Original unprocessed measurements or records
+●	Filtered data: Cleaned data with anomalies removed
+●	Aggregated data: Statistical summaries derived from raw data
+●	Enriched data: Raw data with additional derived attributes
+5. Modal Dimension
+This represents different transport modes for the same type of data:
+●	Rail: Train, tram, metro
+●	Road: Bus, car, bicycle
+●	Maritime: Ferry, shipping
+●	Air: Flights, airports
+6. Granularity Dimension
+This represents different levels of detail for the same data:
+●	Temporal granularity: Minute-by-minute vs. hourly vs. daily
+●	Spatial granularity: Individual points vs. routes vs. zones
+●	Entity granularity: Individual vehicles vs. lines vs. fleets
+
+While these are the most common dimensions in mobility data, the specification is flexible enough to accommodate other dimensions that might be relevant for specific use cases. The key is that the dimension must provide a clear, consistent principle for organizing related datasets within a meaningful series.
+In practice, many dataset series use hybrid versioning patterns that combine two or more of these dimensions, such as spatio-temporal series (varying by both region and time period) or modal-spatial series (varying by both transport mode and region).
 
