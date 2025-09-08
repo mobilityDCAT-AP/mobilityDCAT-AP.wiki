@@ -100,7 +100,7 @@ The NAPCORE team is maintaining a list of NAP actors, that are interested in and
 
 ## 10. Are there any technical articles about mobilityDCAT-AP where I can found more details?
 
-Yes, we are regularly contributing to technical conferences where we publish technical articles. Here is a selection:
+Yes, we are regularly contributing to conferences where we publish technical articles. Here is a selection:
 
 * Lubrich, et al. (2024): Enhancing accessibility and interoperability of mobility data: mobilityDCAT-AP, a metadata specification for mobility data portals. 10th TRA Conference, 2024, Dublin, Ireland. [Link](https://link.springer.com/book/9783032067623)
 
