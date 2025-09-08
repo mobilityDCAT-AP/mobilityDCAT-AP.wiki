@@ -7,7 +7,7 @@ First, one should differentiate between the following file types:
 
 * Data Graph: refers to the file in which an RDF graph is represented; such graph contains information about a certain topic, in our case this is a real-life metadata description from a real-life mobility data portal, expressed in mobilityDCAT-AP, and serialised in RDF/XML, JSON-LD or TTL. 
 
-* Shapes Graphs: refers to a SHACL shapes file in which constraints for a Data Graph are expressed as RDF. In our case, the [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/mobilitydcat-ap_shacl_shapes.ttl)
+* Shapes Graphs: refers to a SHACL shapes file in which constraints for a Data Graph are expressed as RDF. In our case, the [SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/validationFiles/mobilitydcat-ap_shacl_shapes.ttl)
 
 Once we have both files, you can validate the Data Graph against the Shape Graph. You can do so via some existing tools online, such as [SHACL-VALIDATOR](https://www.itb.ec.europa.eu/shacl/any/upload), [SHACL-PLAY](https://shacl-play.sparna.fr/play/validate) or [SHACL-PLAYGROUND](https://shacl-playground.zazuko.com/). The last one is also available as a library [accessible here.](https://github.com/zazuko/rdf-validate-shacl?tab=readme-ov-file)
 
