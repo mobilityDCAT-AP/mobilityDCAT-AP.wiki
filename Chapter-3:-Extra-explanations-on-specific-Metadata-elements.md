@@ -137,8 +137,6 @@ Thus, a class [`dcat:DatasetSeries`](https://mobilitydcat-ap.github.io/mobilityD
 
 The mobilityDCAT-AP authors group also provided the following conceptualisation about the usage of dataset series for NAPs and mobility data portals:
 
-**Dataset Series**
-
 <!--* Primary Purpose: A grouping of closely related datasets that share common characteristics but vary along specific dimensions
 * Scope: Narrow and focused on variations of the same data
 * Relationship Type: Sequential or dimensional variations of essentially the same data
@@ -205,7 +203,7 @@ This is when you have the same type of infrastructure or service data for differ
 
 The data structure and purpose are the same, but each dataset focuses on a different transport mode.-->
 
-**Why This Concept Matters**
+**Dataset Series - Why This Concept Matters**
 
 Organising datasets via dataset series is beneficial for datasets that share the same fundamental nature but differ in specific, well-defined ways. These variations typically occur along one or more dimensions while maintaining the core identity of the data.
 
@@ -223,7 +221,7 @@ There is a defined set of specific dimensions along which datasets typically var
 
 The main dimensions for dataset variations are:
 
-1. Temporal Dimension
+_Temporal Dimension_
 
 This is when datasets vary by time period. The temporal dimension can be further categorized by:
 
@@ -231,7 +229,7 @@ This is when datasets vary by time period. The temporal dimension can be further
 * Coverage: The specific time period each dataset represents
 * Reference time: Whether data represents historical records, current conditions, or forecasts
 
-2. Spatial Dimension
+_Spatial Dimension_
 
 This is when datasets vary by geographic coverage. The spatial dimension can be structured as:
 
@@ -240,7 +238,7 @@ This is when datasets vary by geographic coverage. The spatial dimension can be 
 * Network segments: Corridors, routes, line sections
 * Hierarchical areas: From national level down to local areas
 
-3. Version Dimension
+_Version Dimension_
 
 This represents changes to methodology, corrections, or enhancements:
 
@@ -249,7 +247,7 @@ This represents changes to methodology, corrections, or enhancements:
 * Quality improvements: Corrections, calibration adjustments
 * Methodology changes: Algorithm updates, calculation method changes
 
-4. Processing Level Dimension
+_Processing Level Dimension_
 
 This represents different levels of processing applied to the same source data:
 
@@ -258,7 +256,7 @@ This represents different levels of processing applied to the same source data:
 * Aggregated data: Statistical summaries derived from raw data
 * Enriched data: Raw data with additional derived attributes
 
-5. Modal Dimension
+_Modal Dimension_
 
 This represents different transport modes for the same type of data:
 
@@ -267,7 +265,7 @@ This represents different transport modes for the same type of data:
 * Maritime: Ferry, shipping
 * Air: Flights, airports
 
-6. Granularity Dimension
+_Granularity Dimension_
 
 This represents different levels of detail for the same data:
 
