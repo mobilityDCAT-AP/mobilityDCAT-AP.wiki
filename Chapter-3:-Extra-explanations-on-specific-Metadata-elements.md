@@ -137,52 +137,78 @@ Thus, a class [`dcat:DatasetSeries`](https://mobilitydcat-ap.github.io/mobilityD
 
 The mobilityDCAT-AP authors group also provided the following conceptualisation about the usage of dataset series for NAPs and mobility data portals:
 
-Dataset Series
-●	Primary Purpose: A grouping of closely related datasets that share common characteristics but vary along specific dimensions
-●	Scope: Narrow and focused on variations of the same data
-●	Relationship Type: Sequential or dimensional variations of essentially the same data
-●	Management: Typically managed by the same publisher who produces all datasets in the series
-●	Example: A collection of monthly traffic flow measurements where each dataset covers a different time period
-Practical Distinctions
-1.	Relationship Strength: Series items have stronger relationships (often temporal, spatial, or versioning), while catalogue items may be completely unrelated
-2.	Properties: A series often has specific properties to describe versioning patterns and relationships between members, while catalogues focus on overall inventory management
-3.	Discovery Purpose:
-○	You use a catalogue to find datasets across domains ("show me all transport datasets")
-○	You use a series to find variations of the same dataset ("show me traffic data for January 2023")
-4.	Hierarchical Structure: A catalogue often contains dataset series, but a dataset series would not contain catalogues
-When we talk about "variations of the same data" in the context of dataset series, we're referring to datasets that share the same fundamental nature but differ in specific, well-defined ways. These variations typically occur along one or more dimensions while maintaining the core identity of the data. Let me explain with some concrete examples:
-Temporal Variations
+**Dataset Series**
+
+* Primary Purpose: A grouping of closely related datasets that share common characteristics but vary along specific dimensions
+* Scope: Narrow and focused on variations of the same data
+* Relationship Type: Sequential or dimensional variations of essentially the same data
+* Management: Typically managed by the same publisher who produces all datasets in the series
+* Example: A collection of monthly traffic flow measurements where each dataset covers a different time period
+
+**Practical Distinctions**
+1. Relationship Strength: Series items have stronger relationships (often temporal, spatial, or versioning), while catalogue items may be completely unrelated
+2. Properties: A series often has specific properties to describe versioning patterns and relationships between members, while catalogues focus on overall inventory management
+3. Discovery Purpose: 
+* You use a catalogue to find datasets across domains ("show me all transport datasets").
+* You use a series to find variations of the same dataset ("show me traffic data for January 2023").
+4. Hierarchical Structure: A catalogue often contains dataset series, but a dataset series would not contain catalogues
+
+When we talk about "variations of the same data" in the context of dataset series, we are referring to datasets that share the same fundamental nature but differ in specific, well-defined ways. These variations typically occur along one or more dimensions while maintaining the core identity of the data. Let us explain with some concrete examples:
+
+**Temporal Variations**
+
 This is when you have the same type of data collected over different time periods:
-●	Monthly traffic counts for the same highway (January 2023, February 2023, March 2023...)
-●	Annual air quality measurements for the same city (2021, 2022, 2023...)
-●	Quarterly public transport ridership statistics (Q1 2023, Q2 2023, Q3 2023...)
+
+* Monthly traffic counts for the same highway (January 2023, February 2023, March 2023...)
+* Annual air quality measurements for the same city (2021, 2022, 2023...)
+* Quarterly public transport ridership statistics (Q1 2023, Q2 2023, Q3 2023...)
+
 The data structure, collection methodology, and geographical scope remain consistent, but each dataset represents a different time period.
-Spatial Variations
+
+**Spatial Variations**
+
 This is when you have the same type of data collected for different geographical areas:
-●	Bus stop locations for different regions (North Region, South Region, East Region...)
-●	Road network maps for different cities (Berlin, Hamburg, Munich...)
-●	Bike-sharing station data for different districts within a city
+
+* Bus stop locations for different regions (North Region, South Region, East Region...)
+* Road network maps for different cities (Berlin, Hamburg, Munich...)
+* Bike-sharing station data for different districts within a city
+
 The data structure and attributes are consistent, but each dataset covers a different geographical area.
-Version Variations
+
+**Version Variations**
+
 This is when you have the same dataset that has been updated, corrected, or enhanced:
-●	Traffic sensor data v1.0 (initial release)
-●	Traffic sensor data v1.1 (with calibration corrections)
-●	Traffic sensor data v2.0 (with new calculation methodology)
+
+* Traffic sensor data v1.0 (initial release)
+* Traffic sensor data v1.1 (with calibration corrections)
+* Traffic sensor data v2.0 (with new calculation methodology)
+
 The core data content remains focused on the same subject, but quality improvements or methodological changes create different versions.
-Processing Level Variations
+
+**Processing Level Variations**
+
 This is when the same source data is processed at different levels:
-●	Raw traffic sensor readings (unprocessed)
-●	Filtered traffic sensor data (removing anomalies)
-●	Aggregated traffic statistics (daily averages derived from raw data)
+
+* Raw traffic sensor readings (unprocessed)
+* Filtered traffic sensor data (removing anomalies)
+* Aggregated traffic statistics (daily averages derived from raw data)
+
 The original source data is the same, but the level of processing creates different datasets.
-Modal Variations
+
+**Modal Variations**
+
 This is when you have the same type of infrastructure or service data for different transport modes:
-●	Station locations for trains
-●	Station locations for buses
-●	Station locations for trams
+
+* Station locations for trains
+* Station locations for buses
+* Station locations for trams
+
 The data structure and purpose are the same, but each dataset focuses on a different transport mode.
-Why This Concept Matters
+
+**Why This Concept Matters**
+
 Understanding that these are variations of the same data rather than completely different datasets is crucial because:
+
 1.	They share common metadata elements
 2.	They can be processed with the same tools
 3.	They can be compared meaningfully
