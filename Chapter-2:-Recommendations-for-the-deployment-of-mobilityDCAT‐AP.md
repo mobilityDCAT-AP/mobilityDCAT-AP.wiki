@@ -100,7 +100,7 @@ There is also a [mobilityDCAT-AP Generator Tool](https://mobilitydcat-ap.github.
 
 ## 13. How can I validate if my data is mobilityDCAT-AP-compliant?
 
-We have produced an [extra Wiki chapter about validation](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-4:-Validating-mobilityDCAT%E2%80%90AP-instances-via-SHACL), have a look! 
+We have produced an [extra Wiki chapter about validation](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-4:-Validating-mobilityDCAT%E2%80%90AP-via-SHACL), have a look! 
 
 
 
