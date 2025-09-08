@@ -102,6 +102,6 @@ The NAPCORE team is maintaining a list of NAP actors, that are interested in and
 
 Yes, we are regularly contributing to technical conferences where we publish technical articles. Here is a selection:
 
-* Lubrich, et al. (2024): Enhancing accessibility and interoperability of mobility data: mobilityDCAT-AP, a metadata specification for mobility data portals. 10th TRA Conference, 2024, Dublin, Ireland. [https://link.springer.com/book/9783032067623](url)
+* Lubrich, et al. (2024): Enhancing accessibility and interoperability of mobility data: mobilityDCAT-AP, a metadata specification for mobility data portals. 10th TRA Conference, 2024, Dublin, Ireland. [Link](https://link.springer.com/book/9783032067623)
 
 * Scrocca, M., et al. (2025): mobilityDCAT-AP: a Metadata Specification for Enhanced Cross-border Mobility Data Sharing. 22nd European Semantic Web Conference, ESWC 2025 Portoroz, Slovenia. [Link](https://link.springer.com/chapter/10.1007/978-3-031-94578-6_13)
