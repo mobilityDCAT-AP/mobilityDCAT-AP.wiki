@@ -277,3 +277,16 @@ While these are the most common dimensions in mobility data, the specification i
 
 In practice, many dataset series use hybrid versioning patterns that combine two or more of these dimensions, such as spatio-temporal series (varying by both region and time period) or modal-spatial series (varying by both transport mode and region).
 
+# 7. Personal information in Agent and Kind Classes
+
+Author: Daham Mohammed Mustafa, Valentina Carriero
+
+When implementing mobilityDCAT-AP, data providers should be mindful of personal information included in metadata. While contact information is essential for data discoverability and usability, care must be taken to avoid unnecessary exposure of personally identifiable information (PII).
+
+
+Data publishers SHOULD prioritize organizational information over personal details.
+- *Organizational information* (general email addresses, organization names, general phone numbers) SHOULD be used whenever possible for contact points, publisher information, and agent details.
+- *Personal information* (individual names, personal email addresses, direct phone numbers) SHOULD NOT be exposed in publicly accessible metadata unless absolutely necessary. The exposure of personal information, such as a personal name and email address, may be restricted to the public. Instead, there might be an anonymous contact channel, e.g. a contact button on the GUI that triggers an email to the agent.
+
+Implementers should be aware of applicable privacy regulations such as the General Data Protection Regulation (GDPR) in Europe, which place specific requirements on the processing of personal data.
+
