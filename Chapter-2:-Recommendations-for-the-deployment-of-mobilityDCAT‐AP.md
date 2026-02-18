@@ -14,7 +14,7 @@ The official recommendation by the NAPCORE Steering Committee (SCOM of December 
 
 **Recommendation to align your NAPs, at least during any upcoming upgrades/new developments, with mobilityDCAT-AP for metadata management.**
 
-This means that an NAP operator is advised to implement the latest version of mobilityDCAT-AP, as soon as a NAP system is newly installed or is being upgraded. As the upgrage levels might vary (e.g., smaller vs. bigger upgrades), we recommend considering any upgrades that touch on (i.e., change or upgrade) the metadata model of a NAP system.
+This means that an NAP operator is advised to implement the latest version of mobilityDCAT-AP, as soon as a NAP system is newly installed or is being upgraded. As the upgrade levels might vary (e.g., smaller vs. bigger upgrades), we recommend considering any upgrades that touch on (i.e., change or upgrade) the metadata model of a NAP system.
 
 
 There are two main reasons to implement mobilityDCAT-AP as quickly as possible:
@@ -40,7 +40,7 @@ The following figure shows a GUI called "Data offer details" for a [real dataset
 Moreover, the controlled vocabularies used for dataset and/or distribution properties (e.g. "mobilitydcatap:TransportMode") might be used to allow harmonised filtering over the available datasets, to allow a user to quickly find interesting datasets in a similar manner for all NAPs.  
   
 
-## 5. How can I adopt mobilityDCAT-AP on my data portal, when there are already metadata entries which are not conformant with mobiltiyDCAT-AP?  
+## 5. How can I adopt mobilityDCAT-AP on my data portal, when there are already metadata entries which are not conformant with mobilityDCAT-AP?  
  
 This depends on how the existing metadata entries are formatted. There are three constellations:
 
@@ -58,7 +58,7 @@ There might be some interim solutions for the time until missing metadata inform
  
 ## 7. How do I handle metadata which is imported from some other portals via harvesting?  
   
-Many NAPs indeed harvest metadata from other portals. Such metadata needs to be handled differently than metadata which is natively created by a NAP user. Again, some mapping and conversion are most likely needed for harvested metadata, see questions 3 and 4. However, these processes can be eased when the metadata entry on the original portal is as much as possible compatible with mobilityDCAT-AP . Some agreements between the original portal and the NAP are recommended, e.g., the original portal might restrict the usage of keywords describing a dataset, provide a mapping table of such keywords towards native elements of mobilityDCAT-AP, and do some automated mapping during the harvesting process. In an ideal situation, however, the other portal provides a mobilityDCAT-AP feed that the NAP can directly harvest without any incompatibilities.
+Many NAPs indeed harvest metadata from other portals. Such metadata needs to be handled differently than metadata which is natively created by a NAP user. Again, some mapping and conversion are most likely needed for harvested metadata, see questions 3 and 4. However, these processes can be eased when the metadata entry on the original portal is as much as possible compatible with mobilityDCAT-AP. Some agreements between the original portal and the NAP are recommended, e.g., the original portal might restrict the usage of keywords describing a dataset, provide a mapping table of such keywords towards native elements of mobilityDCAT-AP, and do some automated mapping during the harvesting process. In an ideal situation, however, the other portal provides a mobilityDCAT-AP feed that the NAP can directly harvest without any incompatibilities.
 
   
 ## 8. How do I ensure a co-existence between mobilityDCAT-AP metadata and INSPIRE/geoDCAT-AP metadata?  
