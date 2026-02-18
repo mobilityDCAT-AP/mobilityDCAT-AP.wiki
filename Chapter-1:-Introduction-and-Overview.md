@@ -26,7 +26,7 @@ There are various benefits for deploying mobilityDCAT-AP:
 * **To foster the discoverability and interoperability of metadata information on NAPs and mobility data portals:** mobilityDCAT-AP enables different data assets from different actors in the mobility system to be discoverable and accessible via internet portals. Note that such portals have been developed all over the world in recent years. They often have specific spatial or thematic coverage e.g., providing public-transport timetable data for a specific region. In addition, legal obligations, such as those established at EU Level like the ITS- Directive and its Delegated Acts mandate the creation and population of such portals in the ITS domain. In terms of metadata, one of the main functions of these portals is that mobility data is offered by data providers, and can be found, assessed and reused by data users. All these functions can be supported by proper metadata descriptions based on mobilityDCAT-AP.
 
 * **To enable automated and electronic metadata exchange, also outside the NAP system:** While the NAP domain was maybe an “isolated” one in the past, there are more and more use cases for metadata exchange. These use cases include a merging of metadata from individual NAPs (maybe resulting in a form of a European Access Point), building a coherent data landscape within a Member State (maybe by connecting NAPs with Open Data and Government Data portals), and taking on latest technologies for metadata retrieval (particularly semantic technologies). mobilityDCAT-AP provides the baseline for such exchange mechanisms.
-* **To save efforts for building a proprietary metadata model:** Such model needs to be conceptually and logically developed by a NAP operator/deployer anyway. mobilityDCAT-AP provides a conceptual and logical blueprint (via a conceptual model) and even a serialisation (as downloadable data schemes to be reused by a NAP data base).
+* **To save efforts for building a proprietary metadata model:** Such model needs to be conceptually and logically developed by a NAP operator/deployer anyway. mobilityDCAT-AP provides a conceptual and logical blueprint (via a conceptual model) and even a serialisation (as downloadable data schemes to be reused by a NAP database).
 * **To take advantage of the ongoing maintenance cycles of mobilityDCAT-AP and its close relationship with the super specifications DCAT-AP and DCAT:** This will ensure that a NAP metadata model when following closely any mobilityDCAT-AP updates, stays up-to-date with any progress in a wider community of metadata stakeholders.
 
 
@@ -67,7 +67,7 @@ As a starting point, the Working Group defined a roadmap for the design, impleme
 4. documentation of the scheme and provision of guidelines, and 
 5. hosting and publication of all outputs. 
 
-Following its initoal release in the summer of 2023, this specification has been promoted for wide-scale usage in mobility data portals. To ensure its acceptance and sustainability, continous maintenance, governance and support procedures have been established. 
+Following its initial release in the summer of 2023, this specification has been promoted for wide-scale usage in mobility data portals. To ensure its acceptance and sustainability, continous maintenance, governance and support procedures have been established. 
 
 The collaborators of mobilityDCAT-AP are named in the [Acknowledgements](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#ack).
 
@@ -98,7 +98,7 @@ However, it is important to note that DCAT-AP 3 maintains the DCAT-AP namespace 
 
 The NAPCORE team is maintaining a list of NAP actors, that are interested in and/or in preparation/testing phase to implementing mobilityDCAT-AP in their systems. This [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/adopters) lists these actors including their contact information. Any interested parties are invited to reach out to these actors to exchange questions or learn best practices.
 
-## 10. Are there any technical articles about mobilityDCAT-AP where I can found more details?
+## 10. Are there any technical articles about mobilityDCAT-AP where I can find more details?
 
 Yes, we are regularly contributing to conferences where we publish technical articles. Here is a selection:
 
