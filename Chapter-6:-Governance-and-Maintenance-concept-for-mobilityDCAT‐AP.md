@@ -278,7 +278,7 @@ from revisions to regulations or updates to the DCAT-AP standard itself
 is essential for maintaining alignment and compatibility.
 
 Finally, the **Adoption and Implementation Barriers** challenge should
-also be considered**.** Perceived costs and efforts associated with
+also be considered. Perceived costs and efforts associated with
 adoption may deter Member States and organizations from embracing
 mobilityDCAT-AP. Overcoming these barriers requires proactive measures
 to demonstrate the value proposition and streamline implementation
