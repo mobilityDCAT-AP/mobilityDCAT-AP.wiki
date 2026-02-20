@@ -2,7 +2,7 @@ _Author_: Daham Mohammed Mustafa, Mario Scrocca
 
 Validation of mobilityDCAT-AP metadata requires both syntax and schema validation of their RDF serialisation.
 
-_Tip_: The mobilityDCAT-AP Generator Tool [[link]()https://mobilitydcat-ap.github.io/mobilitydcatap-ui/​] provides a web form to experiment with the minimum profile of mobilityDCAT-AP . By filling the form, you can view/download a validated RDF representation of the metadata inserted compliant with mobilityDCAT-AP. Different serialisations can be visualised.
+_Tip_: The mobilityDCAT-AP Generator Tool [[link](https://mobilitydcat-ap.github.io/mobilitydcatap-ui/​)] provides a web form to experiment with the minimum profile of mobilityDCAT-AP . By filling the form, you can view/download a validated RDF representation of the metadata inserted compliant with mobilityDCAT-AP. Different serialisations can be visualised.
 
 ## Syntax Validation 📄
 
