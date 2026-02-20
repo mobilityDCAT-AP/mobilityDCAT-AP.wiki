@@ -1,6 +1,6 @@
 _Author_: Mario Scrocca
 
-We provide examples of common errors found in mobilityDCAT-AP metadata using the RDF/XML serialization. You can check the complete specification here: https://www.w3.org/TR/rdf-syntax-grammar/.
+A valid XML file may not be a valid RDF/XML file. We provide examples of common errors found in mobilityDCAT-AP metadata using the RDF/XML serialization. You can check the complete specification here: https://www.w3.org/TR/rdf-syntax-grammar/.
 
 ## Missing or Incorrect RDF Namespace
 
