@@ -1,5 +1,3 @@
-# Governance and Maintenance of mobilityDCAT-AP
-
 - _Status_: Final
 - _Version_: 1.0
 - _Date_: 12 April 2024
