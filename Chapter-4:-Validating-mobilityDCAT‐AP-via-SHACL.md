@@ -53,7 +53,7 @@ mobilityDCAT-AP provides **two complementary SHACL files**:
 
 ---
 
-## 3. Automated Validation 🛠️
+## 3. Automated Validation
 
 ### Recommended: Use Validation Repository
 
