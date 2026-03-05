@@ -1,74 +1,102 @@
-_Author_: Daham Mohammed Mustafa, Mario Scrocca
+# Chapter 4: Validating mobilityDCAT-AP via SHACL
 
-Validation of mobilityDCAT-AP metadata requires both syntax and schema validation of their RDF serialisation.
+_Authors_: Daham Mohammed Mustafa, Mario Scrocca
 
-_Tip_: The mobilityDCAT-AP Generator Tool [[link](https://mobilitydcat-ap.github.io/mobilitydcatap-ui/​)] provides a web form to experiment with the minimum profile of mobilityDCAT-AP . By filling the form, you can view/download a validated RDF representation of the metadata inserted compliant with mobilityDCAT-AP. Different serialisations can be visualised.
+Validation of mobilityDCAT-AP metadata requires both **syntax validation** (valid RDF) and **schema validation** (compliant with mobilityDCAT-AP specification).
 
-## Syntax Validation 📄
+---
 
-**Question**: Am I generating a valid RDF output according to one of its syntaxes (Turtle, RDF/XML, JSON‑LD)?  
+## Quick Start
 
-Each serialization has its own W3C specification document. The Terse RDF Triple Language ([Turtle](https://www.w3.org/TR/turtle/)) is usually the most human‑readable.
+**For automated validation with detailed test suites:**  
+→ **[mobilityDCAT-AP Validation Repository](https://github.com/mobilityDCAT-AP/validation)**
 
-Most programming languages provide RDF parsing libraries:
-- _Java_: RDF4J, Apache Jena  
-- _Python_: RDFLib  
-- _More languages_: https://github.com/semantalytics/awesome-semantic-web
+Includes:
+- Python validation scripts
+- Docker support
+- Comprehensive test cases
+- Full documentation
 
-Online tools are available for quick checks:
-- [sketch.zazuko.com](https://sketch.zazuko.com/): Online or VS Code extension, supports multiple RDF syntaxes, visual graph view, highlights errors but with limited detail
-- [RDFShape](https://rdfshape.weso.es/): Online RDF toolbox, converts between serializations, provides detailed error reporting, basic graph view
+---
 
-_Tip_: A valid XML document **is not** automatically a valid [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) export. Typical issues: missing or incorrect RDF namespaces/prefixes, incorrect use of `rdf:resource` with literals, wrong use of controlled vocabulary values, incorrect element nesting, `rdf:about` only for full URIs, `rdf:ID` for local IDs. More details and examples available [here](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Tips-1:-Common-Errors-in-RDF-XML-with-Fixes).
+## 1. Syntax Validation
 
-## Schema Validation ✔️
+**Question**: _Is my output valid RDF according to its syntax (Turtle, RDF/XML, JSON-LD)?_
 
-**Question**: Am I generating RDF metadata compliant with the mobilityDCAT‑AP specification? (e.g., classes, properties, cardinality, constraints, etc.)​
+**Quick validation tools:**
+- [sketch.zazuko.com](https://sketch.zazuko.com/) - Visual graph view, syntax highlighting
+- [RDFShape](https://rdfshape.weso.es/) - Format conversion, detailed error reporting
 
-[SHACL](https://www.w3.org/TR/shacl/) Shapes Constraint Language is a W3C specification defining a language for validating RDF graphs against a set of conditions defined as _shapes_. mobilityDCAT-AP provides SHACL artefacts for validating metadata against the conditions defined within the specification. This ensures metadata conforms to the specification.
+**Common pitfall:**  
+⚠️ Valid XML ≠ Valid RDF/XML. See [Common RDF/XML Errors](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Tips-1:-Common-Errors-in-RDF-XML-with-Fixes).
 
-### The concept of validation via SHACL
+---
 
-First, one should differentiate between the following file types:
-- **Data Graph**: refers to the file in which an RDF graph is represented; such graph contains information about a certain topic, in our case this is a real-life metadata description from a real-life mobility data portal, expressed in mobilityDCAT-AP, and serialised in RDF/XML, JSON-LD or TTL. 
-- **Shapes Graphs**: refers to a SHACL shapes file in which constraints for a Data Graph are expressed as RDF. In our case, the [mobilityDCAT-AP SHACL shape file](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/validationFiles).
+## 2. Schema Validation 
 
-**Data Graph** + **Shapes Graph** → **Validation Report**
+**Question**: _Does my metadata comply with mobilityDCAT-AP specification?_
 
-The objective of the validation is to check the Data Graph against the Shape Graph. SHACL relies on the [Closed World Assumption (CWA)](https://www.sciencedirect.com/topics/computer-science/closed-world-assumption) allowing to ensure RDF data (Data Graph) completeness and adherence to a specific structure (Shape Graph). Validation tools return warning or error messages, depending on the severity of the validation of the constraints (e.g., minimum and/or maximum cardinality, expected datatype, etc.).
+### SHACL Validation Concept
+```
+Data Graph (your metadata) + Shapes Graph (SHACL rules) → Validation Report
+```
 
-### mobilityDCAT-AP SHACL Shapes
+mobilityDCAT-AP provides **two complementary SHACL files**:
 
-[mobilityDCAT-AP SHACL Shapes](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/validationFiles) are available in the repository. mobilityDCAT-AP uses **two complementary files** relying on the same approach used by DCAT-AP ([link](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#validation-of-dcat-ap)):
+| File | Purpose |
+|------|---------|
+| [mobilitydcat-ap-shacl.ttl](https://github.com/mobilityDCAT-AP/validation/blob/main/shacl/mobilitydcat-ap-shacl.ttl) | **Structural validation**: cardinality, datatypes, URI patterns, language tags |
+| [mobilitydcat-ap-shacl-ranges.ttl](https://github.com/mobilityDCAT-AP/validation/blob/main/shacl/mobilitydcat-ap-shacl-ranges.ttl) | **Semantic validation**: class membership, type checking |
 
-#### Main File: `mobilitydcat-ap-shacl.ttl`
-Structural validation:
-- Cardinality (minCount, maxCount)
-- Data types (xsd:string, xsd:date)
-- URI patterns (controlled vocabularies)
-- Language tags (sh:languageIn, sh:uniqueLang, sh:minLength)
+**Download shapes:**  
+→ [mobilityDCAT-AP SHACL Shapes](https://github.com/mobilityDCAT-AP/validation/tree/main/shacl)
 
-#### Ranges File: `mobilitydcat-ap-shacl-ranges.ttl`
-Semantic validation:
-- Class membership (sh:class)
-- Type checking (dcat:Dataset, foaf:Agent, skos:Concept)
+---
 
-Since mobilityDCAT-AP is a DCAT-AP extension, mobilityDCAT-AP metadata should be compatible with DCAT-AP specification. For this reason, mobilityDCAT-AP shapes are defined as additional constraint w.r.t. shapes defined for a corresponding DCAT-AP version. DCAT-AP shapes are imported via `owl:imports`, so it is important to make sure that the SHACL validator used supports the automatic import of remote shapes.
+## 3. Automated Validation 🛠️
 
-**SECTION TO BE REVIEWED**: describe repository structure and if there are differences between version 3.0.0 and previous versions, add additional details from DCAT-AP explanation ([link](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#validation-of-dcat-ap)), add table specifying which DCAT-AP version (and related shapes) is targeted by each mobilityDCAT-AP version, etc.
+### Recommended: Use Validation Repository
 
-### mobilityDCAT-AP Validation Tools
+→ **[github.com/mobilityDCAT-AP/validation](https://github.com/mobilityDCAT-AP/validation)**
 
-For detailed instructions, automated validation scripts, and Docker setup: [mobilityDCAT-AP Validation Repository](https://github.com/mobilityDCAT-AP/validation)
+**Features:**
+- ✓ Python scripts with multi-format RDF support
+- ✓ Docker containerization
+- ✓ Comprehensive test suites
+- ✓ Detailed violation reports
+- ✓ Batch validation
 
-**SECTION TO BE REVIEWED**: add content when resources are available.
+**Quick example:**
+```bash
+docker run -v $(pwd)/data:/data mobilitydcat-validator --data /data/my-metadata.ttl --shacl /validation/shacl/
+```
 
-### Other tools
+Full guide: [docs/README.md](https://github.com/mobilityDCAT-AP/validation/blob/main/docs/README.md)
 
-Dedicated libraries can be used for programmatic validation against SHACL Shapes​. Libraries commonly used are [`pySHACL`](https://github.com/RDFLib/pySHACL) (Python) or [`rdf4j-shacl`](https://rdf4j.org/documentation/programming/shacl/) / [`jena-shacl`](https://jena.apache.org/documentation/shacl/) (Java).
+---
 
-Online tools:
-- **SHACL Validator by EU Interoperability Test Bed​** [[link](https://www.itb.ec.europa.eu/shacl/any/upload)] Available also via API or as Command Line tool ([documentation](https://www.itb.ec.europa.eu/docs/guides/latest/validatingRDF/))​
-- **SHACL Playground​** [[link](https://shacl.org/playground/​)] Newer implementation by Zazuko [[link](https://shacl-playground.zazuko.com/)]​ also available as a library [[link](https://github.com/zazuko/rdf-validate-shacl?tab=readme-ov-file)].
-- **RDFShape** [[link](https://rdfshape.weso.es/shaclInfo)]
-- **SHACL-Play** [[link](https://shacl-play.sparna.fr/play/validate)]
+## 4. Other Validation Tools
+
+### Programming Libraries
+- Python: [pySHACL](https://github.com/RDFLib/pySHACL)
+- Java: [rdf4j-shacl](https://rdf4j.org/documentation/programming/shacl/), [jena-shacl](https://jena.apache.org/documentation/shacl/)
+
+### Online Tools
+- [EU Interoperability Test Bed](https://www.itb.ec.europa.eu/shacl/any/upload) - API & CLI available
+- [SHACL Playground](https://shacl-playground.zazuko.com/)
+- [RDFShape](https://rdfshape.weso.es/shaclInfo)
+- [SHACL-Play](https://shacl-play.sparna.fr/play/validate)
+
+---
+
+## 5. Experiment & Learn
+
+Try the [mobilityDCAT-AP Generator](https://mobilitydcat-ap.github.io/mobilitydcatap-ui/) - web form to create validated metadata and explore different RDF serializations.
+
+---
+
+## Resources
+
+- [SHACL W3C Specification](https://www.w3.org/TR/shacl/)
+- [mobilityDCAT-AP Specification](https://w3id.org/mobilitydcat-ap/releases/1.1.0/)
+- [DCAT-AP Validation Approach](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#validation-of-dcat-ap)
