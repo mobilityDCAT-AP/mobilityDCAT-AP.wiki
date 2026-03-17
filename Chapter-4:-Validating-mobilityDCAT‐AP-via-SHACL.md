@@ -60,11 +60,11 @@ mobilityDCAT-AP provides **two complementary SHACL files**:
 → **[github.com/mobilityDCAT-AP/validation](https://github.com/mobilityDCAT-AP/validation)**
 
 **Features:**
-- ✓ Python scripts with multi-format RDF support
-- ✓ Docker containerization
-- ✓ Comprehensive test suites
-- ✓ Detailed violation reports
-- ✓ Batch validation
+- Python scripts with multi-format RDF support
+- Docker containerization
+- Comprehensive test suites
+- Detailed violation reports
+- Batch validation
 
 **Quick example:**
 ```bash
