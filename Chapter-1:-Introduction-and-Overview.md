@@ -102,8 +102,6 @@ The NAPCORE team is maintaining a list of NAP actors, that are interested in and
 
 mobilityDCAT-AP is building upon other metadata frameworks, in particular DCAT and DCAT-AP. [DCAT (Data Catalog Vocabulary)](https://www.w3.org/TR/vocab-dcat-3/) is a so-called web standard by the W3C (World Wide Web Consortium) and thus an original component of the WWW infrastructure. [DCAT-AP](https://semiceu.github.io/DCAT-AP/releases/3.0.1/) is an application profile of DCAT for Open Data Portals in Europe. It is governed by the [EC Interoperable Europe](https://interoperable-europe.ec.europa.eu/) initiative, which is supporting E-Government deployments in the EU. In summary, mobilityDCAT-AP as such is not maintained by formal standard organisations like CEN/ISO, but is closely related to parallel standard/specification activities in the WWW and E-Government domains.
 
-The NAPCORE team is maintaining a list of NAP actors, that are interested in and/or in preparation/testing phase to implementing mobilityDCAT-AP in their systems. This [overview of mobilityDCAT-AP adopters](https://github.com/mobilityDCAT-AP/adopters) lists these actors including their contact information. Any interested parties are invited to reach out to these actors to exchange questions or learn best practices.
-
 ## 12. Are there any technical articles about mobilityDCAT-AP where I can find more details?
 
 Yes, we are regularly contributing to conferences where we publish technical articles. Here is a selection:
