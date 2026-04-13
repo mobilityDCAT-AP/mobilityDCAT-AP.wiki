@@ -57,8 +57,8 @@ This instance might be used to (a) reference a mobility data standard that is no
 or (b) provide additional information on an applied mobility data standard (even if listed in the controlled vocabulary), such as version or schema details. 
 
 See the following code example in TTL. There is a reference to a common mobility data standard ("NeTEx", listed in the controlled vocabulary), as well as detailed information about a national profile (an "Italian NeTEx profile) applied for the distribution, via an individual instance of class mobilitydcatap:MobilityDataStandard.
-
-`   <https://www.example.com/dataset/234r2efhbn/resource/akjsdefh298>
+```
+   <https://www.example.com/dataset/234r2efhbn/resource/akjsdefh298>
      a dcat:Distribution ;
      [...]
      mobilitydcatap:mobilityDataStandard <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex> , 
@@ -69,8 +69,8 @@ See the following code example in TTL. There is a reference to a common mobility
      dct:title "NeTEx Italian Profile version 4.2.0" ;
      dct:conformsTo <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex>,
       <https://raw.githubusercontent.com/5Tsrl/netex-italian-profile/refs/heads/main/xsd/NeTEx_publication_Lev5.xsd> ;
-     owl:versionInfo "4.2.0" .`
-
+     owl:versionInfo "4.2.0" .
+```
 It is recommended to reuse such individual instances of class mobilitydcatap:MobilityDataStandard at a NAPs metadata registry, when applicable. Regarging the above example, the IRI <https://www.example.com/standard/netex-italian-profile-4.2.0> should be reused to refer to the Italian NeTEx profile, whenever this profile is applied, avoid defining different IRIs for each Distribution referencing this profile.
 ​
 
