@@ -58,18 +58,19 @@ or (b) provide additional information on an applied mobility data standard (even
 
 The folling code example in TTL. There is a reference to a mobility data standard ("NeTEx", listed in the controlled vocabulary), and detailed information on a national profile for the applied standard via an individual instance of class mobilitydcatap:MobilityDataStandard.
 
-`<https://www.example.com/dataset/234r2efhbn/resource/akjsdefh298>`
-  `a dcat:Distribution ;`
-  `[...]`
-  `mobilitydcatap:mobilityDataStandard <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex> , `
-    `<https://www.example.com/standard/netex-italian-profile-4.2.0> .`
+   <https://www.example.com/dataset/234r2efhbn/resource/akjsdefh298>
+     a dcat:Distribution ;
+     [...]
+     mobilitydcatap:mobilityDataStandard <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex> , 
+      <https://www.example.com/standard/netex-italian-profile-4.2.0> .
 
-`<https://www.example.com/standard/netex-italian-profile-4.2.0>`
-  `a mobilitydcatap:MobilityDataStandard ;`
-  `dct:title "NeTEx Italian Profile version 4.2.0" ;`
-  `dct:conformsTo <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex>,`
-   `<https://raw.githubusercontent.com/5Tsrl/netex-italian-profile/refs/heads/main/xsd/NeTEx_publication_Lev5.xsd> ;`
-  `owl:versionInfo "4.2.0" .`
+   <https://www.example.com/standard/netex-italian-profile-4.2.0>
+     a mobilitydcatap:MobilityDataStandard ;
+     dct:title "NeTEx Italian Profile version 4.2.0" ;
+     dct:conformsTo <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex>,
+      <https://raw.githubusercontent.com/5Tsrl/netex-italian-profile/refs/heads/main/xsd/NeTEx_publication_Lev5.xsd> ;
+     owl:versionInfo "4.2.0" .
+
 
 ​
 
