@@ -56,7 +56,7 @@ Optionally, a new individual instance of class mobilitydcatap:MobilityDataStanda
 This instance might be used to (a) reference a mobility data standard that is not listed in the controlled vocabulary; 
 or (b) provide additional information on an applied mobility data standard (even if listed in the controlled vocabulary), such as version or schema details. 
 
-See the following code example in TTL. There is a reference to a common mobility data standard ("NeTEx", listed in the controlled vocabulary), as well as detailed information about a national profile (an "Italian NeTEx profile) applied for the distribution, via an individual instance of class mobilitydcatap:MobilityDataStandard.
+See the following code example in TTL. There is a reference to a common mobility data standard ("NeTEx", listed in the controlled vocabulary), as well as detailed information about a national profile (an "Italian NeTEx profile") applied for the distribution, via an individual instance of class mobilitydcatap:MobilityDataStandard.
 ```
    <https://www.example.com/dataset/234r2efhbn/resource/akjsdefh298>
      a dcat:Distribution ;
@@ -71,7 +71,7 @@ See the following code example in TTL. There is a reference to a common mobility
       <https://raw.githubusercontent.com/5Tsrl/netex-italian-profile/refs/heads/main/xsd/NeTEx_publication_Lev5.xsd> ;
      owl:versionInfo "4.2.0" .
 ```
-It is recommended to reuse such individual instances of class mobilitydcatap:MobilityDataStandard at a NAPs metadata registry, when applicable. Regarging the above example, the IRI <https://www.example.com/standard/netex-italian-profile-4.2.0> should be reused to refer to the Italian NeTEx profile, whenever this profile is applied, avoid defining different IRIs for each Distribution referencing this profile.
+It is recommended to reuse such individual instances of class mobilitydcatap:MobilityDataStandard at a NAPs metadata registry, when applicable. Regarding the above example, the IRI of the "Italian NeTEx profile" should be reused whenever this profile is applied, to avoid defining different IRIs for each Distribution referencing this profile.
 ​
 
 # 5. Geographical coverage​ 
