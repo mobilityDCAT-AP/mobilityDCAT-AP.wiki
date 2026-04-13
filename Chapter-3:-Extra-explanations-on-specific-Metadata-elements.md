@@ -26,28 +26,54 @@ Portal deployers who wish to have a reference between a data set and an EC Deleg
 
 Author: Peter Lubrich
 
-The formatting of a distribution is expressed in mobilityDCAT-AP via a set of four properties. These are:
+The formatting of a distribution is expressed in mobilityDCAT-AP via a set of properties. These are:
 
 * [cnt:characterEncoding](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-character-encoding)
 * [dct:format](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-format)
-* [mobilitydcatap:grammar](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-grammar)
 * [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard)
 
 There are some usage notes under these four properties explaining the exact meaning.
 
 In addition, any information about the format, which is not captured by the four properties above, can be noted as free text in property [mobilitydcatap:dataFormatNotes](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-dataformatnotes).
 
-Values on [dct:format](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-format) and [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) are mandatory, the others are optional.
+Values on [dct:format](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-format) and [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) are mandatory.
 [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) for these properties are to be used.
 
 The main reason for a disaggregation of the formatting information into several properties is the following:  different aspects of the format, including the encoding, syntax and the information models, usually complement each other, and should be noted separately as metadata. For example, a single distribution might have a specific encoding; and a specific syntax format; and a specific information model. All these aspects should be saved as dedicated metadata. In contrast, it is observed that such different formatting aspects are often mixed up in metadata records, especially on Open Data portals.
 
-For the information model, mobilityDCAT-AP takes account for the many mobility data standards introduced by various international organisations, such as DATEX II, Transmodel, etc. Usually, such standards contain an own information model, and other aspects. A dedicated property [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) is introduced, which has a dedicated Class [mobilitydcatap:MobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-mobility-data-standard) as range, which is a sub-class of dct:Standard.
-Under this class, various aspects of the applied Data Standard can be declared as further properties, such as the applied version and schema file. See the usage notes for [mobilitydcatap:MobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-mobility-data-standard) for more information.
+# 4. Mobility Data Standard
+
+Author: Peter Lubrich
+
+mobilityDCAT-AP takes account for the many mobility data standards introduced by various international organisations, such as DATEX II, Transmodel, etc. Usually, such standards contain an own information model, and other aspects. A dedicated property [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) is introduced, which has a dedicated class [mobilitydcatap:MobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-mobility-data-standard) as range.
+
+Note that property mobilitydcatap:mobilityDataStandard is a sub-property of [dct:conformsTo](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#conformsTo), and class mobilitydcatap:MobilityDataStandard is a sub-class of [dct:Standard](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#Standard).
+
+Under class mobilitydcatap:MobilityDataStandard, the Mobility Data Standard, as applied to a concrete Distribution, should be referenced.
+A corresponding [Controlled Vocabulary](https://w3id.org/mobilitydcat-ap/mobility-data-standard) is provided, listing common mobility data standards. At least one value from this controlled vocabulary is required. If no suitable standard is found in this vocabulary, the "other" entry should be used. 
+
+Optionally, a new individual instance of class mobilitydcatap:MobilityDataStandard can be provided. 
+This instance might be used to (a) reference a mobility data standard that is not listed in the controlled vocabulary; 
+or (b) provide additional information on an applied mobility data standard (even if listed in the controlled vocabulary), such as version or schema details. 
+
+The folling code example in TTL. There is a reference to a mobility data standard ("NeTEx", listed in the controlled vocabulary), and detailed information on a national profile for the applied standard via an individual instance of class mobilitydcatap:MobilityDataStandard.
+
+`<https://www.example.com/dataset/234r2efhbn/resource/akjsdefh298>`
+  `a dcat:Distribution ;`
+  `[...]`
+  `mobilitydcatap:mobilityDataStandard <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex> , `
+    `<https://www.example.com/standard/netex-italian-profile-4.2.0> .`
+
+`<https://www.example.com/standard/netex-italian-profile-4.2.0>`
+  `a mobilitydcatap:MobilityDataStandard ;`
+  `dct:title "NeTEx Italian Profile version 4.2.0" ;`
+  `dct:conformsTo <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex>,`
+   `<https://raw.githubusercontent.com/5Tsrl/netex-italian-profile/refs/heads/main/xsd/NeTEx_publication_Lev5.xsd> ;`
+  `owl:versionInfo "4.2.0" .`
 
 ​
 
-# 4. Geographical coverage​ 
+# 5. Geographical coverage​ 
 
 Authors: Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene
 
@@ -93,7 +119,7 @@ The NAP system will also parse the "CZ010" city code to the next higher level, t
 A data seeker will be able to find the corresponding dataset either by searching "Praha city" or "Praha region" or "Czech Republic" (if free-text search text is provided), or by clicking on corresponding geonames from a drop-down menu, or by clicking on the city on a map (if a map-based search is provided.)
 There might be cases, when the data seeker wants to only find datasets which cover the entire region or country. So, he is not interested for datasets which only cover one city, for example. In this case, the above search option for "Czech Republic" would be useless. It is thus recommended to refine the search function in a NAP system with options to be selected by the data seeker (E.g., checkboxes like "search only for datasets for entire spatial unit" vs. "search also for datasets partially covering spatial unit"). 
 
-# 5. Rights and Licenses
+# 6. Rights and Licenses
 
 Author: Peter Lubrich
 
@@ -126,7 +152,7 @@ An example population will be as follows in RDF/XML syntax (the user selected th
 Please note that the values from both Controlled Vocabularies might have a logical relationship. For example, any standard licence listed in the [Controlled Vocabulary "License"](http://publications.europa.eu/resource/authority/licence) will imply that the value ["License provided"](https://w3id.org/mobilitydcat-ap/conditions-for-access-and-usage/licence-provided) from the [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/) is selected.
 However, mobilityDCAT-AP does not set up any rules, constraints etc. for such logical relationships.
 
-# 6. Dataset Series
+# 7. Dataset Series
 
 Author: Peter Lubrich
 
@@ -277,7 +303,7 @@ While these are the most common dimensions in mobility data, the specification i
 
 In practice, many dataset series use hybrid versioning patterns that combine two or more of these dimensions, such as spatio-temporal series (varying by both region and time period) or modal-spatial series (varying by both transport mode and region).
 
-# 7. Personal information in Agent and Kind Classes
+# 8. Personal information in Agent and Kind Classes
 
 Author: Daham Mohammed Mustafa, Valentina Carriero
 
