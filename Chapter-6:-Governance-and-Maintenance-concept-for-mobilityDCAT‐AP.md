@@ -5,6 +5,7 @@
 - _Co-author(s)_: Peter Lubrich, DE, BASt; Petr Bureš, CZ, University of Prague; Rodolfo da Silva, CY, KIOS Research and Innovation Center of Excellence
          
 > Disclaimer: **Any edits to this Wiki section are allowed only upon approval by NAPCORE SWG 4.4 group**
+> This section is a copy of a NAPCORE document [Governance and Maintenance concept for mobilityDCAT‐AP](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/Governance%20and%20maintenance%20concept/NAPCORE%20Governance%20and%20Maintenace%20of%20mobilityDCAT-AP_Milestone%20M4.4.2_240412.pdf), as an deliverable by the NAPCORE sub-working group.
 
 **Abbreviations**
 
