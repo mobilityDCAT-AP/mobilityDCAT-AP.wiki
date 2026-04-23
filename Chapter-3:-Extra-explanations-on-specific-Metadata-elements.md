@@ -139,7 +139,7 @@ In particular, these two properties play a role:
 
 **The type of terms of use**
 
-At class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement), there is a mandatory property called [<code>dct:type</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement-conditions-for-access-and-usage). This describes the type of terms of use a a broad categorization. A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-conditions-for-access-and-usage) is provided.
+At class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement), there is a mandatory property called [<code>dct:type</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement-conditions-for-access-and-usage). This describes the type of terms of use, as a broad categorization. A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-conditions-for-access-and-usage) is provided.
 
 **Reference to a standard license**
 You can reference a standard licence via an IRI, being an instance of class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document). A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-standard-licence) is provided.
@@ -152,23 +152,22 @@ Similar to a standard licence, you can reference a organisation-specific licence
 
 In this case, you can describe your set of rules and conditions as a free text, and provide it at class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement) via property [<code>dct:description</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement-rights-statement-text).
 
-In practice, for each data distribution, you would need to provide the following info:
-* [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights): one value from the  [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/)
-* [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence): one value from the [Controlled Vocabulary "License"](http://publications.europa.eu/resource/authority/licence).
+**Code example**
 
-An example population will be as follows in RDF/XML syntax (the user selected the license "CC0" in this case):
+See the following code example in TTL. The data provider selected the standard license "CC BY 4.0" in this case. He also categorizes the "conditions for access and usage" as "licence provided". And he adds some customised rules ("This data set is only available...").
 
-    <dcat:Distribution rdf:about= [insert uri of this distribution]>
-        <dct:rights>
-            <dct:RightsStatement>
-              <dct:type rdf:resource=https://w3id.org/mobilitydcat-ap/conditions-for-access-and-usage/licence-provided/>
-            </dct:RightsStatement>
-        </dct:rights>
-        <dct:license rdf:resource=http://publications.europa.eu/resource/authority/licence/CC0/>
-        [insert other properties for this distribution]  
-    </dcat:Distribution>
+```
+   <https://www.example.com/dataset/234r2efhbn/resource/akjsdefh298>
+     a dcat:Distribution ;
+     [...]
+     dct:license <http://publications.europa.eu/resource/authority/licence/CC_BY_4_0> ;
+     dct:rights [ a dct:RightsStatement ;
+        dct:type <https://w3id.org/mobilitydcat-ap/conditions-for-access-and-usage/licence-provided> ;
+        dct:description "This data set is only available for EEA internal use. A public version of the data set may in the future be available, excluding those data sets for which there is any limitation or restriction in their use (beyond acknowledgement)."@en ] ;
+```
 
-Please note that the values from both Controlled Vocabularies might have a logical relationship. For example, any standard licence listed in the [Controlled Vocabulary "License"](http://publications.europa.eu/resource/authority/licence) will imply that the value ["License provided"](https://w3id.org/mobilitydcat-ap/conditions-for-access-and-usage/licence-provided) from the [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/) is selected.
+
+Please note that the values from both mentioned Controlled Vocabularies might have a logical relationship. For example, any standard licence listed in the [Controlled Vocabulary "Standard Licences"](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-standard-licence) will imply that the value ["License provided"](https://w3id.org/mobilitydcat-ap/conditions-for-access-and-usage/licence-provided) from the [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-conditions-for-access-and-usage) is selected.
 However, mobilityDCAT-AP does not set up any rules, constraints etc. for such logical relationships.
 
 # 7. Dataset Series
