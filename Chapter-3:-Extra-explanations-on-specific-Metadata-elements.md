@@ -124,7 +124,7 @@ There might be cases, when the data seeker wants to only find datasets which cov
 
 Author: Peter Lubrich
 
-mobilityDCAT_AP allows for a range of options on how to inform about the terms of use, as applicable for a particular Distribution. This includes applicable rights and licences, and other related information. For example, when creating a new Distribution on a data platform, data providers can provide the following information:
+mobilityDCAT-AP allows for a range of options on how to inform about the terms of use, as applicable for a particular Distribution. This includes applicable rights and licences, and other related information. For example, when creating a new Distribution on a data platform, data providers can provide the following information:
 * the type of terms of use (e.g., license, royalty-free, restricted use)
 * a reference to a pre-defined standard license (e.g., from the Creative Commons family)
 * a reference to a organisation-specific license (e.g., provided on the organisation's website)
@@ -134,7 +134,7 @@ mobilityDCAT_AP allows for a range of options on how to inform about the terms o
 Such information can be expressed via dedicated properties of class [<code>dcat:Distribution</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-distribution).
 
 In particular, these two properties play a role:
-* mandatory property [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights), with class [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights) as the range
+* mandatory property [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights), with class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement) as the range
 * optional property [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence), with class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document) as the range
 
 These two classes, in return, have each one property which needs to be provided, when using this class.
