@@ -137,8 +137,15 @@ In particular, these two properties play a role:
 * mandatory property [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights), with class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement) as the range
 * optional property [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence), with class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document) as the range
 
-These two classes, in return, have each one property which needs to be provided, when using this class.
-These properties are then described via [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used).
+**The type of terms of use **
+At class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement), there is a mandatory property called [<code>dct:typet</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement-conditions-for-access-and-usage). This describes the type of terms of use a a broad categorization. A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-conditions-for-access-and-usage)is provided.
+
+**Reference to a pre-defined standard license **
+Via an instance of class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document), you can directly reference a standard licence via an IRI. A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-standard-licence)is provided.
+
+**Reference to a organisation-specific license **
+
+**Citation of a customised set of rules and conditions **
  
 In practice, for each data distribution, you would need to provide the following info:
 * [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights): one value from the  [Controlled Vocabulary "Conditions for access and usage"](https://mobilitydcat-ap.github.io/controlled-vocabularies/conditions-for-access-and-usage/latest/index.html#/)
