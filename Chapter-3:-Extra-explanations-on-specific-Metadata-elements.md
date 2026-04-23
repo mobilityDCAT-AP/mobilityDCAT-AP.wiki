@@ -134,13 +134,8 @@ mobilityDCAT_AP allows for a range of options on how to inform about the terms o
 Such information can be expressed via dedicated properties of class [<code>dcat:Distribution</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-distribution).
 
 In particular, these two properties play a role:
-* [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights) (mandatory) 
-* [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence) (optional)
-
-Please have a look at the usage notes under property [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights) (mandatory) v.s. under property [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence) (optional), which should tell you the difference of the meanings.
- 
-Both properties have dedicated classes as a range, which explain how the properties need to be populated:
-Class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement) and Class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document)
+* mandatory property [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights), with class [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights) as the range
+* optional property [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence), with class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document) as the range
 
 These two classes, in return, have each one property which needs to be provided, when using this class.
 These properties are then described via [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used).
