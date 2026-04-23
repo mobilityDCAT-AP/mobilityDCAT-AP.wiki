@@ -124,7 +124,18 @@ There might be cases, when the data seeker wants to only find datasets which cov
 
 Author: Peter Lubrich
 
-For a Distribution, information about the type of usage and and a concrete license can be given, each via a dedicated property of Class <code>dcat:Distribution</code>.
+mobilityDCAT_AP allows for a range of options on how to inform about the terms of use, as applicable for a particular Distribution. This includes applicable rights and licences, and other related information. For example, when creating a new Distribution on a data platform, data providers can provide the following information:
+* the type of terms of use (e.g., license, royalty-free, restricted use)
+* a reference to a pre-defined standard license (e.g., from the Creative Commons family)
+* a reference to a organisation-specific license (e.g., provided on the organisation's website)
+* a citation of a customised, distribution-specific set of rules and conditions
+* or combinations of thereof
+
+Such information can be expressed via dedicated properties of class [<code>dcat:Distribution</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-distribution).
+
+In particular, these two properties play a role:
+* [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights) (mandatory) 
+* [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence) (optional)
 
 Please have a look at the usage notes under property [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights) (mandatory) v.s. under property [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence) (optional), which should tell you the difference of the meanings.
  
