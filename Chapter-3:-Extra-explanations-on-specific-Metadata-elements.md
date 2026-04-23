@@ -142,6 +142,7 @@ In particular, these two properties play a role:
 At class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement), there is a mandatory property called [<code>dct:type</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement-conditions-for-access-and-usage). This describes the type of terms of use, as a broad categorization. A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-conditions-for-access-and-usage) is provided.
 
 **Reference to a standard license**
+
 You can reference a standard licence via an IRI, being an instance of class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document). A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-standard-licence) is provided.
 
 **Reference to a organisation-specific license**
