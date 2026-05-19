@@ -139,9 +139,9 @@ example:aCustomInstanceOfLocation
 .
 ```
 
-So, if geocodes are the preferred way to tall a geographical coverage, how should a data portal system handle geocodes?
+So, if geocodes are the preferred way to tell a geographical coverage, how should a data portal system handle geocodes?
 
-Data portal systems should allow for selections of geographic names, i.e., by naming a specific name of an area, a city, etc., when adding a metadata record at the system, e.g., for new datasets offered. They should also allow for a geographic name search, i.e., looking up a specific name of an area, a city, etc., across the datasets on a portal. This is done by mapping names to the corresponding codes or values in the geoname vocabulary used. Thus, the NAP should host corresponding mapping tables.`
+Data portal systems should allow for selections of geographic names, i.e., by naming a specific name of an area, a city, etc., when adding a metadata record at the system, e.g., for new datasets offered. They should also allow for a geographic name search, i.e., looking up a specific name of an area, a city, etc., across the datasets on a portal. This is done by mapping names to the corresponding codes or values in the geoname vocabulary used. Thus, the NAP should host corresponding mapping tables.
 
 An example:
 
