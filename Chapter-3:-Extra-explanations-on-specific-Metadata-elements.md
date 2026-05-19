@@ -76,31 +76,40 @@ It is recommended to reuse such individual instances of class mobilitydcatap:Mob
 
 # 5. Geographical coverage​ 
 
-Authors: Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene
+Authors: Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene, Peter Lubrich
 
-The Geographical Coverage is used in mobilityDCAT-AP for the describing the spatial reference of a dataset via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-spatial-coverage).
+The Geographical Coverage is used in mobilityDCAT-AP for the describing the geographical reference of a dataset via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-geographical-coverage).
 
+This property has as range the Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
+This class allows for some options when describing the geographical reference . There are some usage notes under [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) giving some recommendations on such options. These recommendations are concretised next:
 
-This property is expressed via the Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location).
-This class allows for some options when describing the georeference. There are some usage notes under [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) giving some recommendations on such options. These recommendations are concretised next:
+The main goal of the geographical reference is to support and enable a geographic search of datasets on a data portal, so an efficient method to tell a geographical reference should be sought.
 
-The main goal of the georeference is to support and enable a geographic search of datasets on a NAP portal, so an efficient georeferencing method should be sought.
+As the baseline for describing a location, the [Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.0.2/) by the SEMIC group is referenced. This vocabulary allows three concepts to be used: Location, Geometry, and Address. From these, Location and Geometry can be described as instances of Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
 
-First, the [ Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.0.2/) by the SEMIC group should be used. This vocabulary allows three concepts to be used: Location, Geometry, and Address. From these, Location and Geometry are used to specify instances of Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location).
+As stated under the usage notes for this Class, a geocode (= a named place) is preferred, such as a state, a region, a municipality, etc.
 
-As stated under the Usage Notes for this Class, a named place is preferred, such as a state, a region, a municipality etc.
+This is done via declaring a one or multiple IRIs from a controlled geocode vocabulary.
 
-This is done via declaring a predefined geoplace vocabulary under property [skos:inScheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer), and one or several codes or values from this vocabulary under property [dct:identifier](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier).
+Common geoplace vocabularies are the EU authority tables, NUTS (Nomenclature des unités territoriales statistiques) or Geonames. These are noted as [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-spatial) of mobilityDCAT-AP: 
 
-Common geoplace vocabularies are the EU authority tables, NUTS (Nomenclature des unités territoriales statistiques) or Geonames. These are noted as [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) of mobilityDCAT-AP.  
+- EU authority tables for places [places](http://publications.europa.eu/resource/dataset/place), [administrative units](http://publications.europa.eu/resource/dataset/atu), and [countries and territories](http://publications.europa.eu/resource/dataset/country)
 
-- EU authority tables for places [http://publications.europa.eu/resource/dataset/place](http://publications.europa.eu/resource/dataset/place), for administrative units [http://publications.europa.eu/resource/dataset/atu](http://publications.europa.eu/resource/dataset/atu) and for NUTS codes [https://publications.europa.eu/resource/authority/nuts](https://publications.europa.eu/resource/authority/nuts).  
+- EU NUTS codes [https://publications.europa.eu/resource/authority/nuts](https://publications.europa.eu/resource/authority/nuts).  
 
-- Geonames [https://www.geonames.org/](https://www.geonames.org/) and DBPedia [[http://dbpedia.org](http://dbpedia.org](http://dbpedia.org](http//dbpedia.org)).
+- Geonames [https://www.geonames.org/](https://www.geonames.org/) 
 
 These geoplace vocabularies are structured in a hierarchic way, i.e., from higher to lower spatial units.
 From such vocabularies, we recommend using always the lowest unit covering the whole area of the described data set.
-In addition, a higher hierarchical unit can be found by parsing the selected code or value, and therefore added automatically by the NAP system.
+In addition, a higher hierarchical unit can be found by parsing the selected code or value, and therefore added automatically by the portal system.
+
+In addition to an IRI from a controlled geocode vocabulary, a concrete geometry, bounding box or similar can be named.
+
+There are two options to build in instance of class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location): 
+
+under property [skos:inScheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer), and one or several codes or values from this vocabulary under property [dct:identifier](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier).
+
+
 
 NAP systems should be able to allow for a name search, i.e., looking up a specific name of an area, a city, etc., across the datasets on a NAP. This is done by mapping names to the corresponding codes or values in the geoname vocabulary used. Thus, the NAP should host corresponding mapping tables.
 
