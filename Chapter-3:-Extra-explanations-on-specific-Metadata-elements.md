@@ -78,20 +78,20 @@ It is recommended to reuse such individual instances of class mobilitydcatap:Mob
 
 Authors: Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene, Peter Lubrich
 
-The Geographical Coverage is used in mobilityDCAT-AP for the describing the geographical reference of a dataset via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-geographical-coverage).
+The geographical coverage is used in mobilityDCAT-AP for the describing the geographical reference of a dataset via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-geographical-coverage).
 
-This property has as range the Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
+This property uses as range the class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
 This class allows for some options when describing the geographical reference . There are some usage notes under [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) giving some recommendations on such options. These recommendations are concretised next:
 
 The main goal of the geographical reference is to support and enable a geographic search of datasets on a data portal, so an efficient method to tell a geographical reference should be sought.
 
-As the baseline for describing a location, the [Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.0.2/) by the SEMIC group is referenced. This vocabulary allows three concepts to be used: Location, Geometry, and Address. From these, Location and Geometry can be described as instances of Class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
+As the baseline for describing a location, the [Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.0.2/) by the SEMIC group is referenced. This vocabulary allows three concepts to be used: Location, Geometry, and Address. From these, Location and Geometry can be described as instances of class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
 
-As stated under the usage notes for this Class, a geocode (= a named place) is preferred, such as a state, a region, a municipality, etc.
+As stated under the usage notes for this class, a geocode (= a named place) is preferred, such as a state, a region, a municipality, etc.
 
 This is done via declaring a one or multiple IRIs from a controlled geocode vocabulary.
 
-Common geoplace vocabularies are the EU authority tables, NUTS (Nomenclature des unités territoriales statistiques) or Geonames. These are noted as [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-spatial) of mobilityDCAT-AP: 
+Common geocode vocabularies are the EU authority tables, NUTS (Nomenclature des unités territoriales statistiques) or Geonames.org. These are noted as [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-spatial) of mobilityDCAT-AP: 
 
 - EU authority tables for places [places](http://publications.europa.eu/resource/dataset/place), [administrative units](http://publications.europa.eu/resource/dataset/atu), and [countries and territories](http://publications.europa.eu/resource/dataset/country)
 
