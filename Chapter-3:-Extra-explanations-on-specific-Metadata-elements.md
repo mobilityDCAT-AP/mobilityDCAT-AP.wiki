@@ -105,7 +105,7 @@ In addition, a higher hierarchical unit can be found by parsing the selected cod
 
 In addition to an IRI from a controlled geocode vocabulary, a concrete geometry, bounding box or similar can be named.
 
-There are two options to build in instance of class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location): 
+There are two options to use class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location): 
 
 **Option 1: When only naming a geocode (preferred and simplest way):**
 
