@@ -14,7 +14,7 @@ Most programming languages provide RDF parsing libraries:
 - **Python:** RDFLib
 - **More languages:** https://github.com/semantalytics/awesome-semantic-web
 
-### Online validation tools
+### Online syntax validation tools
 
 - **[sketch.zazuko.com](https://sketch.zazuko.com/)**  
   Supports multiple RDF syntaxes, provides a visual graph view, and highlights syntax errors.
@@ -125,7 +125,7 @@ The repository provides:
 
 ---
 
-## 5. Other Validation Tools
+## 5. Other SHACL Validation Tools
 
 ### Programmatic Validation Libraries
 
