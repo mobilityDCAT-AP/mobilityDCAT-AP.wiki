@@ -354,7 +354,7 @@ While these are the most common dimensions in mobility data, the specification i
 
 In practice, many dataset series use hybrid versioning patterns that combine two or more of these dimensions, such as spatio-temporal series (varying by both region and time period) or modal-spatial series (varying by both transport mode and region).
 
-# 8. Organisational and personal information in Agent and Kind Classes
+# 8. Organisational and personal information
 
 Author: Daham Mohammed Mustafa, Valentina Carriero, Peter Lubrich
 
