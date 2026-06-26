@@ -354,9 +354,11 @@ While these are the most common dimensions in mobility data, the specification i
 
 In practice, many dataset series use hybrid versioning patterns that combine two or more of these dimensions, such as spatio-temporal series (varying by both region and time period) or modal-spatial series (varying by both transport mode and region).
 
-# 8. Personal information in Agent and Kind Classes
+# 8. Organisational and personal information in Agent and Kind Classes
 
-Author: Daham Mohammed Mustafa, Valentina Carriero
+Author: Daham Mohammed Mustafa, Valentina Carriero, Peter Lubrich
+
+Organisational and personal information can be provided in mobilityDCAT-AP via the classes [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) and [vcard:Kind](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind).
 
 When implementing mobilityDCAT-AP, data providers should be mindful of personal information included in metadata. While contact information is essential for data discoverability and usability, care must be taken to avoid unnecessary exposure of personally identifiable information (PII).
 
