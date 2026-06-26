@@ -358,9 +358,9 @@ In practice, many dataset series use hybrid versioning patterns that combine two
 
 Author: Daham Mohammed Mustafa, Valentina Carriero, Peter Lubrich
 
-Organisational and personal information can be provided in mobilityDCAT-AP via the classes [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) and [vcard:Kind](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind).
+Organisational and personal information can be provided in mobilityDCAT-AP via the classes [`foaf:Agent`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) and [`vcard:Kind`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind).
 
-mobilityDCAT-AP uses the class [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent)in the context of describing entities:
+mobilityDCAT-AP uses the class [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) in the context of describing entities:
 
 * responsible for the creation and maintenance of the data platform;
 * responsible for the creation and maintenance of a metadata entry;
@@ -369,7 +369,7 @@ mobilityDCAT-AP uses the class [foaf:Agent](https://mobilitydcat-ap.github.io/mo
 
 Thus, different agent roles are assumed in the above use cases.
 
-According to the [DCAT-AP note on Agent Roles](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#agent-roles), the only agent role within the DCAT-AP data model is to declare a publisher of a dataset via property [dct:publisher](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher).
+According to the [DCAT-AP note on Agent Roles](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#agent-roles), the only agent role within the DCAT-AP data model is to declare a publisher of a dataset via property [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher).
 
 The [DCAT-AP note on Agent Roles](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#agent-roles) also discusses two approaches to express other, more specific agent roles, via additional properties with more specific meanings. 
 
@@ -377,12 +377,20 @@ One approach is to introduce further properties that represent additional types 
 
 The other approach is to use [W3C’s PROV ontology](https://www.w3.org/TR/prov-o/), which provides a powerful mechanism to express a set of classes, properties, and restrictions that can be used to represent and interchange provenance information. However, this mechanism is not used by mobilityDCAT-AP.
 
-In summary, mobilityDCAT-AP uses two different agent-role properties dct:publisher and dct:rightsHolder as follows: 
-* [dct:publisher for class Catalogue](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-publisher), [dct:publisher for class Catalogue Record](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-record-publisher), [dct:publisher for class Dataset](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher) and [dct:publisher for class Dataset Series](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-series-publisher)
-* [dct:rightsHolder for class Dataset](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-rights-holder). 
+In summary, mobilityDCAT-AP uses two different agent-role properties `dct:publisher` and `dct:rightsHolder` as follows: 
+* [`dct:publisher` for class Catalogue](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-publisher), [`dct:publisher` for class Catalogue Record](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-record-publisher), [`dct:publisher` for class Dataset](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher) and [`dct:publisher` for class Dataset Series](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-series-publisher)
+* [`dct:rightsHolder` for class Dataset](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-rights-holder). 
 In contrast, other agent-role properties such as <code>dct:creator</code> are not used.</p>
 
 The following figure shows the potential usages of class[foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent)in a UML diagram.
+
+figcaption: Excerpt of mobilityDCAT-AP UML Class Diagram with focus on agent-role properties
+
+The class [`foaf:Agent`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) is used to identify the entity (preferably, an organisation) with the above-mentioned roles. The properties under this class also allow for providing (optional) contact details.
+
+There is one further, optional property [`dct:type`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#agent-type) describing the agent's type via a controlled vocabulary. This property can be used to determine, among others, the hierarchy of a public authority (local, regional, national, supranational). Such organisation types are often data providers at mobility data portals, so much information is seen beneficial.
+
+Besides that, the DCAT-AP and the mobilityDCAT-AP data models allow for declaring a contact point of a dataset or a dataset series via property [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point). However, this is not an agent role as the value of this property is contact data, rather than a representation of the organisation as such.
 
 When implementing mobilityDCAT-AP, data providers should be mindful of personal information included in metadata. While contact information is essential for data discoverability and usability, care must be taken to avoid unnecessary exposure of personally identifiable information (PII).
 
