@@ -426,11 +426,27 @@ In such systems, information for [`dct:publisher`](https://mobilitydcat-ap.githu
 
 The same information (from the user's registry) can also be copied into [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point), as it is assumed the the data provider and the contact point are identical. Optionally, the system could provide a GUI field "contact information" (name and email) when entering dataset-specific metadata, which can be freely entered by the metadata publisher. This GUI entry might then override the information for [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point).
 
-## How does an example code look like, including all use cases, classes and properties, as introduced above?
+## How does an example code look like?
 
-See below:
+See the following code example in TTL. There is an organisation which named as the publisher for the datase, and acts at the same time as the contant point for the dataset.
 
-Example code
+```
+example:dataset dcterms:publisher example:aCustomPublisher .
+
+example:dataset dcat:contactPoint [
+    a vcard:Kind, vcard:Organization ;
+    vcard:hasEmail <mailto:info@greatpublisher.com>> ;
+    vcard:fn "Great Publisher"
+  ];
+ 
+example:aCustomPublisher
+  a foaf:Organization ;
+  foaf:workplaceHomepage <https://www.greatpublisher.com/> ;
+  foaf:name "Great Publisher" ;
+  foaf:mbox <mailto:info@greatpublisher.com> 
+
+.
+```
 
 ## How to deal with personal information included in metadata?
 
