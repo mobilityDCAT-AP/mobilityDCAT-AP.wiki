@@ -367,8 +367,8 @@ The mobilityDCAT-AP data model can declare organisations and/or persons for diff
 * Use case 3: name an organisation/a person responsible for the provisioning of a dataset
 * Use case 4: name an organisation/a person responsible for the provisioning of a dataset series
 * Use case 5: name an organisation/a person responsible for the content of the data
-* Use case 6: establish a direct contact between a data provider and a data user 
-* Use case 7: establish a direct contact between a dataset provider and a dataset user
+* Use case 6: establish a direct contact between the provider of a dataset and the user of a dataset 
+* Use case 7: establish a direct contact between the provider of a dataset series and the user of a dataset series
 
 ## Which classes and properties are used to declare organisational and personal information?
 
@@ -406,6 +406,11 @@ The class [`foaf:Agent`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/relea
 There is one further, optional property [`dct:type`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#agent-type) describing the agent's type via a controlled vocabulary. This property can be used to determine, among others, the hierarchy of a public authority (local, regional, national, supranational). Such organisation types are often data providers at mobility data portals, so much information is seen beneficial.
 
 For the above-listed use cases 6 and 7, the [`vcard:Kind`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind) is applied. This class is only used via the property [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point). This class does not imply an agent role as the value of this property is contact data, rather than a representation of the organisation as such. See the[DCAT-AP note on Agent Roles](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#agent-roles) on that differentiation.
+
+In summary, mobilityDCAT-AP uses the property `dcat:contactPoint` for the above-listed use cases as follows: 
+
+* Use case 6: [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point) for class Dataset
+* Use case 7: [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point) for class Dataset Series
 
 Similar to the Agent class, a couple of properties for class [`vcard:Kind`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind) are defined, specifying contact information. Of these properties, [`vcard:fn`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#kind-name) and [`vcard:hasEmail`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#kind-email) are mandatory. 
 
