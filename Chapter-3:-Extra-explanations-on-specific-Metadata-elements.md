@@ -400,7 +400,7 @@ In contrast, other agent-role properties defined in DCAT-AP such as `dct:creator
 
 The following figure shows the potential usages of class [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) in a UML diagram.
 
-figcaption: Excerpt of mobilityDCAT-AP UML Class Diagram with focus on agent-role properties
+![Excerpt of mobilityDCAT-AP UML Class Diagram with focus on agent-role properties](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/drafts/latest/figures/Wiki_UMLdiagram_mobilityDCAT-AP_v3_foafAgent.jpg)
 
 The class [`foaf:Agent`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) is now used to identify an  organisation or a person with the above-mentioned roles. The properties under this class also allow for providing (optional) contact details.
 There is one further, optional property [`dct:type`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#agent-type) describing the agent's type via a controlled vocabulary. This property can be used to determine, among others, the hierarchy of a public authority (local, regional, national, supranational). Such organisation types are often data providers at mobility data portals, so much information is seen beneficial.
