@@ -90,7 +90,7 @@ To do so, a [Governance and Maintenance concept for mobilityDCAT-AP](https://git
 
 ## 9. How will mobilityDCAT-AP cope with changes to DCAT-AP?
 
-The initial version of mobilityDCAT-AP, v1.0.0 is based on DCAT-AP v2.0.1. In the future, consecutive versions of the specification will be upgraded to be compliant with [DCAT-AP v3](https://semiceu.github.io/DCAT-AP/releases/3.0.0/). The timing of this will be decided by the [long-term governing structure](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#9-how-is-mobilitydcat-ap-governed-and-maintained) of mobilityDCAT-AP. 
+The initial version of mobilityDCAT-AP, v1 was compliant with DCAT-AP v2.0.1. In 2026, a follow-up version v3 was released, being compliant with [DCAT-AP v3](https://semiceu.github.io/DCAT-AP/releases/3.0.1/). Future updates of mobilityDCAT-AP will continue to comply with parallel updates of DCAT-AP. The release planning of mobilityDCAT-AP is defined by the [long-term governing structure](https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/wiki/Chapter-1:-Introduction-and-Overview#9-how-is-mobilitydcat-ap-governed-and-maintained) of mobilityDCAT-AP. 
 
 However, it is important to note that DCAT-AP 3 maintains the DCAT-AP namespace as its terms preserve backward compatibility with DCAT-AP 2. DCAT-AP 3 relaxes constraints and adds new classes and properties, but these changes do not break the definition of previous terms.
 
