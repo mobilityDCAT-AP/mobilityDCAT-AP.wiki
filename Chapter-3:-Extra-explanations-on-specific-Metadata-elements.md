@@ -358,30 +358,43 @@ In practice, many dataset series use hybrid versioning patterns that combine two
 
 Author: Daham Mohammed Mustafa, Valentina Carriero, Peter Lubrich
 
-Which classes and properties are used to declare organisational and personal information?
+## What is organisational and personal information used for?
+
+The mobilityDCAT-AP data model can declare organisations and/or persons for different use cases:
+
+* Use case 1: name an organisation/a person responsible for the creation and maintenance of the data platform
+* Use case 2: name an organisation/a person responsible for the creation and maintenance of a metadata entry
+* Use case 3: name an organisation/a person responsible for the provisioning of a dataset
+* Use case 4: name an organisation/a person responsible for the provisioning of a dataset series
+* Use case 5: name an organisation/a person responsible for the content of the data
+* Use case 6: establish a direct contact between a data provider and a data user 
+* Use case 7: establish a direct contact between a dataset provider and a dataset user
+
+## Which classes and properties are used to declare organisational and personal information?
 
 Organisational and personal information can be provided in mobilityDCAT-AP via the classes [`foaf:Agent`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) and [`vcard:Kind`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind).
 
-mobilityDCAT-AP uses the class [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) in the context of describing organisations or persons:
+Both classes define properties describing the name of the relevant organisation/person, the address, and other.
 
-* responsible for the creation and maintenance of the data platform;
-* responsible for the creation and maintenance of a metadata entry;
-* responsible for the provisioning of a dataset or a dataset series; or
-* responsible for the content of the data.
+However, depending on the use case, one of the two mentioned classes is used.
 
-Thus, different agent roles are assumed in the above use cases.
+For the class [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent), different **agent roles** are assumed, which can be expressed via different properties.
 
-According to the [DCAT-AP note on Agent Roles](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#agent-roles), the only original agent role within the DCAT-AP data model is to declare a publisher of a dataset via property [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher). This property is also used by mobilityDCAT-AP.
+The original agent role within the DCAT-AP data model used to be to declare a publisher of a dataset via property [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher). This property is also used by mobilityDCAT-AP. 
 
-The [DCAT-AP note on Agent Roles](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#agent-roles) also discusses two approaches to express other, more specific agent roles, via additional properties with more specific meanings. 
+There might be the need to express other, more specific agent roles. The [DCAT-AP note on Agent Roles](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#agent-roles) also discusses two approaches via additional properties with more specific meanings. 
 
-One approach is to introduce further properties that represent additional types of relationships between Datasets and Agents. This option is also followed by mobilityDCAT-AP, via introducing the property [dct:rightsHolder](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-rights-holder).
+One approach is to introduce further properties that represent additional types of relationships with an agent. This option is also followed by mobilityDCAT-AP, via introducing the property [dct:rightsHolder](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-rights-holder).
 
 The other approach is to use [W3C’s PROV ontology](https://www.w3.org/TR/prov-o/), which provides a powerful mechanism to express a set of classes, properties, and restrictions that can be used to represent and interchange provenance information. However, this mechanism is not used by mobilityDCAT-AP.
 
-In summary, mobilityDCAT-AP uses two different agent-role properties `dct:publisher` and `dct:rightsHolder` as follows: 
-* [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-publisher) for class Catalogue, [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-record-publisher) for class Catalogue Record, [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher) for class Dataset and [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-series-publisher) for class Dataset Series
-* [`dct:rightsHolder`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-rights-holder) for class Dataset 
+In summary, mobilityDCAT-AP uses two different agent-role properties `dct:publisher` and `dct:rightsHolder` for the above-listed use cases as follows: 
+
+* Use case 1: [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-publisher) for class Catalogue
+* Use case 2: [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#catalogue-record-publisher) for class Catalogue Record
+* Use case 3: [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher) for class Dataset
+* Use case 4: [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-series-publisher) for class Dataset Series
+* Use case 5: [`dct:rightsHolder`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-rights-holder) for class Dataset 
 
 In contrast, other agent-role properties defined in DCAT-AP such as `dct:creator` are not used.
 
@@ -392,26 +405,29 @@ figcaption: Excerpt of mobilityDCAT-AP UML Class Diagram with focus on agent-rol
 The class [`foaf:Agent`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) is now used to identify an  organisation or a person with the above-mentioned roles. The properties under this class also allow for providing (optional) contact details.
 There is one further, optional property [`dct:type`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#agent-type) describing the agent's type via a controlled vocabulary. This property can be used to determine, among others, the hierarchy of a public authority (local, regional, national, supranational). Such organisation types are often data providers at mobility data portals, so much information is seen beneficial.
 
-Besides that, the DCAT-AP and the mobilityDCAT-AP data models allow for declaring a contact point of a dataset or a dataset series via property [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point). However, this is not an agent role as the value of this property is contact data, rather than a representation of the organisation as such.
+For the above-listed use cases 6 and 7, the [`vcard:Kind`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind) is applied. This class is only used via the property [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point). This class does not imply an agent role as the value of this property is contact data, rather than a representation of the organisation as such. See the[DCAT-AP note on Agent Roles](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#agent-roles) on that differentiation.
 
-Thus, contact details with the goal to establish a direct contact between a data provider and a data user should be provided via the property [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point).
-The range of this property is the class [`vcard:Kind`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind). A couple of properties for this class are defined, specifying contact information. Of these properties, [`vcard:fn`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#kind-name) and [`vcard:hasEmail`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#kind-email) are mandatory. 
+Similar to the Agent class, a couple of properties for class [`vcard:Kind`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind) are defined, specifying contact information. Of these properties, [`vcard:fn`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#kind-name) and [`vcard:hasEmail`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#kind-email) are mandatory. 
 
-How to handle overlapping information for properties `dct:publisher` and `dcat:contactPoint`?
+## How to handle overlapping information for properties `dct:publisher` and `dcat:contactPoint`?
 
-With the above concepts, there might be overlaps of the organisational and personal information for a dataset under the properties [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher) and [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point). 
+With the above concepts, there might be overlaps of the organisational and personal information for a dataset or a dataset series, when using both properties [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher) and [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point). 
 
-A practical advice how to populate both properties is given next:
+Practical advice how to populate both properties is given next:
 
-In most portal systems, the contact information can be populated from the data portal's user registry (i.e., users are required to sign in before they use the data portal) and/or from a dataset-specific contact information. 
+In most portal systems, the contact information can be populated from the data portal's user registry (i.e., users are required to sign in before they use the data portal) and/or from dataset-specific contact information. 
 
 In such systems, information for [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher) should be automatically populated from the user's registry.
 
-The same information (from the user's registry) can also be copied into [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point). Optionally, the system could provide a GUI field "contact information" (name and email) when entering dataset-specific metadata, which can be freely entered by the metadata publisher. This GUI entry would then override the information for [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point).
+The same information (from the user's registry) can also be copied into [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point), as it is assumed the the data provider and the contact point are identical. Optionally, the system could provide a GUI field "contact information" (name and email) when entering dataset-specific metadata, which can be freely entered by the metadata publisher. This GUI entry might then override the information for [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point).
+
+## How does an example code look like, including all use cases, classes and properties, as introduced above?
+
+See below:
 
 Example code
 
-How to deal with personal information included in metadata?
+## How to deal with personal information included in metadata?
 
 When implementing mobilityDCAT-AP, data providers should be mindful of personal information included in metadata. While contact information is essential for data discoverability and usability, care must be taken to avoid unnecessary exposure of personally identifiable information (PII).
 
