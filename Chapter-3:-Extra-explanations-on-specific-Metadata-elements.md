@@ -410,7 +410,7 @@ For the above-listed use cases 6 and 7, the [`vcard:Kind`](https://mobilitydcat-
 In summary, mobilityDCAT-AP uses the property `dcat:contactPoint` for the above-listed use cases as follows: 
 
 * Use case 6: [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point) for class Dataset
-* Use case 7: [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-contact-point) for class Dataset Series
+* Use case 7: [`dcat:contactPoint`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-series-contact-point) for class Dataset Series
 
 Similar to the Agent class, a couple of properties for class [`vcard:Kind`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-kind) are defined, specifying contact information. Of these properties, [`vcard:fn`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#kind-name) and [`vcard:hasEmail`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#kind-email) are mandatory. 
 
