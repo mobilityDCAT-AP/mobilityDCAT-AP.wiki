@@ -398,7 +398,7 @@ In summary, mobilityDCAT-AP uses two different agent-role properties `dct:publis
 
 In contrast, other agent-role properties defined in DCAT-AP such as `dct:creator` are not used.
 
-The following figure shows the potential usages of class[foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) in a UML diagram.
+The following figure shows the potential usages of class [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) in a UML diagram.
 
 figcaption: Excerpt of mobilityDCAT-AP UML Class Diagram with focus on agent-role properties
 
@@ -428,7 +428,7 @@ The same information (from the user's registry) can also be copied into [`dcat:c
 
 ## How does an example code look like?
 
-See the following code example in TTL. There is an organisation which named as the publisher for the datase, and acts at the same time as the contant point for the dataset.
+See the following code example in TTL. There is an organisation named as the publisher for the dataset. The same organisation acts as the contact point for the dataset.
 
 ```
 example:dataset dcterms:publisher example:aCustomPublisher .
