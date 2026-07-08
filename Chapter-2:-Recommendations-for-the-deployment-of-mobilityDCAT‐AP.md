@@ -80,7 +80,7 @@ No conformance is, however, guaranteed the other way around: a geoDCAT-AP implem
 The following constellations may occur:
 * A metadata provider conforms to mobilityDCAT-AP. This provider will also conform to geoDCAT-AP (and DCAT-AP).
 * A metadata provider conforms to mobilityDCAT-AP, but adds additional classes/properties from geoDCAT-AP (not defined by mobilityDCAT-AP). This provider will still also conform to geoDCAT-AP (and DCAT-AP). However, this results in an extended data model, which implies the metadata receiver must be able to interpret such an extended model (similar to the last comment in the previous section). 
-* A metadata provider conforms to geoDCAT-AP. This provider will also conform to mobilityDCAT-AP, if all restrictions by mobilityDCAT-AP (e.g., usage of all mandatory properties) are adhered.
+* A metadata provider conforms to geoDCAT-AP. This provider will also conform to mobilityDCAT-AP, but ONLY IF all restrictions by mobilityDCAT-AP (e.g., usage of all mandatory properties) are adhered to.
 
 ## 10. Are all elements from mobilityDCAT-AP data model exposed to external users of the NAP, such as data seekers?  
  
