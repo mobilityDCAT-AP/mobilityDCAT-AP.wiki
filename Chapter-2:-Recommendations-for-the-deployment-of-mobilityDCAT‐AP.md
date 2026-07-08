@@ -66,13 +66,21 @@ mobilityDCAT-AP is reusing many of the DCAT-AP classes and properties. The selec
 
 In our terminology, we speak of classes and properties "not used from DCAT-AP". A list of such classes and properties is provided in the specification as an [Annex "Classes and properties not used from DCAT-AP"](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#classes-and-properties-not-used-from-DCAT-AP), with additional notes on the reasoning and alternative approaches.
 
-Please note that (even with "not used" elements) a mobilityDCAT-AP implementation is still fully compatible with the parallel DCAT-AP specification, as noted in the version notes. For example, mobilityDCAT-AP v3.0.0 is fully compatible with DCAT-AP v3.0.1. Such  
+Please note that (even with "not used" elements) a mobilityDCAT-AP implementation is still fully compatible with the parallel DCAT-AP specification, as noted in the version notes. For example, mobilityDCAT-AP v3.0.0 is fully compatible with DCAT-AP v3.0.1. 
 
-Still, deployers of mobilityDCAT-AP are free to add any classes/properties from the DCAT-AP data model (or even from other RDF vocabularies), even if they are not defined in mobilityDCAT-AP. In such case, a metadata provider would use an extended data model, which in return implies that a metadata receiver is able to intepret such extended model.
+Still, deployers of mobilityDCAT-AP are free to add any classes/properties from the DCAT-AP data model (or even from other RDF vocabularies), even if they are not defined in mobilityDCAT-AP. In such case, a metadata provider would use an extended data model, which in return implies that a metadata receiver is able to interpret such an extended model.
   
 ## 9. How do I ensure a co-existence between mobilityDCAT-AP metadata and INSPIRE/geoDCAT-AP metadata?  
 
-mobilityDCAT-AP has a lot in common with geoDCAT-AP: all default model elements from DCAT-AP v2.0.1 are reused in both extensions, and even some additions from geoDCAT v2.0.0 are reused as additions in mobilityDCAT-AP v1.0.0. However, there might be issues when exchanging metadata between geoDCAT-AP and mobilityDCAT-AP in the following case: one of the extensions has a mandatory element which is optional (or non-existent) in the other extension. In such cases, some additional mapping or proxy information (e.g., “information unknown”) related to such missing metadata is needed. 
+mobilityDCAT-AP is fully compatible with a parallel geoDCAT-AP specification, as noted in the version notes. For example, mobilityDCAT-AP v3.0.0 is fully compatible with geoDCAT-AP v3.0.0. This means that all restrictions from geoDCAT-AP apply. E.g., all mandatory elements from geoDCAT-AP are also mandatory in mobilityDCAT-AP. Further, some additions from geoDCAT are reused as additions in mobilityDCAT-AP. 
+
+Altogether, a mobilityDCAT-AP implementation will address all conformance requirements, as stated by the parallel geoDCAT-specification.
+No conformance is, however, guaranteed the other way around: a geoDCAT-AP implementation may not address all conformance requirements, as stated by the mobilityDCAT-AP. This is because mobilityDCAT-AP is a little stricter, e.g., imposing some additional mandatory properties.
+
+The following constellations may occur:
+* A metadata provider conforms to mobilityDCAT-AP. This provider will also conform to geoDCAT-AP (and DCAT-AP).
+* A metadata provider conforms to mobilityDCAT-AP, but adds additional classes/properties from geoDCAT-AP (not defined by mobilityDCAT-AP). This provider will still also conform to geoDCAT-AP (and DCAT-AP). However, this results in an extended data model, which implies the metadata receiver must be able to interpret such an extended model (similar to the last comment in the previous section). 
+* A metadata provider conforms to geoDCAT-AP. This provider will also conform to mobilityDCAT-AP, if all restrictions by mobilityDCAT-AP (e.g., usage of all mandatory properties) are adhered.
 
 ## 10. Are all elements from mobilityDCAT-AP data model exposed to external users of the NAP, such as data seekers?  
  
