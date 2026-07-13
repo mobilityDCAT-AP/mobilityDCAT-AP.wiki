@@ -35,7 +35,7 @@ Typical issues include:
 - Using `rdf:about` for non-URI identifiers
 - Misuse of `rdf:ID` and `rdf:about`
 
-For detailed explanations and examples, see the [Appendix A](#Appendix%20A) at the bottom of this page.
+For detailed explanations and examples, see the [Appendix A](#appendix-a) at the bottom of this page.
 
 ---
 
