@@ -71,7 +71,16 @@ See the following code example in TTL. There is a reference to a common mobility
       <https://raw.githubusercontent.com/5Tsrl/netex-italian-profile/refs/heads/main/xsd/NeTEx_publication_Lev5.xsd> ;
      owl:versionInfo "4.2.0" .
 ```
-It is recommended to reuse such individual instances of class mobilitydcatap:MobilityDataStandard at a NAPs metadata registry, when applicable. Regarding the above example, the IRI of the "Italian NeTEx profile" should be reused whenever this profile is applied, to avoid defining different IRIs for each Distribution referencing this profile.
+
+Please note the XSD schema reference in the example above. This refers to a specific (here: XSD) representation of the described profile.
+There are different options how to reference the schema:
+
+* It might be a reference to a platform-hosted catalogue of schemas. In such case, the data platform should keep its own catalogue of commonly used schemas. The data provider should then be able to select an applicable schema from this catalogue when providing the metadata. 
+* It might be also a reference to an individual schema that is provided by the data publisher, or a reference to a schema that is hosted externally (like a stakeholder-based DATEX II profile published on the datex2.eu page). In such case, the data provider should be able to upload an own, individual schema, or to link to an external one.
+
+In any case, the schema should be available as a resource.
+
+It is recommended to reuse individual instances of class `mobilitydcatap:MobilityDataStandard` at a NAPs metadata registry, when applicable. Regarding the above example, the IRI of the "Italian NeTEx profile" should be reused whenever this profile is applied, to avoid defining different IRIs for each Distribution referencing this profile.
 ​
 
 # 5. Geographical coverage​ 
