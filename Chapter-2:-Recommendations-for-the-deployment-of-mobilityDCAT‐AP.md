@@ -66,7 +66,7 @@ mobilityDCAT-AP is reusing many of the DCAT-AP classes and properties. The selec
 
 In our terminology, we speak of classes and properties "not used from DCAT-AP". A list of such classes and properties is provided in the specification as an [Annex "Classes and properties not used from DCAT-AP"](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#classes-and-properties-not-used-from-DCAT-AP), with additional notes on the reasoning and alternative approaches.
 
-Please note that (even with "not used" elements) a mobilityDCAT-AP implementation is still fully compatible with the parallel DCAT-AP specification, as noted in the version notes. For example, mobilityDCAT-AP v3.0.0 is fully compatible with DCAT-AP v3.0.1. 
+Please note that (even without "not used" elements) a mobilityDCAT-AP implementation is still fully compatible with the parallel DCAT-AP specification, as noted in the version notes. For example, mobilityDCAT-AP v3.0.0 is fully compatible with DCAT-AP v3.0.1. 
 
 Still, deployers of mobilityDCAT-AP are free to add any classes/properties from the DCAT-AP data model (or even from other RDF vocabularies), even if they are not defined in mobilityDCAT-AP. In such case, a metadata provider would use an extended data model, which in return implies that a metadata receiver is able to interpret such an extended model.
   
