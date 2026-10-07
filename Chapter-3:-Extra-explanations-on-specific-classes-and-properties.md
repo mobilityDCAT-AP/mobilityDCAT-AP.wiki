@@ -2,9 +2,9 @@
 
 Author: Peter Lubrich
 
-The Mobility Data Theme is used in mobilityDCAT-AP for the describing the mobility-related theme (i.e., a specific subject, category, or type) of the delivered content of a dataset via property [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme).
+The Mobility Data Theme is used in mobilityDCAT-AP for the describing the mobility-related theme (i.e., a specific subject, category, or type) of the delivered content of a dataset via property [`mobilitydcatap:mobilityTheme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme).
 
-This property is expressed via a Controlled Vocabulary. There are some usage notes under [mobilitydcatap:mobilityTheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) giving some recommendations on how to use the Controlled Vocabulary, and as well affiliated properties such as [dcat:theme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-category) and [dcat:keyword](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-keyword). These recommendations are concretised next:
+This property is expressed via a Controlled Vocabulary. There are some usage notes under [`mobilitydcatap:mobilityTheme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) giving some recommendations on how to use the Controlled Vocabulary, and as well affiliated properties such as [`dcat:theme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-category) and [`dcat:keyword`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-keyword). These recommendations are concretised next:
 
 The Controlled Vocabulary is a pre-defined list of possible mobility-related themes. It was created as a native [Vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) by mobilityDCAT-AP. It is using a two-hierarchy category description: “Data content category” (mandatory) and “Data content sub-category” (optional). This means the data provider would select one generic option of a “Data content category” first, and then optionally concretise this with one or more options of “Data content sub-category”. 
 
@@ -18,9 +18,9 @@ Author: Peter Lubrich
 
 Portal deployers who wish to have a reference between a data set and an EC Delegated Regulation (or other legislature), might do so in two ways:
 
-* Explicitely via property [<code>dcatap:applicableLegislation</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-applicable-legislation) on the dataset level.
+* Explicitely via property [`dcatap:applicableLegislation`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-applicable-legislation) on the dataset level.
 
-* Implicitely by linking from property [<code>mobilitydcatap:mobilityTheme</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) to a EC Delegated Regulation. This is done by linking the [controlled vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) related to this property and the applicable EC Delegated Regulations. Within this controlled vocabulary, the property <code>dcatap:applicableLegislation</code> is embedded for each value of this vocabulary, referring to one or more applicable EC Delegated Regulations. This allows for an automated tagging of EC Regulations to individual datasets, based on the [<code>mobilitydcatap:mobilityTheme</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) setting.
+* Implicitely by linking from property [`mobilitydcatap:mobilityTheme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) to a EC Delegated Regulation. This is done by linking the [controlled vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) related to this property and the applicable EC Delegated Regulations. Within this controlled vocabulary, the property `dcatap:applicableLegislation` is embedded for each value of this vocabulary, referring to one or more applicable EC Delegated Regulations. This allows for an automated tagging of EC Regulations to individual datasets, based on the [`mobilitydcatap:mobilityTheme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) setting.
 
 # 3. Format information
 
@@ -28,15 +28,15 @@ Author: Peter Lubrich
 
 The formatting of a distribution is expressed in mobilityDCAT-AP via a set of properties. These are:
 
-* [cnt:characterEncoding](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-character-encoding)
-* [dct:format](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-format)
-* [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard)
+* [`cnt:characterEncoding`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-character-encoding)
+* [`dct:format`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-format)
+* [`mobilitydcatap:mobilityDataStandard`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard)
 
-There are some usage notes under these four properties explaining the exact meaning.
+There are some usage notes under these three properties explaining the exact meaning.
 
-In addition, any information about the format, which is not captured by the four properties above, can be noted as free text in property [mobilitydcatap:dataFormatNotes](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-dataformatnotes).
+In addition, any information about the format, which is not captured by the four properties above, can be noted as free text in property [`mobilitydcatap:dataFormatNotes`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-dataformatnotes).
 
-Values on [dct:format](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-format) and [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) are mandatory.
+Values on [`dct:format`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-format) and [`mobilitydcatap:mobilityDataStandard`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) are mandatory.
 [Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#controlled-vocabularies-to-be-used) for these properties are to be used.
 
 The main reason for a disaggregation of the formatting information into several properties is the following:  different aspects of the format, including the encoding, syntax and the information models, usually complement each other, and should be noted separately as metadata. For example, a single distribution might have a specific encoding; and a specific syntax format; and a specific information model. All these aspects should be saved as dedicated metadata. In contrast, it is observed that such different formatting aspects are often mixed up in metadata records, especially on Open Data portals.
@@ -45,30 +45,31 @@ The main reason for a disaggregation of the formatting information into several 
 
 Author: Peter Lubrich
 
-mobilityDCAT-AP takes account for the many mobility data standards introduced by various international organisations, such as DATEX II, Transmodel, etc. Usually, such standards contain an own information model, and other aspects. A dedicated property [mobilitydcatap:mobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) is introduced, which has a dedicated class [mobilitydcatap:MobilityDataStandard](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-mobility-data-standard) as range.
+mobilityDCAT-AP takes account for the many mobility data standards introduced by various international organisations, such as DATEX II, Transmodel, etc. Usually, such standards contain an own information model, and other aspects. A dedicated property [`mobilitydcatap:mobilityDataStandard`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-mobility-data-standard) is introduced, which has a dedicated class [`mobilitydcatap:MobilityDataStandard`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-mobility-data-standard) as range.
 
-Note that property mobilitydcatap:mobilityDataStandard is a sub-property of [dct:conformsTo](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#conformsTo), and class mobilitydcatap:MobilityDataStandard is a sub-class of [dct:Standard](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#Standard).
+Note that property `mobilitydcatap:mobilityDataStandard` is a sub-property of [`dct:conformsTo`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#conformsTo), and class `mobilitydcatap:MobilityDataStandard` is a sub-class of [`dct:Standard`](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#Standard).
 
-Under class mobilitydcatap:MobilityDataStandard, the Mobility Data Standard, as applied to a concrete Distribution, should be referenced.
+Under class `mobilitydcatap:MobilityDataStandard`, the Mobility Data Standard, as applied to a concrete Distribution, should be referenced.
 A corresponding [Controlled Vocabulary](https://w3id.org/mobilitydcat-ap/mobility-data-standard) is provided, listing common mobility data standards. At least one value from this controlled vocabulary is required. If no suitable standard is found in this vocabulary, the "other" entry should be used. 
 
-Optionally, a new individual instance of class mobilitydcatap:MobilityDataStandard can be provided. 
+Optionally, a new individual instance of class `mobilitydcatap:MobilityDataStandard` can be provided. 
 This instance might be used to (a) reference a mobility data standard that is not listed in the controlled vocabulary; 
 or (b) provide additional information on an applied mobility data standard (even if listed in the controlled vocabulary), such as version or schema details. 
 
-See the following code example in TTL. There is a reference to a common mobility data standard ("NeTEx", listed in the controlled vocabulary), as well as detailed information about a national profile (an "Italian NeTEx profile") applied for the distribution, via an individual instance of class mobilitydcatap:MobilityDataStandard.
+See the following code example in TTL. There is a reference to a common mobility data standard ("NeTEx", listed in the controlled vocabulary), as well as detailed information about a national profile (an "Italian NeTEx profile") applied for the distribution, via an individual instance of class `mobilitydcatap:MobilityDataStandard`.
+
 ```
    <https://www.example.com/dataset/234r2efhbn/resource/akjsdefh298>
      a dcat:Distribution ;
      [...]
      mobilitydcatap:mobilityDataStandard <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex> , 
-      <https://www.example.com/standard/netex-italian-profile-4.2.0> .
+       <https://www.example.com/standard/netex-italian-profile-4.2.0> .
 
    <https://www.example.com/standard/netex-italian-profile-4.2.0>
      a mobilitydcatap:MobilityDataStandard ;
      dct:title "NeTEx Italian Profile version 4.2.0" ;
      dct:conformsTo <https://w3id.org/mobilitydcat-ap/mobility-data-standard/netex>,
-      <https://raw.githubusercontent.com/5Tsrl/netex-italian-profile/refs/heads/main/xsd/NeTEx_publication_Lev5.xsd> ;
+       <https://raw.githubusercontent.com/5Tsrl/netex-italian-profile/refs/heads/main/xsd/NeTEx_publication_Lev5.xsd> ;
      owl:versionInfo "4.2.0" .
 ```
 
@@ -87,14 +88,14 @@ It is recommended to reuse individual instances of class `mobilitydcatap:Mobilit
 
 Authors: Petr Bureš, Ed Ooms, Frank Daems, Chrysostomos Mylonas, Diana Tumene, Peter Lubrich
 
-The geographical coverage is used in mobilityDCAT-AP for the describing the geographical reference of a dataset via property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-geographical-coverage).
+The geographical coverage is used in mobilityDCAT-AP for the describing the geographical reference of a dataset via property [`dct:spatial`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-geographical-coverage).
 
-This property uses as range the class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
-This class allows for some options when describing the geographical reference . There are some usage notes under [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) giving some recommendations on such options. These recommendations are concretised next:
+This property uses as range the class [`dct:Location`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
+This class allows for some options when describing the geographical reference . There are some usage notes under [`dct:Location`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-location) giving some recommendations on such options. These recommendations are concretised next:
 
 The main goal of the geographical reference is to support and enable a geographic search of datasets on a data portal, so an efficient method to tell a geographical reference should be sought.
 
-As the baseline for describing a location, the [Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.0.2/) by the SEMIC group is referenced. This vocabulary allows three concepts to be used: Location, Geometry, and Address. From these, Location and Geometry can be described as instances of class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
+As the baseline for describing a location, the [Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.0.2/) by the SEMIC group is referenced. This vocabulary allows three concepts to be used: Location, Geometry, and Address. From these, Location and Geometry can be described as instances of class [`dct:Location`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location).
 
 As stated under the usage notes for this class, a geocode (= a named place) is preferred, such as a state, a region, a municipality, etc.
 
@@ -114,26 +115,26 @@ In addition, a higher hierarchical unit can be found by parsing the selected cod
 
 In addition to an IRI from a controlled geocode vocabulary, a concrete geometry, bounding box or similar can be named.
 
-There are two options to use class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location): 
+There are two options to use class [`dct:Location`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-location): 
 
 **Option 1: When only naming a geocode (preferred and simplest way):**
 
-Use class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#class-location) to DIRECTLY link to geocodes via an IRI.
+Use class [`dct:Location`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#class-location) to DIRECTLY link to geocodes via an IRI.
 
 Code example for Option 1:
 ```
-   example:dataset dcterms:spatial <http://data.europa.eu/nuts/code/CZ010> .
+   example:dataset dct:spatial <http://data.europa.eu/nuts/code/CZ010> .
  
 ```
 
 **Option 2: When naming a geometry, bound box or similar:** 
 
-Create a custom instance of class [dct:Location](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#class-location), use applicable properties to describe a geometry, bounding box, etc, and (preferably) also link INDIRECTLY to geocodes via the property [dct:identifier](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier). You can also refer to custom geocode vocabs (i.e., outside the [mobilityDCAT-AP Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-spatial)) via property [skos:inScheme](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer).
+Create a custom instance of class [`dct:Location`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/drafts/latest/index.html#class-location), use applicable properties to describe a geometry, bounding box, etc, and (preferably) also link INDIRECTLY to geocodes via the property [`dct:identifier`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-geographic-identifier). You can also refer to custom geocode vocabs (i.e., outside the [mobilityDCAT-AP Controlled Vocabularies](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-spatial)) via property [`skos:inScheme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#location-gazetteer).
 
 Code example for Option 2:
 
 ```
-example:dataset dcterms:spatial example:aCustomInstanceOfLocation .
+example:dataset dct:spatial example:aCustomInstanceOfLocation .
 
 example:aCustomInstanceOfLocation 
   a dct:Location, skos:Concept ;
@@ -155,7 +156,7 @@ Data portal systems should allow for selections of geographic names, i.e., by na
 An example:
 
 A data provider wants to publish a dataset for the City of Prague. The data portal system uses NUTS as the geoplace vocabulary.
-The data provider will enter the georeference from a predefined list of geonames (e.g., from a drop-down list listing "Praha city" among others); or enter a free-text name ("Praha city"), or use a map to click on the city. In the latter both cases, the system will try to match the entry to the predefined list. In all cases, the portal system will save the georeference via the NUTS code "CZ010" in the internal metadata registry. The code for the corresponding metadata property [dct:spatial](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-geographical-coverage) is shown in the example above (Option 1).
+The data provider will enter the georeference from a predefined list of geonames (e.g., from a drop-down list listing "Praha city" among others); or enter a free-text name ("Praha city"), or use a map to click on the city. In the latter both cases, the system will try to match the entry to the predefined list. In all cases, the portal system will save the georeference via the NUTS code "CZ010" in the internal metadata registry. The code for the corresponding metadata property [`dct:spatial`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-geographical-coverage) is shown in the example above (Option 1).
 
 The portal system will also parse the "CZ010" city code to the next higher level, the regional level (Praha region) "CZ01", and the national level for Czech Republic "CZ0".
 A data seeker will be able to find the corresponding dataset either by searching "Praha city" or "Praha region" or "Czech Republic" (if free-text search text is provided), or by clicking on corresponding geonames from a drop-down menu, or by clicking on the city on a map (if a map-based search is provided.)
@@ -172,27 +173,27 @@ mobilityDCAT-AP allows for a range of options on how to inform about the terms o
 * a citation of a customised, distribution-specific set of rules and conditions
 * or combinations of thereof
 
-Such information can be expressed via dedicated properties of class [<code>dcat:Distribution</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-distribution).
+Such information can be expressed via dedicated properties of class [`dcat:Distribution`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#properties-for-distribution).
 
 In particular, these two properties play a role:
-* mandatory property [<code>dct:rights</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights), with class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement) as the range
-* optional property [<code>dct:license</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence), with class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document) as the range
+* mandatory property [`dct:rights`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-rights), with class [`dct:RightsStatement`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement) as the range
+* optional property [`dct:license`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#distribution-licence), with class [`dct:LicenseDocument`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document) as the range
 
 **The type of terms of use**
 
-At class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement), there is a mandatory property called [<code>dct:type</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement-conditions-for-access-and-usage). This describes the type of terms of use, as a broad categorization. A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-conditions-for-access-and-usage) is provided.
+At class [`dct:RightsStatement`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement), there is a mandatory property called [`dct:type`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement-conditions-for-access-and-usage). This describes the type of terms of use, as a broad categorization. A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-conditions-for-access-and-usage) is provided.
 
 **Reference to a standard license**
 
-You can reference a standard licence via an IRI, being an instance of class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document). A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-standard-licence) is provided.
+You can reference a standard licence via an IRI, being an instance of class [`dct:LicenseDocument`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document). A [Controlled Vocabulary](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#vocab-standard-licence) is provided.
 
 **Reference to a organisation-specific license**
 
-Similar to a standard licence, you can reference a organisation-specific licence via an IRI, again being an instance of class [<code>dct:LicenseDocument</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document). In this case, however, you do not use the controlled vocabulary mentioned above, but provide a company-specific IRI, maybe a website with the organisation's license information.
+Similar to a standard licence, you can reference a organisation-specific licence via an IRI, again being an instance of class [`dct:LicenseDocument`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#licence-document). In this case, however, you do not use the controlled vocabulary mentioned above, but provide a company-specific IRI, maybe a website with the organisation's license information.
 
 **Citation of a customised set of rules and conditions**
 
-In this case, you can describe your set of rules and conditions as a free text, and provide it at class [<code>dct:RightsStatement</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement) via property [<code>dct:description</code>](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement-rights-statement-text).
+In this case, you can describe your set of rules and conditions as a free text, and provide it at class [`dct:RightsStatement`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement) via property [`dct:description`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#rights-statement-rights-statement-text).
 
 **Code example**
 
@@ -387,13 +388,13 @@ Both classes define properties describing the name of the relevant organisation/
 
 However, depending on the use case, one of the two mentioned classes is used.
 
-For the class [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent), different **agent roles** are assumed, which can be expressed via different properties.
+For the class [`foaf:Agent`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent), different **agent roles** are assumed, which can be expressed via different properties.
 
 The original agent role within the DCAT-AP data model used to be to declare a publisher of a dataset via property [`dct:publisher`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-publisher). This property is also used by mobilityDCAT-AP. 
 
 There might be the need to express other, more specific agent roles. The [DCAT-AP note on Agent Roles](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#agent-roles) also discusses two approaches via additional properties with more specific meanings. 
 
-One approach is to introduce further properties that represent additional types of relationships with an agent. This option is also followed by mobilityDCAT-AP, via introducing the property [dct:rightsHolder](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-rights-holder).
+One approach is to introduce further properties that represent additional types of relationships with an agent. This option is also followed by mobilityDCAT-AP, via introducing the property [`dct:rightsHolder`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-rights-holder).
 
 The other approach is to use [W3C’s PROV ontology](https://www.w3.org/TR/prov-o/), which provides a powerful mechanism to express a set of classes, properties, and restrictions that can be used to represent and interchange provenance information. However, this mechanism is not used by mobilityDCAT-AP.
 
@@ -407,7 +408,7 @@ In summary, mobilityDCAT-AP uses two different agent-role properties `dct:publis
 
 In contrast, other agent-role properties defined in DCAT-AP such as `dct:creator` are not used.
 
-The following figure shows the potential usages of class [foaf:Agent](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) in a UML diagram.
+The following figure shows the potential usages of class [`foaf:Agent`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#class-agent) in a UML diagram.
 
 <img src="https://github.com/mobilityDCAT-AP/mobilityDCAT-AP/blob/gh-pages/drafts/latest/figures/Wiki_UMLdiagram_mobilityDCAT-AP_v3_foafAgent.jpg" width="500">
 
@@ -444,20 +445,19 @@ The same information (from the user's registry) can also be copied into [`dcat:c
 See the following code example in TTL. There is an organisation named as the publisher for the dataset. The same organisation acts as the contact point for the dataset.
 
 ```
-example:dataset dcterms:publisher example:aCustomPublisher .
+example:dataset dct:publisher example:aCustomPublisher .
 
 example:dataset dcat:contactPoint [
-    a vcard:Kind, vcard:Organization ;
-    vcard:hasEmail <mailto:info@greatpublisher.com>> ;
-    vcard:fn "Great Publisher"
-  ];
+  a vcard:Kind, vcard:Organization ;
+  vcard:hasEmail <mailto:info@greatpublisher.com> ;
+  vcard:fn "Great Publisher"
+] .
  
 example:aCustomPublisher
   a foaf:Organization ;
   foaf:workplaceHomepage <https://www.greatpublisher.com/> ;
   foaf:name "Great Publisher" ;
   foaf:mbox <mailto:info@greatpublisher.com> 
-
 .
 ```
 
