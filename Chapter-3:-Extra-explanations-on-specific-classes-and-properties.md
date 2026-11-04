@@ -18,9 +18,9 @@ Author: Peter Lubrich
 
 Portal deployers who wish to have a reference between a data set and an EC Delegated Regulation (or other legislature), might do so in two ways:
 
-* Explicitely via property [`dcatap:applicableLegislation`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-applicable-legislation) on the dataset level.
+* Explicitely via property [`dcatap:applicableLegislation`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/latest/index.html#dataset-applicable-legislation) on the dataset level.
 
-* Implicitely by linking from property [`mobilitydcatap:mobilityTheme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) to a EC Delegated Regulation. This is done by linking the [controlled vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/) related to this property and the applicable EC Delegated Regulations. Within this controlled vocabulary, the property `dcatap:applicableLegislation` is embedded for each value of this vocabulary, referring to one or more applicable EC Delegated Regulations. This allows for an automated tagging of EC Regulations to individual datasets, based on the [`mobilitydcatap:mobilityTheme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/index.html#dataset-mobility-theme) setting.
+* Implicitly. To achieve this, it is sufficient to use the property [`mobilitydcatap:mobilityTheme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/latest/index.html#dataset-mobility-theme) with its corresponding [controlled vocabulary "Mobility Theme"](https://mobilitydcat-ap.github.io/controlled-vocabularies/mobility-theme/latest/index.html#/). Each concept in this controlled vocabulary is linked via dcatap:applicableLegislation to one or more applicable EC Delegated Regulations. This allows the applicable EC Delegated Regulations to be automatically derived for individual datasets based on their [`mobilitydcatap:mobilityTheme`](https://mobilitydcat-ap.github.io/mobilityDCAT-AP/releases/latest/index.html#dataset-mobility-theme) value.
 
 # 3. Format information
 
